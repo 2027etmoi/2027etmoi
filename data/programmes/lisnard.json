@@ -1,6 +1,6 @@
 {
   "id": "lisnard",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-02",
   "programme": {
     "titre": "Notre programme — Nouvelle Énergie",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -307,6 +307,12 @@
       "texte": "Rémunération des services environnementaux rendus par les agriculteurs et forestiers, comme le stockage du carbone.",
       "nature": "programme",
       "source": { "titre": "Nouvelle Énergie — Programme : Agriculture", "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/", "date": "2026-09-22" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Retour de l'anonymat des parrainages d'élus pour l'élection présidentielle.",
+      "nature": "declaration",
+      "source": { "titre": "franceinfo — Présidentielle 2027 : David Lisnard réclame « l'anonymat des parrainages » pour « enlever la pression sur les maires »", "url": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html", "date": "2026-11-26" }
     }
   ],
   "ressources": [

@@ -1,0 +1,49 @@
+{
+  "id": "cheve",
+  "mise_a_jour": "2026-12-02",
+  "presentation": {
+    "texte": "Joël Chevé, 35 ans. Masseur-kinésithérapeute dans la Manche, il a créé en 2023 l'association La France adulte, qu'il présente comme un laboratoire politique. Sa candidature à l'élection présidentielle de 2027 se veut apolitique.",
+    "sources": [
+      {
+        "titre": "franceinfo — Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ? (38 candidats au 25 novembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-11-25"
+      }
+    ]
+  },
+  "parcours_politique": [
+    {
+      "periode": "2026",
+      "texte": "Candidature à l'élection présidentielle de 2027 recensée par franceinfo parmi les candidats déclarés (25 novembre 2026) et par LCP (1er décembre 2026).",
+      "source": {
+        "titre": "franceinfo — Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ? (38 candidats au 25 novembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-11-25"
+      }
+    },
+    {
+      "periode": "2023",
+      "texte": "Crée l'association La France adulte.",
+      "source": {
+        "titre": "franceinfo — Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ? (38 candidats au 25 novembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-11-25"
+      }
+    }
+  ],
+  "parcours_professionnel": [
+    {
+      "periode": "Non daté",
+      "texte": "Masseur-kinésithérapeute dans la Manche.",
+      "source": {
+        "titre": "franceinfo — Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ? (38 candidats au 25 novembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-11-25"
+      }
+    }
+  ],
+  "affaires": [],
+  "a_verifier": [
+    "Fiche créée d'après le seul portrait de franceinfo (25 novembre 2026), recoupé par la liste de LCP (1er décembre 2026) : date et lieu de naissance, date et support de la déclaration de candidature, site de campagne et photo libre de droits à rechercher."
+  ]
+}

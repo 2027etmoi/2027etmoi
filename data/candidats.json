@@ -7,11 +7,11 @@
       "parti": "La France insoumise",
       "bloc": "gauche",
       "statut": "declare",
-      "statut_detail": "Candidature annoncée au 20 h de TF1 le 3 mai 2026. Soutenu par le NPA-l'Anticapitaliste et, depuis le 23 novembre 2026, par Génération.s (vote des adhérents à 85 %).",
+      "statut_detail": "Candidature annoncée au 20 h de TF1 le 3 mai 2026. Soutenu par le NPA-l'Anticapitaliste et par Génération.s. Un accord de coalition conclu avec Les Écologistes, annoncé le 30 novembre 2026, prévoit leur soutien à sa candidature ; il reste soumis au vote de leurs adhérents du 10 au 13 décembre.",
       "source": {
-        "titre": "LCP — Présidentielle : Génération.s officialise son soutien à Jean-Luc Mélenchon",
-        "url": "https://lcp.fr/actualites/presidentielle-generations-officialise-son-soutien-a-jean-luc-melenchon-445502",
-        "date": "2026-11-23"
+        "titre": "LCP — Présidentielle, législatives, Ukraine, 6e République : ce que contient l'accord entre les insoumis et les écologistes",
+        "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+        "date": "2026-12-01"
       },
       "propositions": [
         "Rétablissement et renforcement de l'impôt de solidarité sur la fortune (ISF), avec un volet climatique visant les gros pollueurs.",
@@ -28,7 +28,7 @@
         "youtube": "https://www.youtube.com/@JLMelenchon",
         "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "faure",
@@ -81,7 +81,7 @@
         "instagram": "https://www.instagram.com/raphaelglucksmann/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "guedj",
@@ -177,7 +177,7 @@
         "parti": "https://www.pcf.fr/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Fabien_Roussel"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "ruffin",
@@ -230,7 +230,7 @@
         "programme": "https://www.la-convention.fr/lettre",
         "wikipedia": "https://fr.wikipedia.org/wiki/Bernard_Cazeneuve"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "bouamrane",
@@ -253,7 +253,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Karim_Bouamrane"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "hollande",
@@ -261,11 +261,11 @@
       "parti": "Parti socialiste",
       "bloc": "gauche",
       "statut": "pressenti",
-      "statut_detail": "Refuse la primaire. Le 27 octobre 2026 à Quimper, dit ne pas être « là pour rajouter une candidature » et conditionner toute décision au « retour au calme, à la stabilité et au dialogue » ; si aucune candidature de gauche n'émerge, des solutions seraient à trouver « au mois de janvier ».",
+      "statut_detail": "Refuse la primaire. Le 27 octobre 2026 à Quimper, disait ne pas être « là pour rajouter une candidature ». Selon LCP (1er décembre), il attend de voir comment évolue la candidature de Raphaël Glucksmann et prévoit d'attendre janvier, le paysage n'étant « pas encore dégagé ».",
       "source": {
-        "titre": "France 3 Bretagne — Élection présidentielle de 2027 : les confidences de François Hollande sur sa candidature lors d'une visite en Bretagne",
-        "url": "https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/election-presidentielle-de-2027-les-confidences-de-francois-hollande-sur-sa-candidature-lors-d-une-visite-en-bretagne-3440283.html",
-        "date": "2026-10-28"
+        "titre": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "date": "2026-12-01"
       },
       "propositions": [
         "Âge légal de départ « aux alentours de 63 ans » au 1er janvier 2028, puis allongement de la durée de cotisation selon l'espérance de vie, ajusté par les partenaires sociaux.",
@@ -275,7 +275,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Hollande"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "arthaud",
@@ -300,7 +300,7 @@
         "instagram": "https://www.instagram.com/nathalie_arthaud_lo/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Nathalie_Arthaud"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "kazib",
@@ -326,7 +326,7 @@
         "x": "https://x.com/AnasseKazib",
         "wikipedia": "https://fr.wikipedia.org/wiki/Anasse_Kazib"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "labib",
@@ -348,7 +348,7 @@
         "parti": "https://npa-revolutionnaires.org/",
         "x": "https://x.com/npa_revo"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "tondelier",
@@ -356,11 +356,11 @@
       "parti": "Les Écologistes",
       "bloc": "ecolo",
       "statut": "declare",
-      "statut_detail": "Candidature maintenue par le conseil fédéral. Référendum interne du 10 au 13 décembre 2026 : maintien de sa candidature ou soutien à un autre candidat de gauche. Le 18 novembre sur France 2 : « Je suis prête, et les écologistes sont prêts, à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon » ; demande une semaine de discussions avec La France insoumise.",
+      "statut_detail": "Toujours officiellement candidate. Annonce le 30 novembre 2026, au journal de 20 heures de France 2, un accord de coalition avec La France insoumise et dit vouloir « faire campagne pour que Jean-Luc Mélenchon soit au deuxième tour (…) et gagne ». L'accord, qui prévoit le soutien des Écologistes à sa candidature, est soumis au vote des adhérents du 10 au 13 décembre : « ce sont les électeurs écologistes qui décideront ».",
       "source": {
-        "titre": "LCP — Présidentielle 2027 : Marine Tondelier « prête » à une « coalition » autour de Jean-Luc Mélenchon",
-        "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-prete-a-une-coalition-autour-de-jean-luc-melenchon",
-        "date": "2026-11-18"
+        "titre": "franceinfo — Marine Tondelier annonce que Les Écologistes ont conclu un accord avec LFI",
+        "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
+        "date": "2026-11-30"
       },
       "propositions": [
         "Augmentation du SMIC (montant non précisé) et indexation des bas salaires sur l'inflation.",
@@ -374,7 +374,7 @@
         "instagram": "https://www.instagram.com/marinetondelier",
         "wikipedia": "https://fr.wikipedia.org/wiki/Marine_Tondelier"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "batho",
@@ -397,7 +397,7 @@
         "instagram": "https://www.instagram.com/delphine_batho",
         "wikipedia": "https://fr.wikipedia.org/wiki/Delphine_Batho"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "vallaud",
@@ -478,11 +478,11 @@
       "parti": "Horizons",
       "bloc": "centre",
       "statut": "declare",
-      "statut_detail": "Déclaré depuis septembre 2024. Refuse la primaire proposée par Gabriel Attal, « primaire de la division et de la confusion » (TF1, 1er novembre 2026), et renvoie à février le moment où « chacun prendra ses responsabilités ». Soutenu par Gérald Darmanin. Son équipe n'est pas représentée aux discussions ouvertes le 17 novembre entre celles de Gabriel Attal, Bruno Retailleau et David Lisnard sur une primaire fin janvier 2027.",
+      "statut_detail": "Déclaré depuis septembre 2024. Soutenu par Gérald Darmanin. Refuse toute primaire de la droite et du centre et renvoie à février le moment où « chacun prendra ses responsabilités ». Au dîner organisé le 30 novembre 2026 par Gérard Larcher avec Gabriel Attal, David Lisnard et Bruno Retailleau, redit ce refus et se dit favorable à des débats entre les quatre candidats.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/refus-d-alliance-avec-les-extremes-participation-a-deux-euros-les-premieres-modalites-de-la-primaire-de-la-droite-et-du-centre-devoilees_8286980.html",
-        "date": "2026-11-17"
+        "titre": "LCP",
+        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+        "date": "2026-12-01"
       },
       "propositions": [
         "50 milliards d'euros de baisses d'impôts de production compensées par 50 milliards d'aides publiques jugées improductives en moins.",
@@ -497,7 +497,7 @@
         "instagram": "https://www.instagram.com/edouardphilippelh/",
         "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_Philippe"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "attal",
@@ -505,11 +505,11 @@
       "parti": "Renaissance",
       "bloc": "centre",
       "statut": "declare",
-      "statut_detail": "Candidature officialisée à Mur-de-Barrez (Aveyron) le 22 mai 2026. Propose le 28 octobre 2026, sur TF1, une « grande primaire des démocrates » ouverte aux candidats qui rejettent toute alliance avec l'extrême gauche ou l'extrême droite. Le 2 novembre, juge cette primaire « inéluctable » et se donne jusqu'au début de 2027 pour convaincre. Le 17 novembre, ses représentants et ceux de Bruno Retailleau et de David Lisnard discutent d'une primaire en deux tours fin janvier 2027 (17 et 24 ou 24 et 31 janvier), avec une participation de deux euros ; dates et parrainages non arrêtés.",
+      "statut_detail": "Candidature officialisée à Mur-de-Barrez (Aveyron) le 22 mai 2026. Défend une primaire de la droite et du centre, discutée depuis le 17 novembre avec les équipes de Bruno Retailleau et de David Lisnard. Le 2 décembre, en présentant 74 engagements : « on a jusqu'à Noël pour décider d'un mode de départage » ; à défaut, proposera aux candidats « qui ne veulent ni du Rassemblement national, ni de La France insoumise » de se réunir en janvier.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/refus-d-alliance-avec-les-extremes-participation-a-deux-euros-les-premieres-modalites-de-la-primaire-de-la-droite-et-du-centre-devoilees_8286980.html",
-        "date": "2026-11-17"
+        "titre": "LCP",
+        "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+        "date": "2026-12-02"
       },
       "propositions": [
         "Revenir sous 3 % de déficit en 2032 et atteindre l'équilibre en 2037, soit 120 milliards d'euros d'économies.",
@@ -524,7 +524,7 @@
         "x": "https://x.com/GabrielAttal",
         "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel_Attal"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "becht",
@@ -545,7 +545,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Olivier_Becht"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "villepin",
@@ -570,7 +570,7 @@
         "programme": "https://www.lafrancehumaniste.fr/programme/reussir-a-nouveau/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "le-maire",
@@ -578,17 +578,17 @@
       "parti": "Ex-Renaissance",
       "bloc": "centre",
       "statut": "pressenti",
-      "statut_detail": "Décision annoncée pour octobre 2026.",
+      "statut_detail": "N'a pas déclaré de candidature. Avait annoncé une décision pour octobre 2026 ; a présenté 50 propositions le 12 novembre 2026, selon LCP.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/presidentielle-2027-bruno-le-maire-dira-en-octobre-s-il-est-candidat-437967",
-        "date": "2026-06-22"
+        "titre": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "date": "2026-12-01"
       },
       "propositions": [],
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Bruno_Le_Maire"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "darmanin",
@@ -633,11 +633,11 @@
       "parti": "Les Républicains",
       "bloc": "droite",
       "statut": "declare",
-      "statut_detail": "Désigné par les adhérents LR, sans primaire. Le 10 novembre 2026, propose par lettre à Édouard Philippe, Gabriel Attal et David Lisnard une primaire de la droite et du centre les 31 janvier et 7 février 2027 : « Le temps joue contre nous. » Ses représentants participent aux discussions ouvertes le 17 novembre.",
+      "statut_detail": "Désigné par les adhérents LR, sans primaire. Le 10 novembre 2026, propose par lettre à Édouard Philippe, Gabriel Attal et David Lisnard une primaire de la droite et du centre les 31 janvier et 7 février 2027 : « Le temps joue contre nous. » Ses représentants participent aux discussions ouvertes le 17 novembre. Après le dîner du 30 novembre autour de Gérard Larcher, resté sans accord, regrette sur Public Sénat un « dîner qui n'a débouché sur rien du tout ».",
       "source": {
         "titre": "LCP",
-        "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-propose-une-primaire-les-31-janvier-et-7-fevrier-445008",
-        "date": "2026-11-12"
+        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+        "date": "2026-12-01"
       },
       "propositions": [
         "Plus de 25 milliards d'euros d'allègements sur le coût du travail et près de 15 milliards sur la fiscalité de production, dont suppression de la C3S et de la CVAE.",
@@ -653,7 +653,7 @@
         "youtube": "https://www.youtube.com/@Bruno_Retailleau",
         "wikipedia": "https://fr.wikipedia.org/wiki/Bruno_Retailleau"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "lisnard",
@@ -661,11 +661,11 @@
       "parti": "Nouvelle Énergie",
       "bloc": "droite",
       "statut": "declare",
-      "statut_detail": "A quitté LR. Ses représentants participent depuis le 17 novembre 2026 aux discussions sur une primaire de la droite et du centre. Dans Le JDD du 22 novembre, pose deux conditions, la participation d'Édouard Philippe et celle d'Éric Zemmour, et ne s'engage pas à soutenir le vainqueur ; exclut de participer à un gouvernement de Marine Le Pen.",
+      "statut_detail": "A quitté LR. Réélu président de l'Association des maires de France le 25 novembre 2026. Favorable à une primaire de la droite et du centre à condition qu'Édouard Philippe y participe ; refuse des débats sans vote de départage. Après le dîner du 30 novembre autour de Gérard Larcher : « Je propose une procédure loyale permettant aux électeurs de droite de choisir leur candidat et constate l'impasse de ce soir. »",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/presidentielle/campagne-presidentielle-david-lisnard-voit-une-primaire-comme-un-moyen-d-exclure-les-macronistes_8294525.html",
-        "date": "2026-11-22"
+        "titre": "LCP",
+        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+        "date": "2026-12-01"
       },
       "propositions": [
         "200 milliards d'euros d'économies répartis : 120 milliards rendus aux actifs, 40 milliards de baisse des impôts de production (dont suppression de la C3S), 40 milliards pour la dette.",
@@ -680,7 +680,7 @@
         "youtube": "https://www.youtube.com/@david_lisnard",
         "wikipedia": "https://fr.wikipedia.org/wiki/David_Lisnard"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "platret",
@@ -702,7 +702,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Chalon-sur-Sa%C3%B4ne"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "bertrand",
@@ -727,7 +727,7 @@
         "x": "https://x.com/xavierbertrand",
         "wikipedia": "https://fr.wikipedia.org/wiki/Xavier_Bertrand"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "wauquiez",
@@ -788,7 +788,7 @@
         "x": "https://x.com/MLP_officiel",
         "wikipedia": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "bardella",
@@ -815,11 +815,11 @@
       "parti": "Reconquête",
       "bloc": "extdroite",
       "statut": "declare",
-      "statut_detail": "Annonce dans « Face à BFM » le 17 septembre 2026, confirmée au journal de 20 heures de TF1 le 10 novembre 2026 : « Oui, je vous le confirme, je suis bien candidat à l'élection présidentielle. » Soutenu par Sarah Knafo.",
+      "statut_detail": "Annonce dans « Face à BFM » le 17 septembre 2026, confirmée au journal de 20 heures de TF1 le 10 novembre 2026 : « Oui, je vous le confirme, je suis bien candidat à l'élection présidentielle. » Soutenu par Sarah Knafo. Le 26 novembre sur CNews : « c'est ma dernière campagne » ; dit avoir « 300, 350 » promesses de parrainage et vouloir aller jusqu'au premier tour même sans primaire.",
       "source": {
         "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/presidentielle/eric-zemmour-leader-du-parti-d-extreme-droite-reconquete-officialise-sa-candidature-a-la-presidentielle_8276858.html",
-        "date": "2026-11-10"
+        "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html",
+        "date": "2026-11-26"
       },
       "propositions": [
         "Expulsion des étrangers au chômage depuis plus de six mois, y compris en situation régulière (proposition du 9 novembre 2026 ; le seuil évoqué en septembre était d'un an).",
@@ -830,7 +830,7 @@
         "x": "https://x.com/ZemmourEric",
         "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "knafo",
@@ -894,7 +894,7 @@
         "x": "https://x.com/dupontaignan",
         "wikipedia": "https://fr.wikipedia.org/wiki/Nicolas_Dupont-Aignan"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "philippot",
@@ -919,7 +919,7 @@
         "x": "https://x.com/f_philippot",
         "wikipedia": "https://fr.wikipedia.org/wiki/Florian_Philippot"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "asselineau",
@@ -943,7 +943,7 @@
         "x": "https://x.com/f_asselineau",
         "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Asselineau"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "lassalle",
@@ -963,7 +963,7 @@
         "x": "https://x.com/jeanlassalle",
         "wikipedia": "https://fr.wikipedia.org/wiki/Jean_Lassalle"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "mlekuz",
@@ -985,7 +985,7 @@
         "programme": "https://trajectoire2027.fr/programme.html",
         "instagram": "https://www.instagram.com/manolo.mlekuz/"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "egger",
@@ -1011,7 +1011,7 @@
         "youtube": "https://www.youtube.com/@solutiondemocratique",
         "wikipedia": "https://fr.wikipedia.org/wiki/Clara_Egger"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "mathieu",
@@ -1027,7 +1027,7 @@
       },
       "propositions": [],
       "liens": {},
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "lalanne",
@@ -1050,7 +1050,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Francis_Lalanne"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "branco",
@@ -1074,7 +1074,7 @@
         "campagne": "https://ruches.org/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Juan_Branco"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "durif",
@@ -1092,7 +1092,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Sylvain_Durif"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "mikolajczak",
@@ -1114,7 +1114,7 @@
         "parti": "https://parti-equinoxe.fr/",
         "programme": "https://parti-equinoxe.fr/presidentielle-2027/"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "polony",
@@ -1140,7 +1140,7 @@
         "instagram": "https://www.instagram.com/polony.info/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Natacha_Polony"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "billetdoux",
@@ -1158,7 +1158,7 @@
         "« Capitalisme de service public » : les entreprises privées chargées, à leur échelle, des « urgences sociales et environnementales »."
       ],
       "liens": {},
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "collovati",
@@ -1178,7 +1178,7 @@
         "Expulsion des étrangers en situation irrégulière."
       ],
       "liens": {},
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "legendre",
@@ -1198,7 +1198,7 @@
         "« Briser la dette »."
       ],
       "liens": {},
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "markovic",
@@ -1217,7 +1217,7 @@
         "Création d'un ministère indépendant de la Condition animale."
       ],
       "liens": {},
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "rohou",
@@ -1233,7 +1233,7 @@
       },
       "propositions": [],
       "liens": {},
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "dubuisson",
@@ -1260,12 +1260,12 @@
       "nom": "Lydie Massard",
       "parti": "Union démocratique bretonne",
       "bloc": "gauche",
-      "statut": "pressenti",
-      "statut_detail": "Candidate à la primaire de la gauche unitaire, abandonnée à l'été 2026. Maintien de sa candidature non confirmé.",
+      "statut": "renonce",
+      "statut_detail": "Candidate à la primaire de la gauche unitaire, annoncée en avril 2026 ; a renoncé début septembre 2026, selon le recensement de franceinfo, qui la classe parmi les candidatures retirées.",
       "source": {
-        "titre": "Le Télégramme",
-        "url": "https://www.letelegramme.fr/morbihan/pontivy-56300/la-pontivyenne-lydie-massard-candidate-a-la-primaire-de-la-gauche-pour-la-prochaine-presidentielle-7017809.php",
-        "date": "2026-04-02"
+        "titre": "franceinfo — Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ? (38 candidats au 25 novembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-11-25"
       },
       "propositions": [
         "Passage à une République fédérale : les territoires pourraient voter des lois dans certains domaines et disposeraient de ressources fiscales adaptées.",
@@ -1276,7 +1276,7 @@
         "parti": "https://www.udb.bzh/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Lydie_Massard"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-02"
     },
     {
       "id": "lucas-lundy",
@@ -1338,11 +1338,11 @@
       "parti": "Sans étiquette (mouvement « La France qu'on veut »)",
       "bloc": "autre",
       "statut": "declare",
-      "statut_detail": "Judoka, quintuple champion olympique. Candidature annoncée le 9 novembre 2026 dans une vidéo publiée sur X et un entretien au Parisien : « Je suis candidat à l'élection présidentielle de 2027. » Se dit « ni de droite, ni de gauche » ; slogan « La France qu'on veut ». Structure de campagne à créer « dans les prochains jours ».",
+      "statut_detail": "Judoka, quintuple champion olympique. Candidature annoncée le 9 novembre 2026 dans une vidéo publiée sur X et un entretien au Parisien : « Je suis candidat à l'élection présidentielle de 2027. » Se dit « ni de droite, ni de gauche » ; slogan « La France qu'on veut ». Structure de campagne à créer « dans les prochains jours ». Le 29 novembre sur France 2, dit vouloir aller « au bout » de sa candidature, après le départ de trois membres de son équipe de campagne.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/presidentielle/la-resignation-n-est-pas-une-option-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-2027_8274359.html",
-        "date": "2026-11-09"
+        "titre": "LCP",
+        "url": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
+        "date": "2026-12-01"
       },
       "propositions": [
         "Nouvelle réforme des retraites tenant compte de la démographie et de la pénibilité, en conservant la répartition, sans exclure « une part de capitalisation ».",
@@ -1351,7 +1351,25 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Teddy_Riner"
       },
-      "verifie_le": "2026-11-24"
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "cheve",
+      "nom": "Joël Chevé",
+      "parti": "La France adulte",
+      "bloc": "autre",
+      "statut": "declare",
+      "statut_detail": "Masseur-kinésithérapeute dans la Manche, fondateur en 2023 de l'association La France adulte. Candidature présentée comme apolitique. Recensé parmi les candidats déclarés par franceinfo (25 novembre 2026) et par LCP (1er décembre 2026).",
+      "source": {
+        "titre": "franceinfo — Portraits : qui sont les candidats déclarés à l'élection présidentielle de 2027 ? (38 candidats au 25 novembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-11-25"
+      },
+      "propositions": [
+        "Nouvelle gouvernance démocratique fondée sur un mécanisme de « remontées citoyennes »."
+      ],
+      "liens": {},
+      "verifie_le": "2026-12-02"
     }
   ]
 }

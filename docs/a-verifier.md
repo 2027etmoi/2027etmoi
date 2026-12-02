@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-11-24 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 654 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-02 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 658 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -87,6 +87,10 @@ Généré le 2026-11-24 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Mort de Rémi Fraisse (Sivens, 2014) : la France a été condamnée par la CEDH en février 2025 (selon Wikipédia) ; aucune procédure visant personnellement Bernard Cazeneuve trouvée. Non retenue.
 - [ ] Photo : le portrait officiel recadré ne fait que 172 × 258 px (pas de vignette 400/500 px possible) ; URL du fichier original utilisée, vérifiée HTTP 200. Alternative en meilleure définition : File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg (Jérémy Barande, CC BY-SA 2.0, 29 mai 2018), vignette https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg/500px-Bernard_Cazeneuve%2C_%2842399145362%29_%28cropped%29.jpg (HTTP 200).
 - [ ] Date et intitulé exact du poste de juriste à la Banque populaire non précisés par la source.
+
+### Joël Chevé (`data/biographies/cheve.json`)
+
+- [ ] Fiche créée d'après le seul portrait de franceinfo (25 novembre 2026), recoupé par la liste de LCP (1er décembre 2026) : date et lieu de naissance, date et support de la déclaration de candidature, site de campagne et photo libre de droits à rechercher.
 
 ### Christian Collovati (`data/biographies/collovati.json`)
 
@@ -454,13 +458,18 @@ Généré le 2026-11-24 par `python3 scripts/a_verifier.py` à partir des champs
 
 ### Juan Branco (`data/programmes/branco.json`)
 
-- [ ] Date de publication du programme « La Voie » sur ruches.org non indiquée sur la page ; date de consultation retenue. Un PDF du projet est proposé au téléchargement (non ouvert).
+- [ ] Courriel reçu le 2/12/2026 à l'adresse de contact du site, signé du secrétariat général des Ruches : il annonce une version de « La Voie » du 30 novembre 2026 prévoyant 250 000 parrainages citoyens (au lieu de 50 000) et un référendum portant à la fois sur le commandement intégré de l'OTAN et sur le traité. Vérification du 2/12/2026 : la page ruches.org/le-projet et le PDF du projet (59 pages, fichier daté de juillet 2026) indiquent toujours « 50.000 parrainages citoyens » et « Sortie de l'OTAN (commandement intégré ou du Traité) », sans mention d'une version du 30 novembre. Mesures inchangées tant que le programme publié ne dit pas autre chose.
+- [ ] Date de publication du programme « La Voie » sur ruches.org non indiquée sur la page ; date de consultation retenue. Le PDF du projet, ouvert le 2/12/2026, reprend le même texte.
 - [ ] Sud Radio (19/12/2025) évoque « plus de 300 propositions » ; la page ruches.org consultée le 22/09/2026 annonce 845 mesures.
 
 ### Bernard Cazeneuve (`data/programmes/cazeneuve.json`)
 
 - [ ] Un résumé automatique de la page la-convention.fr/lettre mentionnait un « rétablissement de l'impôt sur la fortune » et une « suppression de la flat tax » : ces propositions ne figurent ni dans la synthèse ni dans la lettre intégrale (qui évoque seulement leur suppression/instauration passées dans le diagnostic). Non retenues.
 - [ ] Date exacte de publication : la synthèse PDF est datée du 15/07/2026 ; Public Sénat situe la publication la veille du 17/07/2026.
+
+### Joël Chevé (`data/programmes/cheve.json`)
+
+- [ ] Orientation reprise d'un portrait de presse, sans document de campagne consulté.
 
 ### Christian Collovati (`data/programmes/collovati.json`)
 
@@ -933,6 +942,7 @@ Généré le 2026-11-24 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] OpinionWay pour CNews (notice 10333, terrain 21-22 octobre 2026, 973 inscrits) : tableau des intentions de vote illisible dans le PDF (lignes mélangées), chiffres non repris ; à saisir à la main depuis la notice.
 - [ ] Veille du 18 novembre 2026 : notices non intégrées car elles ne portent pas sur des intentions de vote au 1er tour — candidature de Teddy Riner (CSA 10366, Toluna Harris 10367, Odoxa 10369, Ifop / Paris Match 10379), primaire du centre et de la droite (Ifop / Sud Radio 10370), participation à un second tour Mélenchon – Le Pen (Ifop / Franc-Tireur 10381). Seconds tours testés par Elabe, OpinionWay et Toluna Harris non saisis (le fichier ne recense que les premiers tours).
 - [ ] Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre.
+- [ ] Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.
 
 ## Votes au Parlement (`data/votes.json`)
 

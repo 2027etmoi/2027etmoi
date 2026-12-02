@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-11-24",
+  "mise_a_jour": "2026-12-02",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2150,6 +2150,193 @@
         "sante"
       ],
       "verifie_le": "2026-11-24"
+    },
+    {
+      "id": "riner",
+      "date": "2026-11-25",
+      "type": "interview",
+      "media": "franceinfo",
+      "emission": "Déclarations à la presse au Congrès des maires (Paris)",
+      "titre": "\"Je ne comprends pas qu'on envoie des troupes en Ukraine, alors que ce n'est pas notre guerre\", déclare Teddy Riner",
+      "url": "https://www.franceinfo.fr/elections/je-ne-comprends-pas-qu-on-envoie-des-troupes-en-ukraine-alors-que-ce-n-est-pas-notre-guerre-declare-teddy-riner_8299806.html",
+      "declare": [
+        "« Je ne comprends pas qu'on envoie des troupes en Ukraine, alors que ce n'est pas notre guerre. » Relancé, répond : « Non, je ne dis pas ça » et dit vouloir être celui « qui fédère » pour « mettre un terme à cette guerre ».",
+        "Estime qu'il faut « avancer » les dates de l'élection présidentielle."
+      ],
+      "themes": [
+        "international",
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "lisnard",
+      "date": "2026-11-26",
+      "type": "interview",
+      "media": "ICI",
+      "emission": "Entretien",
+      "titre": "Présidentielle 2027 : David Lisnard réclame \"l'anonymat des parrainages\" pour \"enlever la pression sur les maires\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html",
+      "declare": [
+        "Demande « le retour de l'anonymat des parrainages » d'élus pour « enlever la pression sur les maires ».",
+        "« On peut détester Monsieur Mélenchon, Madame Le Pen ou Édouard Philippe mais ils doivent pouvoir se présenter aux élections. »"
+      ],
+      "themes": [
+        "institutions",
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "glucksmann",
+      "date": "2026-11-26",
+      "type": "interview",
+      "media": "ICI Mayenne",
+      "emission": "Entretien",
+      "titre": "Présidentielle 2027 : depuis la Mayenne, Raphaël Glucksmann dévoile son projet de \"Conseil des territoires\" pour donner plus de pouvoir aux élus locaux",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-depuis-la-mayenne-raphael-glucksmann-devoile-son-projet-de-conseil-des-territoires-pour-donner-plus-de-pouvoir-aux-elus-locaux_8300955.html",
+      "declare": [
+        "Annonce un « Conseil des territoires » pour donner plus de pouvoir aux élus locaux, « sous la houlette de Guillaume Garot », député socialiste de la Mayenne.",
+        "« Les maires se sont progressivement transformés en exécutant des préfets » ; cite 67 médecins pour 100 000 habitants en Mayenne contre 240 à Paris."
+      ],
+      "themes": [
+        "territoires",
+        "institutions",
+        "sante"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "zemmour",
+      "date": "2026-11-26",
+      "type": "interview",
+      "media": "CNews",
+      "emission": "Entretien",
+      "titre": "\"C'est ma dernière campagne\", annonce le candidat de Reconquête à la présidentielle Eric Zemmour",
+      "url": "https://www.franceinfo.fr/politique/eric-zemmour/c-est-ma-derniere-campagne-annonce-le-candidat-de-reconquete-a-la-presidentielle-eric-zemmour_8302101.html",
+      "declare": [
+        "« C'est ma dernière campagne » ; décrit « la campagne d'un tandem » avec Sarah Knafo, qui « dirige la campagne ».",
+        "Sur les 500 parrainages : « pour l'instant, je ne les ai pas », dit avoir « 300, 350 » promesses ; assure qu'il ira jusqu'au premier tour même sans primaire."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "riner",
+      "date": "2026-11-29",
+      "type": "interview",
+      "media": "France 2",
+      "emission": "Journal de 20 heures",
+      "titre": "Présidentielle: départs en série dans l'équipe de campagne de Teddy Riner",
+      "url": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
+      "declare": [
+        "Réaffirme son intention d'aller « au bout » de sa candidature, alors que trois membres de son équipe de campagne la quittent."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "tondelier",
+      "date": "2026-11-30",
+      "type": "interview",
+      "media": "France 2",
+      "emission": "Journal de 20 heures",
+      "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
+      "declare": [
+        "Annonce un accord avec La France insoumise : « Nous sommes tombés d'accord sur une coalition gouvernementale, programmatique, législative » ; « Je suis fière de cet accord ».",
+        "Veut « faire campagne pour que Jean-Luc Mélenchon soit au deuxième tour (…) et gagne » ; sur son retrait : « ce sont les électeurs écologistes qui décideront », lors du vote du 10 au 13 décembre."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "melenchon",
+      "date": "2026-11-30",
+      "type": "communique",
+      "media": "X (message public, cité par franceinfo)",
+      "emission": "Réaction à l'accord annoncé par Marine Tondelier",
+      "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
+      "declare": [
+        "« Une très bonne nouvelle pour notre pays et notre peuple. À présent, les adhérents du parti Les Écologistes vont voter. Ayons bon espoir. »"
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "lisnard",
+      "date": "2026-11-30",
+      "type": "communique",
+      "media": "X (message public, cité par LCP)",
+      "emission": "Réaction après le dîner organisé par Gérard Larcher",
+      "titre": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
+      "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+      "declare": [
+        "« Je propose une procédure loyale permettant aux électeurs de droite de choisir leur candidat et constate l'impasse de ce soir. » Ajoute : « Soucieux de ne pas perdre de temps, je me concentre sur ma démarche. »"
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "retailleau",
+      "date": "2026-12-01",
+      "type": "interview",
+      "media": "Public Sénat",
+      "emission": "Entretien",
+      "titre": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
+      "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+      "declare": [
+        "Regrette un « dîner qui n'a débouché sur rien du tout » : « Qu'est-ce qu'on veut ? On cherche l'élimination ? »"
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "villepin",
+      "date": "2026-12-01",
+      "type": "interview",
+      "media": "LCP",
+      "emission": "Conversation française",
+      "titre": "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n’a \"aucune chance d'arriver au pouvoir\"",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
+      "declare": [
+        "Estime que David Lisnard n'a « aucune chance de pouvoir arriver au pouvoir » et lui reproche : « Vous ne l'entendez jamais parler de justice sociale »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "attal",
+      "date": "2026-12-02",
+      "type": "conference",
+      "media": "Conférence de presse au Pavillon Élysée (Paris)",
+      "emission": "Présentation de 74 engagements, « Prenons un temps d'avance »",
+      "titre": "\"Jusqu’à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
+      "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+      "declare": [
+        "Présente un livret de 70 pages et 74 engagements ; veut « repartir d'une page blanche sur chaque sujet ».",
+        "« Je crois qu'on a jusqu'à Noël pour décider d'un mode de départage » ; à défaut de primaire, proposera aux candidats « qui ne veulent ni du Rassemblement national, ni de La France insoumise » de se réunir en janvier.",
+        "Défend un rassemblement « des sociaux-démocrates jusqu'à la droite républicaine »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-02"
     }
   ],
   "a_verifier": [
