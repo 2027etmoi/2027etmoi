@@ -1,8 +1,8 @@
 {
-  "mise_a_jour": "2026-11-24",
+  "mise_a_jour": "2026-12-02",
   "fenetre": {
     "debut": "2026-08-17",
-    "fin": "2026-11-19"
+    "fin": "2026-11-30"
   },
   "noms_hors_liste": {
     "bonnal": "Sébastien Bonnal"
@@ -2771,6 +2771,293 @@
           }
         }
       ]
+    },
+    {
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "terrain_debut": "2026-11-24",
+      "terrain_fin": "2026-11-26",
+      "echantillon": 1534,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10404, Cluster17 pour Politico (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+        "date": "2026-11-30"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : seize noms testés, dont Villepin, Polony, Riner et Asselineau (chiffres publiés)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 20,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 9,
+            "villepin": 3,
+            "philippe": 8,
+            "attal": 2.5,
+            "polony": 2,
+            "riner": 2,
+            "lisnard": 10,
+            "retailleau": 5,
+            "asselineau": 1.5,
+            "dupont-aignan": 2,
+            "le-pen": 28.5,
+            "zemmour": 2
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Philippe, Attal, Lisnard, Retailleau et Villepin (chiffres publiés)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 21,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 10,
+            "villepin": 3,
+            "philippe": 8.5,
+            "attal": 2.5,
+            "lisnard": 11,
+            "retailleau": 5.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 29,
+            "zemmour": 2.5
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Philippe et Lisnard (chiffres publiés)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 21,
+            "roussel": 2,
+            "tondelier": 2.5,
+            "glucksmann": 11,
+            "philippe": 12,
+            "lisnard": 14,
+            "dupont-aignan": 3,
+            "le-pen": 31,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse 4 : Philippe seul candidat de la droite et du centre (chiffres publiés)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 22,
+            "roussel": 2.5,
+            "tondelier": 2.5,
+            "glucksmann": 13,
+            "philippe": 15.5,
+            "dupont-aignan": 3.5,
+            "le-pen": 35,
+            "zemmour": 5.5
+          }
+        },
+        {
+          "label": "Hypothèse 5 : Lisnard seul candidat de la droite et du centre (chiffres publiés)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 22,
+            "roussel": 2.5,
+            "tondelier": 2.5,
+            "glucksmann": 15,
+            "lisnard": 18,
+            "dupont-aignan": 3,
+            "le-pen": 33,
+            "zemmour": 3
+          }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "terrain_debut": "2026-11-25",
+      "terrain_fin": "2026-11-26",
+      "echantillon": 912,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10400, OpinionWay pour CNews (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+        "date": "2026-11-26"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique avec Villepin, Riner, Lisnard et Bouamrane (Bouamrane « <1 % », noté 0,5 ; colonne « Publié » lue sur le tableau de la notice)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16,
+            "roussel": 2,
+            "tondelier": 1,
+            "glucksmann": 10,
+            "bouamrane": 0.5,
+            "villepin": 2,
+            "attal": 4,
+            "philippe": 8,
+            "riner": 2,
+            "retailleau": 4,
+            "lisnard": 12,
+            "dupont-aignan": 2,
+            "zemmour": 3,
+            "le-pen": 33
+          }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "RCF et La Vie (baromètre, vague 1 ; même échantillon que l'enquête pour CNews)",
+      "terrain_debut": "2026-11-25",
+      "terrain_fin": "2026-11-26",
+      "echantillon": 912,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10406, OpinionWay pour RCF et La Vie (baromètre, vague 1 ; même échantillon que l'enquête pour CNews) (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2432",
+        "date": "2026-12-02"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique avec Villepin, Riner et Lisnard (colonne « Publié » lue sur le tableau de la notice)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 10,
+            "villepin": 3,
+            "attal": 5,
+            "philippe": 7,
+            "riner": 2,
+            "retailleau": 4,
+            "lisnard": 11,
+            "dupont-aignan": 1,
+            "zemmour": 3,
+            "le-pen": 33
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Le Figaro et Sud Radio (baromètre)",
+      "terrain_debut": "2026-11-27",
+      "terrain_fin": "2026-11-30",
+      "echantillon": 1694,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10405, Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (baromètre) (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+        "date": "2026-12-01"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse offre élargie, avec Villepin, Polony et Riner",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 1.5,
+            "tondelier": 2,
+            "glucksmann": 8,
+            "attal": 3,
+            "philippe": 8,
+            "villepin": 2,
+            "retailleau": 3,
+            "lisnard": 15,
+            "dupont-aignan": 1.5,
+            "le-pen": 34,
+            "zemmour": 2,
+            "polony": 1,
+            "riner": 1.5
+          }
+        },
+        {
+          "label": "Hypothèse avec quatre candidats de la droite et du centre : Attal, Philippe, Retailleau et Lisnard",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 8,
+            "attal": 3.5,
+            "philippe": 8,
+            "villepin": 2,
+            "retailleau": 3,
+            "lisnard": 15,
+            "dupont-aignan": 1.5,
+            "le-pen": 35,
+            "zemmour": 2
+          }
+        },
+        {
+          "label": "Hypothèse Philippe et Lisnard",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 2.5,
+            "glucksmann": 9.5,
+            "philippe": 10,
+            "villepin": 2,
+            "lisnard": 16.5,
+            "dupont-aignan": 1.5,
+            "le-pen": 36,
+            "zemmour": 2
+          }
+        },
+        {
+          "label": "Hypothèse Attal candidat unique de la droite et du centre (sans Tondelier)",
+          "scores": {
+            "arthaud": 1.5,
+            "melenchon": 20,
+            "roussel": 3.5,
+            "glucksmann": 16,
+            "attal": 13,
+            "dupont-aignan": 3,
+            "le-pen": 39,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Philippe candidat unique de la droite et du centre (sans Tondelier)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 20,
+            "roussel": 3,
+            "glucksmann": 13,
+            "philippe": 19,
+            "dupont-aignan": 3.5,
+            "le-pen": 36,
+            "zemmour": 4.5
+          }
+        },
+        {
+          "label": "Hypothèse Retailleau candidat unique de la droite et du centre (sans Tondelier)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 21,
+            "roussel": 3.5,
+            "glucksmann": 17,
+            "retailleau": 13,
+            "dupont-aignan": 3.5,
+            "le-pen": 37,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Lisnard candidat unique de la droite et du centre (sans Tondelier)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 20,
+            "roussel": 3,
+            "glucksmann": 14,
+            "lisnard": 22,
+            "dupont-aignan": 2.5,
+            "le-pen": 34,
+            "zemmour": 3.5
+          }
+        }
+      ]
     }
   ],
   "a_verifier": [
@@ -2782,6 +3069,7 @@
     "Elabe pour BFMTV et La Tribune Dimanche (notice 10324, terrain du 14 au 16 octobre 2026, 1 553 inscrits) : la notice ne contient que le questionnaire, les résultats sont publiés sur elabe.fr ; à saisir depuis le rapport.",
     "OpinionWay pour CNews (notice 10333, terrain 21-22 octobre 2026, 973 inscrits) : tableau des intentions de vote illisible dans le PDF (lignes mélangées), chiffres non repris ; à saisir à la main depuis la notice.",
     "Veille du 18 novembre 2026 : notices non intégrées car elles ne portent pas sur des intentions de vote au 1er tour — candidature de Teddy Riner (CSA 10366, Toluna Harris 10367, Odoxa 10369, Ifop / Paris Match 10379), primaire du centre et de la droite (Ifop / Sud Radio 10370), participation à un second tour Mélenchon – Le Pen (Ifop / Franc-Tireur 10381). Seconds tours testés par Elabe, OpinionWay et Toluna Harris non saisis (le fichier ne recense que les premiers tours).",
-    "Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre."
+    "Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre.",
+    "Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis."
   ]
 }

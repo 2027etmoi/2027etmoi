@@ -1,10 +1,10 @@
 {
-  "mise_a_jour": "2026-10-12",
+  "mise_a_jour": "2026-12-02",
   "etapes": [
     { "date": "2026-10-09", "fin": "2026-10-11", "titre": "Primaire PS / Place publique / GRS : Raphaël Glucksmann désigné dès le 1er tour (66,17 % ; 120 787 votants sur 140 282 inscrits ; vote électronique prolongé après une cyberattaque)", "statut": "officielle",
       "source": { "titre": "LCP — Primaire socialiste : vainqueur dès le 1er tour, Raphaël Glucksmann sera le candidat de la gauche sociale-démocrate à la présidentielle", "url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la", "date": "2026-10-11" } },
-    { "date": "2026-12-10", "fin": "2026-12-13", "titre": "Référendum interne des Écologistes sur la candidature de Marine Tondelier", "statut": "prevue",
-      "source": { "titre": "Journal du Net", "url": "https://www.journaldunet.com/business/action-publique/1555211-referendum-interne-des-ecologistes-sur-la-candidature-de-marine-tondelier-a-la-presidentielle-de-2027/", "date": "2026-09-22" } },
+    { "date": "2026-12-10", "fin": "2026-12-13", "titre": "Vote des adhérents des Écologistes sur l'accord de coalition avec La France insoumise et le soutien à la candidature de Jean-Luc Mélenchon", "statut": "prevue",
+      "source": { "titre": "franceinfo — Marine Tondelier annonce que Les Écologistes ont conclu un accord avec LFI", "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html", "date": "2026-11-30" } },
     { "date": "2027-02-07", "titre": "Décret de convocation des électeurs (au plus tard)", "statut": "estimee",
       "source": { "titre": "Toute l'Europe", "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/", "date": "2026-08-18" } },
     { "date": "2027-03-12", "titre": "Fin du dépôt des parrainages et des inscriptions sur les listes électorales", "statut": "estimee",

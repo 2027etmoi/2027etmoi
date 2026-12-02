@@ -1,6 +1,6 @@
 {
   "id": "branco",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-02",
   "programme": {
     "titre": "« La Voie » – programme intégral (Les Ruches)",
     "url": "https://ruches.org/le-projet",
@@ -172,7 +172,8 @@
     { "titre": "Les Ruches – site du mouvement de soutien", "url": "https://ruches.org/", "type": "site", "date": "2026-09-22" }
   ],
   "a_verifier": [
-    "Date de publication du programme « La Voie » sur ruches.org non indiquée sur la page ; date de consultation retenue. Un PDF du projet est proposé au téléchargement (non ouvert).",
+    "Courriel reçu le 2/12/2026 à l'adresse de contact du site, signé du secrétariat général des Ruches : il annonce une version de « La Voie » du 30 novembre 2026 prévoyant 250 000 parrainages citoyens (au lieu de 50 000) et un référendum portant à la fois sur le commandement intégré de l'OTAN et sur le traité. Vérification du 2/12/2026 : la page ruches.org/le-projet et le PDF du projet (59 pages, fichier daté de juillet 2026) indiquent toujours « 50.000 parrainages citoyens » et « Sortie de l'OTAN (commandement intégré ou du Traité) », sans mention d'une version du 30 novembre. Mesures inchangées tant que le programme publié ne dit pas autre chose.",
+    "Date de publication du programme « La Voie » sur ruches.org non indiquée sur la page ; date de consultation retenue. Le PDF du projet, ouvert le 2/12/2026, reprend le même texte.",
     "Sud Radio (19/12/2025) évoque « plus de 300 propositions » ; la page ruches.org consultée le 22/09/2026 annonce 845 mesures."
   ]
 }

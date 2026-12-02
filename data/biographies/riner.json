@@ -1,6 +1,6 @@
 {
   "id": "riner",
-  "mise_a_jour": "2026-11-18",
+  "mise_a_jour": "2026-12-02",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Teddy_Riner_Cannes_2016.jpg/500px-Teddy_Riner_Cannes_2016.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
@@ -35,6 +35,24 @@
     }
   },
   "parcours_politique": [
+    {
+      "periode": "29 novembre - 1er décembre 2026",
+      "texte": "Trois membres de son équipe de campagne la quittent : le responsable de la collecte des parrainages, la directrice de la communication et la chargée des relations avec la presse. Le 29 novembre sur France 2, il dit vouloir aller « au bout » de sa candidature.",
+      "source": {
+        "titre": "LCP — Présidentielle: départs en série dans l'équipe de campagne de Teddy Riner",
+        "url": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "periode": "25 novembre 2026",
+      "texte": "Au Congrès des maires, à Paris, déclare : « Je ne comprends pas qu'on envoie des troupes en Ukraine, alors que ce n'est pas notre guerre » ; relancé, il répond : « Non, je ne dis pas ça ».",
+      "source": {
+        "titre": "franceinfo — « Je ne comprends pas qu'on envoie des troupes en Ukraine, alors que ce n'est pas notre guerre », déclare Teddy Riner",
+        "url": "https://www.franceinfo.fr/elections/je-ne-comprends-pas-qu-on-envoie-des-troupes-en-ukraine-alors-que-ce-n-est-pas-notre-guerre-declare-teddy-riner_8299806.html",
+        "date": "2026-11-25"
+      }
+    },
     {
       "periode": "14 novembre 2026",
       "texte": "Au Salon du Made in France, à Paris, déclare : « Je ne suis pas un macroniste » et qualifie de « baiser empoisonné » les félicitations d'Emmanuel Macron à sa candidature.",
