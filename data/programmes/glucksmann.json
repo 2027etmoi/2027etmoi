@@ -1,6 +1,6 @@
 {
   "id": "glucksmann",
-  "mise_a_jour": "2026-11-18",
+  "mise_a_jour": "2026-12-11",
   "programme": {
     "titre": "« Refonder la gauche, réveiller la France » ; livre « Nous avons encore envie » (mai 2026)",
     "url": "https://glucks2027.fr/",
@@ -151,6 +151,12 @@
       "texte": "Création d'un réseau social européen et d'une intelligence artificielle européenne souveraine.",
       "nature": "declaration",
       "source": { "titre": "Orange (L'Express via 6Médias) — Présidentielle 2027 : « Jean-Luc Mélenchon perdra au second tour », affirme Raphaël Glucksmann", "url": "https://actu.orange.fr/politique/presidentielle-2027-jean-luc-melenchon-perdra-au-second-tour-affirme-raphael-glucksmann-l-express-via-6medias-CNT000002tNlSa.html", "date": "2026-11-18" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Scrutin proportionnel pour les élections législatives, instauré dès l'élection et avant toute dissolution de l'Assemblée nationale.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?", "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann", "date": "2026-12-11" }
     }
   ],
   "ressources": [

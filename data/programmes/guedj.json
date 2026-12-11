@@ -30,7 +30,7 @@
       "theme": "travail",
       "texte": "Semaine de quatre jours, sans réduction du temps de travail.",
       "nature": "declaration",
-      "source": { "titre": "Capital (via Yahoo Actualités), d'après BFMTV", "url": "https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "date": "2026-09-12" }
+      "source": { "titre": "Capital (via Yahoo Actualités), d'après BFMTV", "url": "https://web.archive.org/web/20261105105108/https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "date": "2026-09-12" }
     },
     {
       "theme": "travail",
@@ -42,13 +42,13 @@
       "theme": "retraites",
       "texte": "Départ en retraite fondé davantage sur le nombre d'annuités cotisées et la prise en compte de la pénibilité, plutôt que sur l'âge légal.",
       "nature": "declaration",
-      "source": { "titre": "Capital (via Yahoo Actualités), d'après BFMTV", "url": "https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "date": "2026-09-12" }
+      "source": { "titre": "Capital (via Yahoo Actualités), d'après BFMTV", "url": "https://web.archive.org/web/20261105105108/https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "date": "2026-09-12" }
     },
     {
       "theme": "retraites",
       "texte": "Abaissement de l'âge de départ sans décote, actuellement fixé à 67 ans.",
       "nature": "declaration",
-      "source": { "titre": "Capital (via Yahoo Actualités), d'après BFMTV", "url": "https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "date": "2026-09-12" }
+      "source": { "titre": "Capital (via Yahoo Actualités), d'après BFMTV", "url": "https://web.archive.org/web/20261105105108/https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "date": "2026-09-12" }
     },
     {
       "theme": "retraites",
@@ -102,7 +102,7 @@
   "ressources": [
     { "titre": "Site de campagne (7 priorités)", "url": "https://www.jeromeguedj2027.fr/", "type": "site", "date": "2026-09-22" },
     { "titre": "Lettre du candidat", "url": "https://www.jeromeguedj2027.fr/lettre", "type": "programme", "date": "2026-09" },
-    { "titre": "Capital : « Je veux sortir de l'âge légal » (retraites)", "url": "https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "type": "article", "date": "2026-09-12" },
+    { "titre": "Capital : « Je veux sortir de l'âge légal » (retraites)", "url": "https://web.archive.org/web/20261105105108/https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html", "type": "article", "date": "2026-09-12" },
     { "titre": "franceinfo : Jérôme Guedj appelle à une « dream team » de la gauche républicaine", "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-jerome-guedj-appelle-a-la-constitution-d-une-dream-team-de-la-gauche-republicaine-universaliste-laique_8164709.html", "type": "article", "date": "2026-08-27" },
     { "titre": "Fiche du candidat sur le site de la primaire Choisir 2027", "url": "https://web.archive.org/web/20261005222528/https://choisir2027.fr/candidat/jerome-guedj/", "type": "article", "date": "2026-09-22" },
     { "titre": "France 24 : ce qu'il faut savoir sur la primaire (dates, débats)", "url": "https://www.france24.com/fr/france/20260916-france-primaire-socialiste-2027-dates-debats-television-candidats-raphael-glucksmann-olivier-faure-segolene-royal", "type": "article", "date": "2026-09-16" }

@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-02",
+  "mise_a_jour": "2026-12-11",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -484,7 +484,7 @@
       "type": "interview",
       "media": "BFMTV",
       "titre": "« Je veux sortir de l'âge légal » : Jérôme Guedj propose une retraite calculée sur les annuités et la pénibilité",
-      "url": "https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html",
+      "url": "https://web.archive.org/web/20261105105108/https://fr.finance.yahoo.com/actualites/veux-sortir-l%C3%A2ge-l%C3%A9gal-j%C3%A9r%C3%B4me-144747223.html",
       "declare": [
         "Déclare : « Je veux sortir de l'âge légal » de départ à la retraite, qu'il juge « anxiogène », au profit du nombre d'annuités cotisées et de la prise en compte de la pénibilité, avec une baisse de l'âge du taux plein.",
         "Propose d'expérimenter la semaine de quatre jours sans réduction du temps de travail."
@@ -2337,6 +2337,210 @@
         "campagne"
       ],
       "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "philippe",
+      "date": "2026-12-03",
+      "type": "interview",
+      "media": "ICI RCFM",
+      "emission": "En marge de son meeting à Ajaccio (Corse-du-Sud)",
+      "titre": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+      "declare": [
+        "« Je considère que la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer » ; écarte un retrait malgré des sondages en baisse.",
+        "Dit vouloir faire « le pari de la vérité, en disant les choses, même quand elles grattent un peu »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "le-pen",
+      "date": "2026-12-05",
+      "type": "interview",
+      "media": "LCI",
+      "emission": "Entretien",
+      "titre": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+      "declare": [
+        "« Je n'ai pas particulièrement peur de David Lisnard » : « Pourquoi serait-il plus redoutable que Jean-Luc Mélenchon ? » ; donne rendez-vous « au mois de février »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "melenchon",
+      "date": "2026-12-05",
+      "type": "discours",
+      "media": "Meeting au Havre (Seine-Maritime)",
+      "emission": "",
+      "titre": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+      "declare": [
+        "« À cinq mois du résultat et du vote, je vous appelle à entrer en état d'alerte électorale si vous n'y êtes pas déjà » ; appelle à « élargir la base électorale » de La France insoumise."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "glucksmann",
+      "date": "2026-12-06",
+      "type": "discours",
+      "media": "Meeting à Paris",
+      "emission": "Premier grand meeting de campagne",
+      "titre": "Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?",
+      "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
+      "declare": [
+        "Annonce qu'il « instaurera la proportionnelle », « sitôt élu président » et « avant toute élection législative », puis dissoudra l'Assemblée nationale.",
+        "« Avec moi, le gouvernement gouvernera et l'Assemblée nationale sera souveraine et représentative des choix du peuple français, réellement. »"
+      ],
+      "themes": [
+        "institutions",
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "roussel",
+      "date": "2026-12-06",
+      "type": "discours",
+      "media": "Meeting à Avion (Pas-de-Calais)",
+      "emission": "Lancement de campagne",
+      "titre": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
+      "declare": [
+        "« Il nous faut une gauche qui sache rassembler. »"
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "philippe",
+      "date": "2026-12-06",
+      "type": "interview",
+      "media": "France Inter et France 2",
+      "emission": "Entretien du dimanche",
+      "titre": "\"Débattons, on a du commun\", répond Edouard Philippe à la proposition d'un débat des candidats de la droite et du centre",
+      "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+      "declare": [
+        "Sur le débat proposé par 187 parlementaires : « Débattons, c'est très bien, on a du commun » ; « Je ne sais pas où sera organisé le débat le 12 janvier, mais je serai là ». Reste hostile à une primaire.",
+        "« Je n'ai aucune envie de renoncer à présenter ce que je veux proposer » ; reconnaît que « les sondages ne sont pas très bons »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "polony",
+      "date": "2026-12-06",
+      "type": "interview",
+      "media": "BFMTV",
+      "emission": "Entretien",
+      "titre": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
+      "declare": [
+        "« Je suis en train d'atteindre les 300 parrainages » : « C'est beaucoup pour une candidature lancée le 14 octobre ».",
+        "Réaffirme qu'elle refuserait d'être ministre de Marine Le Pen."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "le-pen",
+      "date": "2026-12-06",
+      "type": "discours",
+      "media": "Atreju, convention de Fratelli d'Italia (Rome)",
+      "emission": "",
+      "titre": "Présidentielle 2027 : \"Je suis en train d'atteindre les 300 parrainages\", annonce la journaliste Natacha Polony",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
+      "declare": [
+        "Promet de s'allier à l'Italie et à l'Espagne pour réformer l'Union européenne ; rencontre Giorgia Meloni."
+      ],
+      "themes": [
+        "international"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "melenchon",
+      "date": "2026-12-07",
+      "type": "interview",
+      "media": "Association de la presse présidentielle",
+      "emission": "Rencontre avec la presse",
+      "titre": "Jean-Luc Mélenchon, s'il est élu à la présidentielle, veut \"briser\" les grands groupes et qualifie CNews de \"scandale public\"",
+      "url": "https://www.franceinfo.fr/elections/presidentielle-2027-jean-luc-melenchon-veut-briser-les-grands-groupes-s-il-est-elu-et-qualifie-cnews-de-scandale-public_8318349.html",
+      "declare": [
+        "Veut « briser » les grands groupes de médias s'il est élu : CNews « a vocation à être dispersée ».",
+        "Fait du démantèlement des « monopoles » dans les médias une priorité : « Ce qui est en cause en France, c'est la pluralité »."
+      ],
+      "themes": [
+        "societe"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "retailleau",
+      "date": "2026-12-07",
+      "type": "interview",
+      "media": "Association de la presse présidentielle",
+      "emission": "Rencontre avec la presse",
+      "titre": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
+      "declare": [
+        "« Je ne propose pas, dans mon projet, de privatiser la Sécurité sociale », tout en disant sa proximité avec David Lisnard."
+      ],
+      "themes": [
+        "sante"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "philippe",
+      "date": "2026-12-09",
+      "type": "interview",
+      "media": "BFMTV",
+      "emission": "Matinale",
+      "titre": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+      "declare": [
+        "Propose un article 11 bis de la Constitution « qui permet aux Français de s'exprimer à intervalles réguliers par votation », sur le modèle de la Suisse.",
+        "Publie « Le Pari de la vérité » (JC Lattès) : y défend des « votations annuelles sur de grandes orientations », « dont le Parlement serait obligé de tenir compte »."
+      ],
+      "themes": [
+        "institutions"
+      ],
+      "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "lisnard",
+      "date": "2026-12-10",
+      "type": "interview",
+      "media": "France 2",
+      "emission": "L'Heure de vérité",
+      "titre": "\"Je suis le meilleur antidote à tous les extrêmes\" : les 10 séquences à retenir du passage de David Lisnard dans \"L'Heure de vérité\", sur France 2",
+      "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+      "declare": [
+        "Propose la déchéance de nationalité pour les binationaux récemment naturalisés auteurs de délits « graves et répétés », et de limiter à 100 000 par an les titres de séjour.",
+        "Défend un contrat de travail unique fusionnant CDD et CDI et la suppression de la carte scolaire « en milieu urbain », avec un « crédit éducation » par enfant.",
+        "Dit qu'il ne gouvernerait « jamais » avec Marine Le Pen ; n'accepte le débat du 12 janvier que suivi d'un vote : « le débat avec un vote à la fin »."
+      ],
+      "themes": [
+        "immigration",
+        "travail",
+        "education",
+        "campagne"
+      ],
+      "verifie_le": "2026-12-11"
     }
   ],
   "a_verifier": [

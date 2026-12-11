@@ -1,6 +1,6 @@
 {
   "id": "lisnard",
-  "mise_a_jour": "2026-12-02",
+  "mise_a_jour": "2026-12-11",
   "programme": {
     "titre": "Notre programme — Nouvelle Énergie",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -313,6 +313,30 @@
       "texte": "Retour de l'anonymat des parrainages d'élus pour l'élection présidentielle.",
       "nature": "declaration",
       "source": { "titre": "franceinfo — Présidentielle 2027 : David Lisnard réclame « l'anonymat des parrainages » pour « enlever la pression sur les maires »", "url": "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html", "date": "2026-11-26" }
+    },
+    {
+      "theme": "immigration",
+      "texte": "Déchéance de nationalité pour les binationaux récemment naturalisés auteurs de délits « graves et répétés ».",
+      "nature": "declaration",
+      "source": { "titre": "franceinfo — David Lisnard dans « L'Heure de vérité » sur France 2 : les 10 séquences à retenir", "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html", "date": "2026-12-10" }
+    },
+    {
+      "theme": "immigration",
+      "texte": "Limitation à 100 000 par an du nombre de titres de séjour délivrés et restriction du regroupement familial.",
+      "nature": "declaration",
+      "source": { "titre": "franceinfo — David Lisnard dans « L'Heure de vérité » sur France 2 : les 10 séquences à retenir", "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html", "date": "2026-12-10" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Suppression des droits de succession.",
+      "nature": "declaration",
+      "source": { "titre": "franceinfo — David Lisnard dans « L'Heure de vérité » sur France 2 : les 10 séquences à retenir", "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html", "date": "2026-12-10" }
+    },
+    {
+      "theme": "sante",
+      "texte": "« Mise en concurrence » de la Sécurité sociale, sur le modèle des Pays-Bas.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?", "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580", "date": "2026-12-10" }
     }
   ],
   "ressources": [
