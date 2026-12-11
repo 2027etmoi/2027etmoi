@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-02 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 658 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-11 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 659 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -943,6 +943,7 @@ Généré le 2026-12-02 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Veille du 18 novembre 2026 : notices non intégrées car elles ne portent pas sur des intentions de vote au 1er tour — candidature de Teddy Riner (CSA 10366, Toluna Harris 10367, Odoxa 10369, Ifop / Paris Match 10379), primaire du centre et de la droite (Ifop / Sud Radio 10370), participation à un second tour Mélenchon – Le Pen (Ifop / Franc-Tireur 10381). Seconds tours testés par Elabe, OpinionWay et Toluna Harris non saisis (le fichier ne recense que les premiers tours).
 - [ ] Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre.
 - [ ] Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.
+- [ ] Veille du 11 décembre 2026 : Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (notice n° 10419, terrain des 2 et 3 décembre 2026, 1 202 inscrits, trois hypothèses de 1er tour) : la notice ne contient pas les résultats, publiés dans le rapport sur odoxa.fr ; à saisir depuis le rapport. Notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.
 
 ## Votes au Parlement (`data/votes.json`)
 

@@ -28,7 +28,7 @@
         "youtube": "https://www.youtube.com/@JLMelenchon",
         "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "faure",
@@ -63,11 +63,11 @@
       "parti": "Place publique",
       "bloc": "gauche",
       "statut": "declare",
-      "statut_detail": "Désigné candidat de la gauche sociale-démocrate (PS, Place publique, GRS) dès le premier tour de la primaire, le 11 octobre 2026 : 66,17 % des voix (79 613 voix, 120 787 votants).",
+      "statut_detail": "Désigné candidat de la gauche sociale-démocrate (PS, Place publique, GRS) dès le premier tour de la primaire, le 11 octobre 2026 : 66,17 % des voix (79 613 voix, 120 787 votants). Premier grand meeting de campagne à Paris le 6 décembre 2026.",
       "source": {
-        "titre": "LCP — Primaire socialiste : vainqueur dès le 1er tour, Raphaël Glucksmann sera le candidat de la gauche sociale-démocrate à la présidentielle",
-        "url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la",
-        "date": "2026-10-11"
+        "titre": "LCP",
+        "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
+        "date": "2026-12-11"
       },
       "propositions": [
         "Taxe sur les superprofits des multinationales pétrolières.",
@@ -81,7 +81,7 @@
         "instagram": "https://www.instagram.com/raphaelglucksmann/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "guedj",
@@ -161,11 +161,11 @@
       "parti": "Parti communiste français",
       "bloc": "gauche",
       "statut": "declare",
-      "statut_detail": "Investi par 72 % des adhérents du PCF. Pas de participation à une primaire.",
+      "statut_detail": "Investi par 72 % des adhérents du PCF. Pas de participation à une primaire. Lance sa campagne le 6 décembre 2026 à Avion (Pas-de-Calais), alors que la majorité des députés communistes soutiennent Jean-Luc Mélenchon.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
-        "date": "2026-09-06"
+        "titre": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
+        "date": "2026-12-06"
       },
       "propositions": [
         "Rétablissement de l'impôt de solidarité sur la fortune (ISF).",
@@ -177,7 +177,7 @@
         "parti": "https://www.pcf.fr/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Fabien_Roussel"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "ruffin",
@@ -230,7 +230,7 @@
         "programme": "https://www.la-convention.fr/lettre",
         "wikipedia": "https://fr.wikipedia.org/wiki/Bernard_Cazeneuve"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "bouamrane",
@@ -275,7 +275,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Hollande"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "arthaud",
@@ -374,7 +374,7 @@
         "instagram": "https://www.instagram.com/marinetondelier",
         "wikipedia": "https://fr.wikipedia.org/wiki/Marine_Tondelier"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "batho",
@@ -478,11 +478,11 @@
       "parti": "Horizons",
       "bloc": "centre",
       "statut": "declare",
-      "statut_detail": "Déclaré depuis septembre 2024. Soutenu par Gérald Darmanin. Refuse toute primaire de la droite et du centre et renvoie à février le moment où « chacun prendra ses responsabilités ». Au dîner organisé le 30 novembre 2026 par Gérard Larcher avec Gabriel Attal, David Lisnard et Bruno Retailleau, redit ce refus et se dit favorable à des débats entre les quatre candidats.",
+      "statut_detail": "Déclaré depuis septembre 2024. Soutenu par Gérald Darmanin. Refuse toute primaire de la droite et du centre. Le 3 décembre 2026, écarte un retrait : « la campagne est aujourd'hui pleinement lancée et je vais pleinement la jouer ». Le 6 décembre, accepte le débat entre les quatre candidats de la droite et du centre proposé par 187 parlementaires pour le 12 janvier 2027 : « je serai là ».",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
-        "date": "2026-12-01"
+        "titre": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+        "date": "2026-12-06"
       },
       "propositions": [
         "50 milliards d'euros de baisses d'impôts de production compensées par 50 milliards d'aides publiques jugées improductives en moins.",
@@ -497,7 +497,7 @@
         "instagram": "https://www.instagram.com/edouardphilippelh/",
         "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89douard_Philippe"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "attal",
@@ -505,11 +505,11 @@
       "parti": "Renaissance",
       "bloc": "centre",
       "statut": "declare",
-      "statut_detail": "Candidature officialisée à Mur-de-Barrez (Aveyron) le 22 mai 2026. Défend une primaire de la droite et du centre, discutée depuis le 17 novembre avec les équipes de Bruno Retailleau et de David Lisnard. Le 2 décembre, en présentant 74 engagements : « on a jusqu'à Noël pour décider d'un mode de départage » ; à défaut, proposera aux candidats « qui ne veulent ni du Rassemblement national, ni de La France insoumise » de se réunir en janvier.",
+      "statut_detail": "Candidature officialisée à Mur-de-Barrez (Aveyron) le 22 mai 2026. Défend une primaire de la droite et du centre, discutée depuis le 17 novembre avec les équipes de Bruno Retailleau et de David Lisnard. Le 2 décembre, en présentant 74 engagements : « on a jusqu'à Noël pour décider d'un mode de départage » ; à défaut, proposera aux candidats « qui ne veulent ni du Rassemblement national, ni de La France insoumise » de se réunir en janvier. Son entourage indique le 6 décembre qu'il participera au débat proposé par 187 parlementaires pour le 12 janvier 2027.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
-        "date": "2026-12-02"
+        "titre": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+        "date": "2026-12-06"
       },
       "propositions": [
         "Revenir sous 3 % de déficit en 2032 et atteindre l'équilibre en 2037, soit 120 milliards d'euros d'économies.",
@@ -524,7 +524,7 @@
         "x": "https://x.com/GabrielAttal",
         "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel_Attal"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "becht",
@@ -570,7 +570,7 @@
         "programme": "https://www.lafrancehumaniste.fr/programme/reussir-a-nouveau/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "le-maire",
@@ -588,7 +588,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Bruno_Le_Maire"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "darmanin",
@@ -633,11 +633,11 @@
       "parti": "Les Républicains",
       "bloc": "droite",
       "statut": "declare",
-      "statut_detail": "Désigné par les adhérents LR, sans primaire. Le 10 novembre 2026, propose par lettre à Édouard Philippe, Gabriel Attal et David Lisnard une primaire de la droite et du centre les 31 janvier et 7 février 2027 : « Le temps joue contre nous. » Ses représentants participent aux discussions ouvertes le 17 novembre. Après le dîner du 30 novembre autour de Gérard Larcher, resté sans accord, regrette sur Public Sénat un « dîner qui n'a débouché sur rien du tout ».",
+      "statut_detail": "Désigné par les adhérents LR, sans primaire. Le 10 novembre 2026, propose une primaire de la droite et du centre les 31 janvier et 7 février 2027 ; le dîner du 30 novembre autour de Gérard Larcher n'aboutit à aucun accord. Son entourage indique le 6 décembre qu'il participera au débat entre les quatre candidats proposé par 187 parlementaires pour le 12 janvier 2027.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
-        "date": "2026-12-01"
+        "titre": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
+        "date": "2026-12-06"
       },
       "propositions": [
         "Plus de 25 milliards d'euros d'allègements sur le coût du travail et près de 15 milliards sur la fiscalité de production, dont suppression de la C3S et de la CVAE.",
@@ -653,7 +653,7 @@
         "youtube": "https://www.youtube.com/@Bruno_Retailleau",
         "wikipedia": "https://fr.wikipedia.org/wiki/Bruno_Retailleau"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "lisnard",
@@ -661,11 +661,11 @@
       "parti": "Nouvelle Énergie",
       "bloc": "droite",
       "statut": "declare",
-      "statut_detail": "A quitté LR. Réélu président de l'Association des maires de France le 25 novembre 2026. Favorable à une primaire de la droite et du centre à condition qu'Édouard Philippe y participe ; refuse des débats sans vote de départage. Après le dîner du 30 novembre autour de Gérard Larcher : « Je propose une procédure loyale permettant aux électeurs de droite de choisir leur candidat et constate l'impasse de ce soir. »",
+      "statut_detail": "A quitté LR. Réélu président de l'Association des maires de France le 25 novembre 2026. Favorable à une primaire de la droite et du centre ; le 10 décembre, sur France 2, n'accepte le débat du 12 janvier 2027 proposé par 187 parlementaires que s'il est suivi d'un vote : « le débat avec un vote à la fin ». Dit qu'il ne gouvernerait « jamais » avec Marine Le Pen.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
-        "date": "2026-12-01"
+        "titre": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+        "date": "2026-12-10"
       },
       "propositions": [
         "200 milliards d'euros d'économies répartis : 120 milliards rendus aux actifs, 40 milliards de baisse des impôts de production (dont suppression de la C3S), 40 milliards pour la dette.",
@@ -680,7 +680,7 @@
         "youtube": "https://www.youtube.com/@david_lisnard",
         "wikipedia": "https://fr.wikipedia.org/wiki/David_Lisnard"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "platret",
@@ -727,7 +727,7 @@
         "x": "https://x.com/xavierbertrand",
         "wikipedia": "https://fr.wikipedia.org/wiki/Xavier_Bertrand"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "wauquiez",
@@ -771,11 +771,11 @@
       "parti": "Rassemblement national",
       "bloc": "extdroite",
       "statut": "declare",
-      "statut_detail": "Éligible : l'inéligibilité ferme fixée en appel (15 mois) est déjà purgée. Pourvoi en cassation en cours, décision attendue au plus tard début avril 2027. Jordan Bardella serait son Premier ministre.",
+      "statut_detail": "Condamnée en appel le 7 juillet 2026 dans l'affaire des assistants parlementaires du FN ; l'inéligibilité ferme fixée en appel est déjà purgée. Pourvoi en cassation : selon la Cour (communiqué du 10 décembre 2026), l'audience pourrait se tenir le 4 mars 2027 et la décision être rendue début avril, si aucune question prioritaire de constitutionnalité n'est transmise (réponse attendue le 16 décembre) ; sinon, l'audience aurait lieu début juin 2027. Jordan Bardella serait son Premier ministre.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/ineligibilite-peine-de-prison-pourquoi-la-condamnation-de-marine-le-pen-a-ete-reduite-en-appel_8098121.html",
-        "date": "2026-07-07"
+        "titre": "LCP",
+        "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+        "date": "2026-12-11"
       },
       "propositions": [
         "Abrogation de la loi SRU, qui impose aux communes un quota minimal de logements sociaux.",
@@ -788,7 +788,7 @@
         "x": "https://x.com/MLP_officiel",
         "wikipedia": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "bardella",
@@ -830,7 +830,7 @@
         "x": "https://x.com/ZemmourEric",
         "wikipedia": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "knafo",
@@ -1122,11 +1122,11 @@
       "parti": "Nous sommes la France (mouvement)",
       "bloc": "autre",
       "statut": "declare",
-      "statut_detail": "Journaliste et essayiste, directrice de la revue L'Audace !, ancienne directrice de la rédaction de Marianne. Candidature annoncée le 14 octobre 2026 sur France Inter, portée par le mouvement « Nous sommes la France » lancé fin août 2026 ; se réclame du gaullisme social.",
+      "statut_detail": "Journaliste et essayiste, directrice de la revue L'Audace !, ancienne directrice de la rédaction de Marianne. Candidature annoncée le 14 octobre 2026 sur France Inter, portée par le mouvement « Nous sommes la France » lancé fin août 2026 ; se réclame du gaullisme social. Le 6 décembre sur BFMTV, dit être « en train d'atteindre les 300 parrainages ».",
       "source": {
-        "titre": "LCP — « Oui, je suis candidate à la présidentielle », annonce Natacha Polony",
-        "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
-        "date": "2026-10-14"
+        "titre": "franceinfo",
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
+        "date": "2026-12-06"
       },
       "propositions": [
         "Hausse des salaires de 20 à 30 %.",
@@ -1140,7 +1140,7 @@
         "instagram": "https://www.instagram.com/polony.info/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Natacha_Polony"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "billetdoux",
@@ -1351,7 +1351,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Teddy_Riner"
       },
-      "verifie_le": "2026-12-02"
+      "verifie_le": "2026-12-11"
     },
     {
       "id": "cheve",

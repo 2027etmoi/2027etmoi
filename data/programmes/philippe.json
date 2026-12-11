@@ -1,6 +1,6 @@
 {
   "id": "philippe",
-  "mise_a_jour": "2026-11-24",
+  "mise_a_jour": "2026-12-11",
   "programme": {
     "titre": "Les priorités — Avec Édouard 2027",
     "url": "https://www.edouardphilippe.fr/",
@@ -307,6 +307,12 @@
       "texte": "Vaccination contre les papillomavirus rendue obligatoire.",
       "nature": "declaration",
       "source": { "titre": "LCP — \"Éradiquer le cancer du col de l'utérus\": Édouard Philippe veut rendre obligatoire la vaccination contre le papillomavirus", "url": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la", "date": "2026-11-24" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Article 11 bis de la Constitution instaurant des « votations annuelles sur de grandes orientations », dont le Parlement serait obligé de tenir compte.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français", "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les", "date": "2026-12-11" }
     }
   ],
   "ressources": [
