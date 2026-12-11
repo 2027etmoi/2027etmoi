@@ -686,3 +686,32 @@ button.cta { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
 .filters select { font: inherit; padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); max-width: 100%; }
 .needs-js { display: none; }
+
+/* ===== Page « Vérifier une affirmation » ===== */
+.vform { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-bottom: 12px; }
+.vform .search { flex: 1 1 320px; display: block; }
+.vlabel { display: block; font-size: 14px; font-weight: 600; margin: 0 0 6px 4px; }
+button.cta { font: inherit; font-weight: 600; cursor: pointer; }
+.vform button.cta { border: 0; padding: 12px 24px; }
+.vex { margin-bottom: 18px; }
+.vbox { border-left: 4px solid #e9d58a; font-size: 14px; color: var(--muted); margin: 0 0 20px; }
+.vbox p, .vvide p { margin: 0; max-width: 90ch; }
+.vbox p + p, .vvide p + p { margin-top: 8px; }
+.vbox strong { color: var(--text); }
+.vsum { margin: 18px 0 4px; max-width: 90ch; }
+.vh { font-size: 17px; margin: 22px 0 8px; }
+.vlist { padding: 4px 18px; }
+.vf .vx { margin: 0; max-width: 95ch; }
+.vf mark { background: var(--pastel-butter); color: inherit; padding: 0 2px; border-radius: 3px; }
+.vf .source a { text-decoration: underline; }
+.badge.vt { background: var(--pastel-lavender); color: #4a3d78; }
+.badge.vt-statut { background: var(--st-declare-bg); color: var(--st-declare-fg); }
+.badge.vt-parole { background: var(--pastel-blue); color: #2b4a80; }
+.badge.vt-position { background: var(--pastel-peach); color: #7a4a22; }
+.badge.vt-affaire { background: var(--pastel-rose); color: #7a2f3a; }
+.badge.vt-sondage, .badge.vt-vote, .badge.vt-calendrier { background: var(--pastel-sage); color: #2f5a3c; }
+.vprompt {
+  display: block; width: 100%; margin: 10px 0; padding: 10px 12px; font: inherit; font-size: 14px; color: var(--text);
+  background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius); resize: vertical;
+}
+@media (max-width: 760px) { .vform button.cta { width: 100%; } }

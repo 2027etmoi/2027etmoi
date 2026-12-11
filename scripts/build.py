@@ -943,6 +943,7 @@ Données mises à jour le {date_courte(lastmod)}. Les données sont réutilisabl
 - [Questions clés]({SITE}/questions/) : 35 questions, avec pour chacune les candidats pour et contre et la source de leur position
 - [Sondages]({SITE}/sondages.html) : intentions de vote au premier tour, recopiées des notices de la Commission des sondages
 - [Calendrier]({SITE}/calendrier.html) : étapes de l'élection, avec leur degré de certitude
+- [Vérifier une affirmation]({SITE}/verifier.html) : recherche dans tous les faits sourcés du site (sans intelligence artificielle, sans verdict)
 - [La campagne en données]({SITE}/donnees.html) : programmes publiés, chiffrages, temps de parole relevé par l'Arcom
 - [Questions fréquentes]({SITE}/faq.html) : règles de l'élection et méthode du site
 - [Qui sommes-nous]({SITE}/a-propos.html) : éditeur, financement, mentions légales
@@ -955,6 +956,13 @@ Données mises à jour le {date_courte(lastmod)}. Les données sont réutilisabl
     + "".join(f"- [{c['nom']}]({SITE}/candidats/{c['id']}.html) : {c['parti']} — {STATUTS_COURTS.get(c['statut'], c['statut']).lower()}\n"
               for c in cands if c["statut"] in ("declare", "primaire", "pressenti"))
     + f"""
+## Versions texte, pour les assistants
+
+- Une personne : {SITE}/txt/<identifiant>.txt, l'identifiant étant celui de l'adresse de sa fiche (exemple : {SITE}/txt/le-pen.txt). Statut, programme, mesures, positions, prises de parole, parcours, affaires, sondages et votes, chacun avec sa source et sa date
+- Un thème : {SITE}/txt/theme-<thème>.txt, avec <thème> parmi {', '.join(THEMES)} (exemple : {SITE}/txt/theme-retraites.txt)
+- [llms-full.txt]({SITE}/llms-full.txt) : tout le site en un seul fichier (plus d'un Mo)
+- [recherche.json]({SITE}/data/recherche.json) : les mêmes faits en JSON (statuts, mesures, déclarations, positions, parcours, affaires, votes, sondages, calendrier)
+
 ## Données ouvertes (JSON)
 
 - [candidats.json]({SITE}/data/candidats.json) : candidatures et statuts sourcés
@@ -970,8 +978,226 @@ Données mises à jour le {date_courte(lastmod)}. Les données sont réutilisabl
 - [Biographies et affaires judiciaires]({_gh}/docs/methode-biographies.md)
 - [Votes au Parlement]({_gh}/docs/methode-votes.md)
 - [Prises de parole]({_gh}/docs/methode-prises-de-parole.md)
+- [Page « Vérifier une affirmation »]({_gh}/docs/methode-verifier.md)
 - [Licence des données]({_gh}/LICENCE-DONNEES.md)
 """, encoding="utf-8")
+
+# --- 3 quinquies. page « Vérifier », index de recherche et llms-full.txt
+# Trois fichiers produits à partir des mêmes « faits » (statuts, mesures, déclarations, positions,
+# parcours, affaires, votes, sondages, calendrier), chacun avec sa source :
+#   - data/recherche.json : l'index lu par assets/verifier.js, qui cherche dans le navigateur du
+#     visiteur. Aucun serveur, aucun modèle de langage, rien d'envoyé ni d'enregistré ;
+#   - llms-full.txt : les mêmes faits en texte, pour qui interroge le site avec son propre assistant ;
+#   - verifier.html : la page de recherche.
+# La page ne rend pas de verdict : elle affiche les faits enregistrés qui se rapprochent de la
+# phrase saisie. Rien n'est rédigé ici qui ne figure déjà dans data/.
+ETATS_PROG_LIB = {"complet": "Programme complet publié", "partiel": "Programme partiel", "aucun": "Pas de programme publié"}
+CHAMBRES_LIB = {"AN": "Assemblée nationale", "SENAT": "Sénat", "PE": "Parlement européen"}
+VOTES_LIB = {"pour": "pour", "contre": "contre", "abstention": "abstention", "non_votant": "n'a pas pris part au vote", "absent": "absent"}
+NATURES_LIB = {"programme": "programme", "declaration": "déclaration", "presse": "rapporté par la presse"}
+
+faits = []
+
+
+def _fait(type_, cid, texte, page, source=None, date=None, themes=None, **extra):
+    """Un fait de l'index. Clés courtes : le fichier est téléchargé par chaque visiteur de la page."""
+    f = {"t": type_, "x": " ".join(str(texte).split()), "p": page}
+    if cid:
+        f["c"] = cid
+    if date:
+        f["d"] = date
+    if themes:
+        f["h"] = [t for t in themes if t in THEMES]
+    if source and str(source.get("url", "")).startswith("http"):
+        f["st"], f["su"] = source.get("titre") or "source", source["url"]
+        if source.get("date"):
+            f["sd"] = source["date"]
+    f.update({k: v for k, v in extra.items() if v})
+    faits.append(f)
+
+
+_bios = {}
+for c in cands:
+    cid, page_c = c["id"], f"/candidats/{c['id']}.html"
+    _fait("statut", cid, f"{STATUTS_COURTS.get(c['statut'], c['statut'])}. {c.get('statut_detail', '')}", page_c,
+          c.get("source"), (c.get("source") or {}).get("date"), v=c.get("verifie_le"))
+    p = progs.get(cid)
+    if p:
+        pg = p.get("programme") or {}
+        _fait("programme", cid, f"{ETATS_PROG_LIB.get(pg.get('etat'), '')} : {pg.get('titre', '')}. {pg.get('note', '')}", page_c,
+              {"titre": pg.get("titre"), "url": pg.get("url")} if pg.get("url") else None, p.get("mise_a_jour"))
+        for m in p.get("mesures", []):
+            _fait("mesure", cid, m["texte"], page_c, m.get("source"), (m.get("source") or {}).get("date"), [m.get("theme")], n=m.get("nature"))
+    fb = DATA / "biographies" / f"{cid}.json"
+    b = _bios[cid] = load(fb) if fb.exists() else None
+    if b:
+        pres = b.get("presentation") or {}
+        if pres.get("texte"):
+            _fait("parcours", cid, pres["texte"], page_c, (pres.get("sources") or [None])[0])
+        for e in (b.get("parcours_politique") or []) + (b.get("parcours_professionnel") or []):
+            _fait("parcours", cid, f"{e.get('periode', '')} : {e.get('texte', '')}", page_c, e.get("source"))
+        for a in b.get("affaires") or []:
+            _fait("affaire", cid, f"{a.get('titre', '')}. {a.get('texte', '')} État : {ETATS_AFFAIRE_LIB.get(a.get('etat'), a.get('etat'))}. {a.get('etat_detail', '')}",
+                  page_c, (a.get("sources") or [None])[0], a.get("date_etat"), ["securite"])
+    for qid, pos in (qdata.get("positions", {}).get(cid) or {}).items():
+        q = next((x for x in qdata["questions"] if x["id"] == qid), None)
+        if q and pos.get("position") in LIBELLES_POS:
+            _fait("position", cid, f"{q['texte']} {LIBELLES_POS[pos['position']]} : {pos.get('resume', '')}", Q_PAGE[qid],
+                  pos.get("source"), (pos.get("source") or {}).get("date"), [q.get("theme")])
+    if cid in moy:
+        m_ = moy[cid]
+        _fait("sondage", cid, f"Moyenne des intentions de vote au premier tour : {pct(m_['moyenne'])} sur {m_['n']} sondage{'s' if m_['n'] > 1 else ''}"
+              + (f", de {pct(m_['min'])} à {pct(m_['max'])} selon les enquêtes" if m_["n"] > 1 else "")
+              + (f" (terrains du {date_courte(sond['fenetre']['debut'])} au {date_courte(sond['fenetre']['fin'])})." if sond.get("fenetre") else "."),
+              "/sondages.html", None, (sond.get("fenetre") or {}).get("fin"))
+for i in paroles:
+    _fait("parole", i["id"], " ".join(i.get("declare") or []), f"/actualite.html#{i.get('_ancre', '')}",
+          {"titre": i.get("titre"), "url": i.get("url"), "date": i.get("date")}, i["date"], i.get("themes"),
+          m=f"{i.get('media', '')}{' — ' + i['emission'] if i.get('emission') else ''}", k=TYPES_PAROLE.get(i.get("type"), ("",))[0])
+for s in _votes.get("scrutins", []):
+    for cid, v in (s.get("votes") or {}).items():
+        if cid in noms and v in VOTES_LIB:
+            _fait("vote", cid, f"{s.get('titre', '')} ({CHAMBRES_LIB.get(s.get('chambre'), s.get('chambre'))}, résultat : {s.get('resultat', 'non précisé')}). Vote : {VOTES_LIB[v]}.",
+                  f"/candidats/{cid}.html", {"titre": "Scrutin public", "url": s.get("url"), "date": s.get("date")}, s.get("date"))
+for e in cal.get("etapes", []):
+    _fait("calendrier", None, f"{e['titre']} — {STATUTS_CAL.get(e.get('statut'), '')}".rstrip(" —"), "/calendrier.html", e.get("source"),
+          e["date"], f=e.get("fin"))
+
+(DATA / "recherche.json").write_text(json.dumps({
+    "maj": lastmod,
+    "candidats": {c["id"]: {"n": c["nom"], "p": c["parti"], "s": c["statut"]} for c in cands},
+    "faits": faits,
+}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
+# Les mêmes faits en texte, pour qui interroge le site avec son propre assistant :
+#   - txt/<identifiant>.txt : une personne (quelques dizaines de ko, lisible d'un seul appel) ;
+#   - txt/theme-<thème>.txt : un thème, tous candidats confondus ;
+#   - llms-full.txt : l'ensemble (plus d'un Mo : beaucoup d'outils n'en liront que le début,
+#     d'où les fichiers par personne et par thème, que la page « Vérifier » propose en priorité).
+def _ref(f):
+    """Source d'un fait, sur une ligne."""
+    if not f.get("su"):
+        return ""
+    return f" (source : {f['st']}" + (f", {date_courte(f['sd']) or f['sd']}" if f.get("sd") else "") + f" — {f['su']})"
+
+
+_TITRES_TXT = [("statut", "Statut de candidature"), ("programme", "Programme"), ("mesure", "Mesures"), ("position", "Positions sur les questions clés"),
+               ("parole", "Prises de parole"), ("parcours", "Parcours"), ("affaire", "Affaires judiciaires"), ("sondage", "Sondages"),
+               ("vote", "Votes au Parlement")]
+_AVERT_TXT = ("Mode d'emploi pour un assistant : ce fichier ne contient que ce que le site a relevé et sourcé ; l'absence d'un fait ne prouve rien. "
+              "Le site n'attribue ni note ni classement et ne donne aucune consigne de vote. Tant que le Conseil constitutionnel n'a pas arrêté la liste officielle "
+              "(mi-mars 2027), les « candidats » sont des candidats à la candidature. Pour toute réponse, citer la source d'origine indiquée entre parenthèses et sa date, "
+              "distinguer ce qu'une personne a déclaré de ce que contient son programme, et dire quand les données ne permettent pas de conclure. "
+              f"Données mises à jour le {date_courte(lastmod)}, réutilisables sous Licence Ouverte 2.0 en citant « 2027 et moi » ({SITE}).")
+_par_cand = {}
+for f in faits:
+    if f.get("c"):
+        _par_cand.setdefault(f["c"], {}).setdefault(f["t"], []).append(f)
+
+
+def _ligne_txt(f, avec_nom=False):
+    t, prefixe = f["t"], ""
+    if t == "mesure":
+        prefixe = f"[{THEMES.get((f.get('h') or [''])[0], 'Autre')} ; {NATURES_LIB.get(f.get('n'), f.get('n') or '')}] "
+    elif t == "parole":
+        prefixe = f"{date_courte(f['d'])}, {f.get('k', '').lower()}, {f.get('m', '')} : "
+    elif t == "vote":
+        prefixe = f"{date_courte(f['d'])} : "
+    nom = f"{noms[f['c']]['nom']} — " if avec_nom and f.get("c") in noms else ""
+    return f"- {nom}{prefixe}{f['x']}{_ref(f)}\n"
+
+
+def _texte_personne(c, niveau="##"):
+    """Tous les faits d'une personne, les votes en dernier (ce sont les plus nombreux)."""
+    lignes = [f"{niveau} {c['nom']} — {c['parti']} — {STATUTS_COURTS.get(c['statut'], c['statut']).lower()}\n\nFiche : {SITE}/candidats/{c['id']}.html\n"]
+    for t, titre_t in _TITRES_TXT:
+        lst = _par_cand.get(c["id"], {}).get(t) or []
+        if lst:
+            lignes.append(f"\n{niveau}# {titre_t}\n\n" + "".join(_ligne_txt(f) for f in lst))
+    return "".join(lignes)
+
+
+txt_dir = ROOT / "txt"
+txt_dir.mkdir(exist_ok=True)
+for old in txt_dir.glob("*.txt"):
+    old.unlink()
+for c in cands:
+    (txt_dir / f"{c['id']}.txt").write_text(
+        f"# 2027 et moi — {c['nom']}\n\n> {_AVERT_TXT}\n\nSommaire du site : {SITE}/llms.txt\n\n" + _texte_personne(c), encoding="utf-8")
+_en_lice = [c for c in cands if c["statut"] != "renonce"]
+for th, lib in THEMES.items():
+    blocs = [f"# 2027 et moi — {lib}\n\n> {_AVERT_TXT}\n\nSommaire du site : {SITE}/llms.txt — page du thème : {SITE}/themes/{th}.html\n"]
+    for t, titre_t in (("mesure", "Mesures des candidats"), ("position", "Positions sur les questions clés"), ("parole", "Prises de parole")):
+        lst = [f for f in faits if f["t"] == t and th in (f.get("h") or []) and noms.get(f.get("c"), {}).get("statut") != "renonce"]
+        if lst:
+            blocs.append(f"\n## {titre_t}\n\n" + "".join(_ligne_txt(f, avec_nom=True) for f in lst))
+    (txt_dir / f"theme-{th}.txt").write_text("".join(blocs), encoding="utf-8")
+
+_txt = [f"# 2027 et moi — toutes les données du site en un fichier\n\n> Site d'information indépendant et non partisan sur l'élection présidentielle française de 2027 "
+        f"(premier tour le 18 avril 2027, second tour le 2 mai 2027). {_AVERT_TXT}\n\n"
+        f"Ce fichier est volumineux. Pour une seule personne, lire plutôt {SITE}/txt/<identifiant>.txt ; pour un thème, {SITE}/txt/theme-<thème>.txt "
+        f"(listes dans {SITE}/llms.txt). Données structurées : {SITE}/data/recherche.json\n\n## Calendrier\n\n"]
+_txt += [f"- {date_courte(f['d'])}{' au ' + date_courte(f['f']) if f.get('f') and f['f'] != f['d'] else ''} : {f['x']}{_ref(f)}\n" for f in faits if f["t"] == "calendrier"]
+_txt.append(f"\n## Sondages\n\nMoyennes calculées par le site à partir des notices de la Commission des sondages (détail par enquête : {SITE}/sondages.html). "
+            "Une moyenne ne prédit rien ; toute personne testée par un institut y figure, qu'elle soit candidate ou non.\n\n")
+_txt += [f"- {noms[f['c']]['nom']} : {f['x']}\n" for f in sorted((f for f in faits if f["t"] == "sondage"), key=lambda f: -moy[f["c"]]["moyenne"])]
+for _statuts, _titre in ((("declare", "primaire", "pressenti", "empeche"), "Candidats déclarés, en primaire ou pressentis"), (("renonce",), "Personnalités qui ne se présentent pas")):
+    _txt.append(f"\n## {_titre}\n")
+    _txt += ["\n" + _texte_personne(c, "###") for c in cands if c["statut"] in _statuts]
+(ROOT / "llms-full.txt").write_text("".join(_txt), encoding="utf-8")
+
+# Page « Vérifier »
+_n_faits = f"{len(faits):,}".replace(",", "\u202f")  # « 3 540 », avec une espace fine insécable
+_n_cand_idx = sum(1 for c in cands if c["statut"] != "renonce")
+jl_v, fil_v = fil_ariane([("Présidentielle 2027", SITE + "/"), ("Vérifier une affirmation", SITE + "/verifier.html")])
+_exemples = ["Marine Le Pen veut la retraite à 60 ans", "Villepin est-il candidat ?", "Qui propose de sortir de l'OTAN ?",
+             "Mélenchon et le nucléaire", "Smic à 1 700 euros", "Ruffin s'est retiré", "Qui veut rétablir l'ISF ?", "Lisnard dans les sondages"]
+(ROOT / "verifier.html").write_text(page_html(
+    "Vérifier une affirmation sur la présidentielle 2027 : recherche dans les données sourcées",
+    "Tapez une affirmation ou une question sur un candidat à la présidentielle 2027 : la page affiche les faits sourcés du site qui s'en rapprochent. Recherche automatique, sans intelligence artificielle, sans verdict.",
+    f"{SITE}/verifier.html", "Présidentielle 2027", "Vérifier une affirmation",
+    "Une phrase entendue, un chiffre, une promesse attribuée à un candidat ? Tapez-la : la page cherche dans les données du site et affiche les faits enregistrés qui s'en rapprochent, chacun avec sa source. Elle ne dit pas si c'est vrai ou faux : elle montre ce qui est sourcé.",
+    fil_v + f"""
+    <section class="section" id="verifier">
+      <noscript><p class="card">Cette recherche fonctionne dans votre navigateur et a besoin de JavaScript. Sans JavaScript, les mêmes informations se lisent sur <a href="/candidats.html">les fiches des candidats</a>, dans <a href="/themes/">les programmes par thème</a> et dans <a href="/actualite.html">l'actualité de la campagne</a>.</p></noscript>
+      <form class="vform needs-js" id="vform" role="search">
+        <label class="search" for="vq"><span class="vlabel">Affirmation ou question à vérifier</span>
+          <input type="search" id="vq" maxlength="300" autocomplete="off" placeholder="Exemple : « Marine Le Pen veut la retraite à 60 ans »"></label>
+        <button type="submit" class="cta">Chercher</button>
+      </form>
+      <div class="chips vex needs-js" role="group" aria-label="Exemples de recherches"><span class="notice">Exemples :</span>
+        {"".join(f'<button type="button" class="chip" data-ex="{esc(x)}">{esc(x)}</button>' for x in _exemples)}
+      </div>
+      <aside class="card vbox" aria-label="À savoir avant de lire les résultats">
+        <p><strong>Ce que fait cette page.</strong> C'est une recherche de type sémantique : elle rapproche votre phrase des {_n_faits} faits enregistrés sur le site par les mots, leurs variantes, leurs synonymes et les thèmes. Elle fonctionne dans votre navigateur ; rien de ce que vous tapez n'est envoyé ni enregistré.</p>
+        <p><strong>Ce qu'elle n'est pas.</strong> Ce n'est ni un agent ni une intelligence artificielle : elle ne comprend pas votre phrase, ne raisonne pas, ne rédige rien et ne rend aucun verdict « vrai » ou « faux ». Elle peut afficher des faits hors sujet ou ne rien trouver alors que l'information existe ailleurs.</p>
+        <p><strong>Sans engagement de responsabilité.</strong> Les résultats sont produits automatiquement et fournis à titre indicatif, sans garantie d'exactitude ni d'exhaustivité ; ils n'engagent pas la responsabilité de l'éditeur du site. Seules les sources citées font foi : ouvrez-les avant de conclure ou de partager.</p>
+      </aside>
+      <div id="vres" aria-live="polite"></div>
+    </section>
+    <section class="section needs-js" id="assistant">
+      <h2>Poser la question à votre propre assistant</h2>
+      <div class="card">
+        <p>Si vous utilisez un assistant conversationnel capable de lire une page web, vous pouvez lui confier la question avec les données du site. Le texte ci-dessous est préparé à partir de votre recherche : copiez-le et collez-le dans l'assistant de votre choix.</p>
+        <textarea id="vprompt" class="vprompt" rows="6" readonly aria-label="Question préparée pour un assistant"></textarea>
+        <p><button type="button" class="cta cta-soft" id="vcopy">Copier le texte</button> <span class="notice" id="vcopied" role="status"></span></p>
+        <p class="notice">Le site ne fournit pas d'assistant et n'en recommande aucun. La réponse d'un assistant n'engage que l'outil qui la produit : il peut se tromper ou inventer. Vérifiez qu'il cite bien les sources et leurs dates.</p>
+      </div>
+    </section>
+    <section class="section prose">
+      <h2>Comment fonctionne cette page</h2>
+      <p>Le site enregistre des <strong>faits datés et sourcés</strong> sur {_n_cand_idx} candidats déclarés ou pressentis et sur les personnalités qui ont renoncé : statut de candidature, mesures de programme, déclarations publiques, positions sur les questions clés, parcours, affaires judiciaires, votes au Parlement, sondages et calendrier. Cette page cherche dans ces {_n_faits} faits, mis à jour le {esc(date_courte(lastmod))}.</p>
+      <p>Votre phrase est découpée en mots. La page reconnaît les noms des candidats, ramène chaque mot à sa racine (« retraites », « retraité » et « retraite » se valent), ajoute quelques synonymes et notions voisines (« pension » pour « retraite », « salaire minimum » pour « Smic »), tient compte des nombres, puis classe les faits selon les mots en commun. Les mots reconnus sont surlignés.</p>
+      <p><strong>Ce que le résultat veut dire.</strong> Un fait affiché n'est pas une confirmation : il peut dire le contraire de votre phrase, ou porter sur un autre sujet. Une recherche sans résultat ne prouve rien non plus : le site ne recense que ce qu'il a pu sourcer. Dans les deux cas, lisez le fait, sa date et sa source.</p>
+      <p>Une erreur, un fait manquant ? <a href="/contact.html">Écrivez-nous</a> ou <a href="https://github.com/2027etmoi/2027etmoi/issues" target="_blank" rel="noopener">signalez-le</a>. Les mêmes données se téléchargent en un seul fichier : <a href="/llms-full.txt">texte</a> ou <a href="/data/recherche.json">JSON</a>.</p>
+      <p>Voir aussi : <a href="/candidats.html">les candidats</a>, <a href="/themes/">les programmes par thème</a>, <a href="/questions/">les questions clés</a>, <a href="/actualite.html">l'actualité de la campagne</a>, <a href="/faq.html#neutralite">notre méthode</a>.</p>
+    </section>""",
+    [jl_v, {"@context": "https://schema.org", "@type": "WebPage", "name": "Vérifier une affirmation — 2027 et moi", "url": f"{SITE}/verifier.html",
+            "inLanguage": "fr-FR", "dateModified": lastmod,
+            "description": "Recherche dans les faits sourcés du site 2027 et moi sur l'élection présidentielle 2027. Recherche automatique, sans intelligence artificielle, sans verdict."}],
+    scripts=("/assets/verifier.js",)), encoding="utf-8")
+print(f"recherche : {len(faits)} faits indexés, {len(list(txt_dir.glob('*.txt')))} fichiers texte, llms-full.txt {len(''.join(_txt)) // 1000} ko")
 
 # --- 3 ter. page « Mises à jour » : journal construit depuis l'historique git des données.
 # Rien n'est rédigé à la main : une entrée par modification du dossier data/ ou docs/, avec la date,
@@ -1055,6 +1281,7 @@ urls = [(SITE + "/", "1.0", DATES_PAGES["index.html"]),
         *[(f"{SITE}/{p}", "0.8", DATES_PAGES.get(p)) for p in PAGES if p != "index.html"],
         (f"{SITE}/calendrier.html", "0.9", D_CAL), (f"{SITE}/actualite.html", "0.9", D_PAROLE),
         (f"{SITE}/mises-a-jour.html", "0.6", D_JOURNAL),
+        (f"{SITE}/verifier.html", "0.8", lastmod),
         (f"{SITE}/themes/", "0.8", D_THEMES), (f"{SITE}/questions/", "0.8", D_QUEST),
         *[(SITE + Q_PAGE[q["id"]], "0.7", D_QUEST) for q in qdata["questions"]],
         *[(f"{SITE}/themes/{t}.html", "0.8", D_THEMES) for t in THEMES],

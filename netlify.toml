@@ -17,6 +17,18 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000"
 
+# Versions texte destinées aux assistants : mêmes informations que les pages, à ne pas indexer en double
+[[headers]]
+  for = "/txt/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Cache-Control = "public, max-age=300"
+
+[[headers]]
+  for = "/llms-full.txt"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 [[headers]]
   for = "/data/*"
   [headers.values]

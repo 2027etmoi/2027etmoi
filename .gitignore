@@ -8,5 +8,9 @@
 /actualite.xml
 /mises-a-jour.html
 /llms.txt
+/llms-full.txt
+/txt/
+/verifier.html
+/data/recherche.json
 /rapport.md
 __pycache__/
