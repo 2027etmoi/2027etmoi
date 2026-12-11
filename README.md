@@ -14,6 +14,7 @@ Site d'information indépendant et non partisan sur l'élection présidentielle 
 | `sondages.html` | Moyenne des intentions de vote et détail de chaque sondage |
 | `donnees.html` | Candidatures en données : déclaration, désignation, programme, chiffrage, sondages, temps de parole, évaluations externes — sans note ni classement |
 | `faq.html` | Questions fréquentes sourcées : règles de l'élection, sondages, programmes, méthode du site |
+| `verifier.html` | Vérifier une affirmation : recherche dans tous les faits du site, faite dans le navigateur (générée par le build ; ni agent ni IA, aucun verdict) |
 
 ## Données
 
@@ -28,6 +29,8 @@ data/temps-parole.json       temps de parole TV/radio par mois (Arcom), produit 
 data/questions.json          questions clés et positions sourcées des candidats
 data/votes.json              votes nominatifs au Parlement (AN, Sénat, PE), fusion de votes-an/senat/pe.json
 ```
+
+Fichiers produits par le build, non suivis par git : `data/recherche.json` (index de la page Vérifier), `txt/<id>.txt` et `txt/theme-<thème>.txt` (versions texte pour les assistants), `llms.txt` et `llms-full.txt`. Méthode : [docs/methode-verifier.md](docs/methode-verifier.md).
 
 Méthode des données de candidature et des évaluations : [docs/methode-candidatures.md](docs/methode-candidatures.md). Recherches à reprendre : [docs/TODO-recherches.md](docs/TODO-recherches.md) et [docs/a-verifier.md](docs/a-verifier.md) (généré par `python3 scripts/a_verifier.py`).
 
