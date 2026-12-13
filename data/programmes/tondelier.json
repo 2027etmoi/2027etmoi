@@ -1,6 +1,6 @@
 {
   "id": "tondelier",
-  "mise_a_jour": "2026-11-18",
+  "mise_a_jour": "2026-12-13",
   "programme": {
     "titre": "Programme des Écologistes pour 2027 et « 21 priorités » pour la gauche",
     "url": "https://www.marinetondelier.fr/le-programme",
@@ -23,6 +23,10 @@
     {
       "texte": "Le 17 avril 2026, a proposé aux autres partis de gauche (hors LFI) un « socle » programmatique de 21 priorités.",
       "source": { "titre": "France 24 (AFP)", "url": "https://www.france24.com/fr/info-en-continu/20260417-pr%C3%A9sidentielle-tondelier-propose-un-socle-programmatique-aux-autres-partis-de-gauche", "date": "2026-04-17" }
+    },
+    {
+      "texte": "A retiré sa candidature le 13 décembre 2026, après l'approbation par les adhérents des Écologistes de l'accord de coalition avec La France insoumise ; les mesures recensées ici sont celles relevées pendant sa candidature.",
+      "source": { "titre": "franceinfo — Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle", "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html", "date": "2026-12-13" }
     }
   ],
   "mesures": [

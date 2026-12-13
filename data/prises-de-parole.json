@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-11",
+  "mise_a_jour": "2026-12-13",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2541,6 +2541,23 @@
         "campagne"
       ],
       "verifie_le": "2026-12-11"
+    },
+    {
+      "id": "tondelier",
+      "date": "2026-12-13",
+      "type": "conference",
+      "media": "Siège des Écologistes (Paris)",
+      "emission": "Conférence de presse sur le résultat du vote des adhérents",
+      "titre": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+      "declare": [
+        "Annonce que les adhérents ont approuvé « à 67 % des suffrages exprimés l'accord de coalition signé avec la France insoumise », avec une participation de 75 %.",
+        "« Je quitte la course à l'Élysée, mais sûrement pas le débat présidentiel »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-13"
     }
   ],
   "a_verifier": [

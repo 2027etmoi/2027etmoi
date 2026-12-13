@@ -1,6 +1,6 @@
 {
   "id": "tondelier",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-13",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Huma2023MarineTondelier_%28cropped%29.jpg/500px-Huma2023MarineTondelier_%28cropped%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",
@@ -11,7 +11,7 @@
     "legende": "Marine Tondelier à la Fête de l'Humanité, septembre 2023"
   },
   "presentation": {
-    "texte": "Marine Tondelier est secrétaire nationale des Écologistes (ex-EELV) depuis 2022 et conseillère régionale des Hauts-de-France depuis 2021. Elle a longtemps été élue d'opposition à Hénin-Beaumont (Pas-de-Calais) et a participé en 2024 à la création du Nouveau Front populaire. Sa candidature à l'élection présidentielle de 2027 est maintenue par son parti ; un référendum interne est prévu du 10 au 13 décembre 2026 pour choisir entre une candidature autonome et un retrait au profit d'un autre candidat.",
+    "texte": "Marine Tondelier est secrétaire nationale des Écologistes (ex-EELV) depuis 2022 et conseillère régionale des Hauts-de-France depuis 2021. Elle a longtemps été élue d'opposition à Hénin-Beaumont (Pas-de-Calais) et a participé en 2024 à la création du Nouveau Front populaire. Candidate déclarée à l'élection présidentielle de 2027 depuis octobre 2025, elle a retiré sa candidature le 13 décembre 2026, après l'approbation par les adhérents de son parti (67 % des suffrages exprimés) de l'accord de coalition avec La France insoumise, qui prévoit le soutien à la candidature de Jean-Luc Mélenchon.",
     "sources": [
       {
         "titre": "Wikipédia – Marine Tondelier",
@@ -19,9 +19,9 @@
         "date": "2026-09-22"
       },
       {
-        "titre": "Journal du Net – Référendum interne des Écologistes sur la candidature de Marine Tondelier à la présidentielle de 2027",
-        "url": "https://www.journaldunet.com/business/action-publique/1555211-referendum-interne-des-ecologistes-sur-la-candidature-de-marine-tondelier-a-la-presidentielle-de-2027/",
-        "date": "2026-09-22"
+        "titre": "franceinfo — Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+        "date": "2026-12-13"
       }
     ]
   },
@@ -35,6 +35,15 @@
     }
   },
   "parcours_politique": [
+    {
+      "periode": "2026",
+      "texte": "Annonce le 30 novembre 2026 un accord de coalition avec La France insoumise. Après son approbation par les adhérents des Écologistes (67 % des suffrages exprimés, participation de 75 % selon le parti), retire sa candidature à la présidentielle le 13 décembre 2026.",
+      "source": {
+        "titre": "franceinfo — Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+        "date": "2026-12-13"
+      }
+    },
     {
       "periode": "2025-2026",
       "texte": "Candidate déclarée le 22 octobre 2025 et désignée le 8 décembre 2025 par Les Écologistes pour la primaire de la gauche. Après l'abandon de la primaire, sa candidature à la présidentielle de 2027 est maintenue.",
@@ -144,6 +153,7 @@
     "Fin des mandats municipal et communautaire au 22 mars 2026 selon l'infobox Wikipédia : le motif (non-candidature ou défaite) n'est pas confirmé.",
     "Vignette : les vignettes de 400 px sont refusées par Wikimedia (HTTP 400). La vignette de 500 px a été vérifiée (HTTP 200).",
     "Recherche de presse incomplète : quota de recherche web épuisé. Faire une recherche systématique (« Marine Tondelier enquête », « condamnée »).",
-    "Affaire « Nouvelles du Front » publiée le 22/09/2026 (lot 1). Aucun pourvoi en cassation n'est mentionné par France 3 (19/01/2022) ; non recherché plus avant."
+    "Affaire « Nouvelles du Front » publiée le 22/09/2026 (lot 1). Aucun pourvoi en cassation n'est mentionné par France 3 (19/01/2022) ; non recherché plus avant.",
+    "Retrait du 13 décembre 2026 : Marine Tondelier annonce un dispositif de campagne commun présenté le 14 décembre (Public Sénat) ; son rôle dans la campagne de Jean-Luc Mélenchon est à suivre. Entretien au Grand Jury RTL-Public Sénat-Ouest-France du 13 décembre non recensé dans les prises de parole (postérieur au retrait)."
   ]
 }

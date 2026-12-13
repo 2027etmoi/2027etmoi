@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 672 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 673 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -377,6 +377,7 @@ Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Vignette : les vignettes de 400 px sont refusées par Wikimedia (HTTP 400). La vignette de 500 px a été vérifiée (HTTP 200).
 - [ ] Recherche de presse incomplète : quota de recherche web épuisé. Faire une recherche systématique (« Marine Tondelier enquête », « condamnée »).
 - [ ] Affaire « Nouvelles du Front » publiée le 22/09/2026 (lot 1). Aucun pourvoi en cassation n'est mentionné par France 3 (19/01/2022) ; non recherché plus avant.
+- [ ] Retrait du 13 décembre 2026 : Marine Tondelier annonce un dispositif de campagne commun présenté le 14 décembre (Public Sénat) ; son rôle dans la campagne de Jean-Luc Mélenchon est à suivre. Entretien au Grand Jury RTL-Public Sénat-Ouest-France du 13 décembre non recensé dans les prises de parole (postérieur au retrait).
 
 ### Dominique de Villepin (`data/biographies/villepin.json`)
 
