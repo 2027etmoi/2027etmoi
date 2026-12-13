@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-11 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 659 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 672 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -361,6 +361,16 @@ Généré le 2026-12-11 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Surveillance de Fakir par Bernard Squarcini pour le compte de LVMH : François Ruffin y est victime, non mis en cause. Non retenu.
 - [ ] Recherche de presse incomplète : quota de recherche web épuisé. Vérifier s'il existe des procédures récentes (2024-2026).
 
+### Tristan Samis (`data/biographies/samis.json`)
+
+- [ ] Fiche créée le 13 décembre 2026 après un signalement reçu par courriel du candidat le 12 décembre 2026. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées le 13 décembre 2026.
+- [ ] Parcours fondé sur les seules déclarations du candidat (site de campagne) : aucun article de presse ni source tierce trouvés sur son parcours (recherches du 13 décembre 2026).
+- [ ] Absent au 13 décembre 2026 des recensements de candidats de franceinfo (37 candidats) et de LCP, et de la page Wikipédia des candidatures ; pas d'article Wikipédia.
+- [ ] Date et lieu de naissance non publiés (« 60 ans », « Deux-Sèvres » selon le site au 12 décembre 2026) : champ naissance omis. Situation familiale mentionnée sur le site, non reprise.
+- [ ] Aucune photo sur Wikimedia Commons au 13 décembre 2026 : champ photo omis. Le candidat propose d'y déposer un portrait sous licence libre : à revérifier.
+- [ ] Date de déclaration de candidature non établie : la plus ancienne page datée du site est du 21 novembre 2026.
+- [ ] Aucune association de financement ni mandataire identifié sous le nom « Une Autre Voix 2027 » dans l'Annuaire des entreprises (recherche du 13 décembre 2026).
+
 ### Marine Tondelier (`data/biographies/tondelier.json`)
 
 - [ ] Fin des mandats municipal et communautaire au 22 mars 2026 selon l'infobox Wikipédia : le motif (non-candidature ou défaite) n'est pas confirmé.
@@ -678,6 +688,15 @@ Généré le 2026-12-11 par `python3 scripts/a_verifier.py` à partir des champs
 
 - [ ] Rémunération du président au SMIC : rapportée par Orange/AFP ; le cahier « Séparer l'argent de l'État » parle seulement d'une « cohérence du salaire du Président avec l'échelle des salaires ».
 - [ ] Le référendum sur la taxe sur les dividendes fait partie d'un ensemble de propositions de la Convention citoyenne pour le climat que le candidat propose de soumettre à référendum (avec l'interdiction de la publicité pour les produits les plus polluants et des vols intérieurs quand le train fait moins de 4 h).
+
+### Tristan Samis (`data/programmes/samis.json`)
+
+- [ ] Retraites : la page « Les 19 thèmes » (21 novembre 2026) indique « pas de position personnelle » sur l'âge de départ et la durée de cotisation, alors que la page « Retraites » (6 décembre 2026) formule « ma proposition » de 62 ans et 42 annuités. La page la plus récente et la plus précise est retenue ; à revérifier si le site est harmonisé.
+- [ ] Financement des retraites : le simulateur du site présente plusieurs scénarios (CSG sur les revenus du capital, impôt plancher sur les très hauts patrimoines, taxe sur les transactions financières, rachats d'actions) sans en retenir un : aucun taux n'est repris.
+- [ ] Formules générales non reprises comme mesures : « La santé est un droit, qui ne doit pas être dicté par les coûts », « L'éducation ne doit pas être guidée par l'argent », « Arrêter de présenter l'Europe comme le bouc émissaire de nos malheurs », « S'appuyer beaucoup sur ceux qui savent déjà faire, comme les Restos du cœur », idées sur la jeunesse et les programmes scolaires.
+- [ ] Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.
+- [ ] Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.
+- [ ] Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat.
 
 ### Marine Tondelier (`data/programmes/tondelier.json`)
 
