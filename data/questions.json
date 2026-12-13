@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-10-11",
+  "mise_a_jour": "2026-12-13",
   "echelle": [
     "pour",
     "plutot_pour",
@@ -2866,6 +2866,26 @@
           "titre": "Assemblée nationale – scrutin public n° 8431 (PPL protection des mineurs sur les réseaux sociaux, texte de la CMP)",
           "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431",
           "date": "2026-07-21"
+        }
+      }
+    },
+    "samis": {
+      "q05": {
+        "position": "pour",
+        "resume": "Propose de « revenir à un départ à 62 ans avec 42 années de cotisation », financé jusqu'en 2035 par le capital ; une convention citoyenne déciderait de la suite. Sa page « Les 19 thèmes » indique par ailleurs « pas de position personnelle » sur l'âge de départ.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
+          "url": "https://uneautrevoix2027.fr/retraites.html",
+          "date": "2026-12-06"
+        }
+      },
+      "q19": {
+        "position": "pour",
+        "resume": "Répond « oui » à la possibilité pour les citoyens de déclencher un référendum ou une convention citoyenne par pétition, « par exemple d'un million de signataires » ; le seuil serait fixé par une convention de citoyens tirés au sort.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
+          "url": "https://uneautrevoix2027.fr/conventions.html",
+          "date": "2026-12-12"
         }
       }
     }

@@ -1,0 +1,69 @@
+{
+  "id": "samis",
+  "mise_a_jour": "2026-12-13",
+  "presentation": {
+    "texte": "Tristan Samis, 60 ans, vit dans les Deux-Sèvres et se présente comme responsable qualité dans l'aéronautique depuis plus de vingt ans, selon son site de campagne. Il dit n'appartenir à aucun parti et n'avoir jamais exercé de mandat électif. Il se déclare candidat à l'élection présidentielle de 2027 avec la démarche « Une Autre Voix 2027 », qui confierait les décisions à des conventions de citoyens tirés au sort.",
+    "sources": [
+      {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-12"
+      },
+      {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
+        "url": "https://uneautrevoix2027.fr/conventions.html",
+        "date": "2026-12-12"
+      }
+    ]
+  },
+  "parcours_politique": [
+    {
+      "periode": "2026",
+      "texte": "Candidat déclaré à l'élection présidentielle de 2027, « sans parti ni étiquette ». Dit n'appartenir à aucun parti politique et n'avoir jamais exercé de mandat électif.",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "periode": "28 novembre 2026",
+      "texte": "Répond au pacte adressé aux candidats déclarés par le collectif Veto citoyen, qui publie sa réponse.",
+      "source": {
+        "titre": "Veto citoyen — Suivi des réponses des candidats au pacte (réponse de Tristan Samis reçue le 28 novembre 2026)",
+        "url": "https://veto-citoyen.fr/suivi",
+        "date": "2026-11-28"
+      }
+    }
+  ],
+  "parcours_professionnel": [
+    {
+      "periode": "Depuis plus de 20 ans",
+      "texte": "Responsable qualité dans l'aéronautique, selon son site de campagne, qui précise qu'il exerce toujours ce métier. Employeur non publié.",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "periode": "Non daté",
+      "texte": "Dit avoir travaillé, après son service militaire en Allemagne, dans le commerce, dans les assurances, puis comme ascensoriste, avant d'entrer dans « une grande entreprise japonaise ».",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-12"
+      }
+    }
+  ],
+  "affaires": [],
+  "a_verifier": [
+    "Fiche créée le 13 décembre 2026 après un signalement reçu par courriel du candidat le 12 décembre 2026. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées le 13 décembre 2026.",
+    "Parcours fondé sur les seules déclarations du candidat (site de campagne) : aucun article de presse ni source tierce trouvés sur son parcours (recherches du 13 décembre 2026).",
+    "Absent au 13 décembre 2026 des recensements de candidats de franceinfo (37 candidats) et de LCP, et de la page Wikipédia des candidatures ; pas d'article Wikipédia.",
+    "Date et lieu de naissance non publiés (« 60 ans », « Deux-Sèvres » selon le site au 12 décembre 2026) : champ naissance omis. Situation familiale mentionnée sur le site, non reprise.",
+    "Aucune photo sur Wikimedia Commons au 13 décembre 2026 : champ photo omis. Le candidat propose d'y déposer un portrait sous licence libre : à revérifier.",
+    "Date de déclaration de candidature non établie : la plus ancienne page datée du site est du 21 novembre 2026.",
+    "Aucune association de financement ni mandataire identifié sous le nom « Une Autre Voix 2027 » dans l'Annuaire des entreprises (recherche du 13 décembre 2026)."
+  ]
+}

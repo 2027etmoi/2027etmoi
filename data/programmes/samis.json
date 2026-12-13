@@ -1,0 +1,317 @@
+{
+  "id": "samis",
+  "mise_a_jour": "2026-12-13",
+  "programme": {
+    "titre": "Une Autre Voix 2027 — « Les 19 thèmes » et « Les conventions citoyennes » (site de campagne)",
+    "url": "https://uneautrevoix2027.fr/themes.html",
+    "etat": "partiel",
+    "note": "Au 13 décembre 2026, pas de programme au sens habituel : le candidat publie par thème des « idées à débattre » et indique que des conventions de citoyens tirés au sort décideraient. Elles sont recensées ici comme ses propositions."
+  },
+  "reperes": [
+    {
+      "texte": "Présente ses idées comme « des pistes à débattre » : « Ce sont les conventions qui décident, pas moi. »",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
+        "url": "https://uneautrevoix2027.fr/conventions.html",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "texte": "Sur l'immigration et l'intégration comme sur le numérique et l'IA, n'avance aucune idée : « ce thème est entièrement ouvert aux citoyens ».",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "texte": "Dit n'avoir « pas d'ambition personnelle à être élu » et rechercher les 500 parrainages d'élus.",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-12"
+      }
+    }
+  ],
+  "mesures": [
+    {
+      "theme": "institutions",
+      "texte": "Sur chaque grand sujet, une convention de citoyens tirés au sort, éclairée par des experts de quatorze disciplines, délibère et décide ; le Parlement met en forme et vote les lois qui en sont issues.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
+        "url": "https://uneautrevoix2027.fr/conventions.html",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Première convention citoyenne, dite « mère », chargée de fixer les règles des conventions, les sujets soumis au référendum et, si nécessaire, les modifications de la Constitution.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
+        "url": "https://uneautrevoix2027.fr/conventions.html",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Déclenchement d'une convention citoyenne ou d'un référendum par une pétition, par exemple d'un million de signataires ; le seuil serait fixé par la convention « mère ».",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
+        "url": "https://uneautrevoix2027.fr/conventions.html",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Reconnaissance du vote blanc « comme un vrai choix » ; sa prise en compte dans les suffrages exprimés et ses conséquences seraient fixées par la convention « mère ».",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "retraites",
+      "texte": "Retour à un âge légal de départ de 62 ans avec 42 années de cotisation, financé jusqu'en 2035 surtout par le capital et les très hauts patrimoines ; une convention citoyenne déciderait de la suite.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
+        "url": "https://uneautrevoix2027.fr/retraites.html",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "theme": "retraites",
+      "texte": "Pour financer les retraites : aucun prélèvement nouveau sur les salaires jusqu'à 4 000 euros nets par mois, ni baisse ou sous-indexation des pensions, ni hausse de la TVA.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
+        "url": "https://uneautrevoix2027.fr/retraites.html",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "theme": "retraites",
+      "texte": "Évaluer, chiffres à l'appui, si une gestion publique des EHPAD, sans recherche de rentabilité, servirait mieux les résidents.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Budget voté sur cinq ans, pour inscrire les dépenses dans des trajectoires à moyen terme.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Emprunt auprès des Français, mieux rémunéré que le livret A.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Taxation des flux d'argent, par exemple vers les holdings, pour réduire le contournement fiscal.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Évaluation systématique et publique de l'efficacité des dépenses.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "travail",
+      "texte": "Salaires négociés par branche entre partenaires sociaux.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "travail",
+      "texte": "Priorité à l'apprentissage par l'alternance, aux métiers non délocalisables et à l'artisanat.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "logement",
+      "texte": "Rénovation des logements fermés et inoccupés, pour les remettre rapidement sur le marché et contenir les loyers.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "logement",
+      "texte": "Simplification des normes et des autorisations ; logement et urbanisme confiés aux territoires.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "sante",
+      "texte": "Formation et recrutement de soignants, développement des centres de santé pluridisciplinaires, santé mentale érigée en « grande cause ».",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Un guichet humain de service public à moins de 20 minutes, y compris dans les agglomérations.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Aucune fermeture de service public sans accord local et solution de remplacement.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Répartition des compétences clarifiée entre l'État, les régions, les départements et les communes, avec une fiscalité propre.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Aide accrue aux petits agriculteurs produisant pour les circuits courts et locaux ; hausse des commandes publiques (cantines scolaires, hôpitaux) auprès des filières agricoles locales.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "securite",
+      "texte": "Rétablissement de la police de proximité.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "securite",
+      "texte": "Moyens accrus et indépendance renforcée pour la justice ; jugements rapides, avec des peines éducatives pour les petits délits.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Revalorisation de l'artisanat, des CAP et des BEP.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Rythmes scolaires repensés, par exemple des cours le matin de 8 h à 13 h, puis le sport, les arts et les autres activités l'après-midi.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "ecologie",
+      "texte": "Création et soutien de filières de géothermie, avec des formations et des emplois non délocalisables.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "international",
+      "texte": "Favorable à une Europe « à deux vitesses », notamment pour la défense.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    },
+    {
+      "theme": "societe",
+      "texte": "Service public de radio et de télévision « fort » ; réductions sur la culture pour les moins de 25 ou 30 ans.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-11-21"
+      }
+    }
+  ],
+  "ressources": [],
+  "a_verifier": [
+    "Retraites : la page « Les 19 thèmes » (21 novembre 2026) indique « pas de position personnelle » sur l'âge de départ et la durée de cotisation, alors que la page « Retraites » (6 décembre 2026) formule « ma proposition » de 62 ans et 42 annuités. La page la plus récente et la plus précise est retenue ; à revérifier si le site est harmonisé.",
+    "Financement des retraites : le simulateur du site présente plusieurs scénarios (CSG sur les revenus du capital, impôt plancher sur les très hauts patrimoines, taxe sur les transactions financières, rachats d'actions) sans en retenir un : aucun taux n'est repris.",
+    "Formules générales non reprises comme mesures : « La santé est un droit, qui ne doit pas être dicté par les coûts », « L'éducation ne doit pas être guidée par l'argent », « Arrêter de présenter l'Europe comme le bouc émissaire de nos malheurs », « S'appuyer beaucoup sur ceux qui savent déjà faire, comme les Restos du cœur », idées sur la jeunesse et les programmes scolaires.",
+    "Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.",
+    "Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.",
+    "Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-11-01",
+  "mise_a_jour": "2026-12-13",
   "candidats": [
     {
       "id": "melenchon",
@@ -1370,6 +1370,29 @@
       ],
       "liens": {},
       "verifie_le": "2026-12-02"
+    },
+    {
+      "id": "samis",
+      "nom": "Tristan Samis",
+      "parti": "Sans parti (démarche Une Autre Voix 2027)",
+      "bloc": "autre",
+      "statut": "declare",
+      "statut_detail": "Sans parti ni mandat électif. Se déclare candidat sur son site de campagne, « Une Autre Voix 2027 », et dit rechercher les 500 parrainages d'élus. Sa réponse du 28 novembre 2026 figure dans le suivi des candidats déclarés publié par le collectif Veto citoyen. Absent des recensements de franceinfo et de LCP et de la page Wikipédia des candidatures au 13 décembre 2026.",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-12"
+      },
+      "propositions": [
+        "Sur chaque grand sujet, une convention de citoyens tirés au sort, éclairée par des experts, décide ; le Parlement vote les lois qui en sont issues.",
+        "Déclenchement d'une convention citoyenne ou d'un référendum par pétition, par exemple d'un million de signataires.",
+        "Retour à la retraite à 62 ans avec 42 années de cotisation, financé jusqu'en 2035 surtout par le capital."
+      ],
+      "liens": {
+        "campagne": "https://uneautrevoix2027.fr/",
+        "youtube": "https://www.youtube.com/@uneautrevoix2027"
+      },
+      "verifie_le": "2026-12-13"
     }
   ]
 }
