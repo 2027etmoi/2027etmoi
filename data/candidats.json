@@ -7,11 +7,11 @@
       "parti": "La France insoumise",
       "bloc": "gauche",
       "statut": "declare",
-      "statut_detail": "Candidature annoncée au 20 h de TF1 le 3 mai 2026. Soutenu par le NPA-l'Anticapitaliste et par Génération.s. Un accord de coalition conclu avec Les Écologistes, annoncé le 30 novembre 2026, prévoit leur soutien à sa candidature ; il reste soumis au vote de leurs adhérents du 10 au 13 décembre.",
+      "statut_detail": "Candidature annoncée au 20 h de TF1 le 3 mai 2026. Soutenu par le NPA-l'Anticapitaliste, par Génération.s et par Les Écologistes : leurs adhérents ont approuvé le 13 décembre 2026, à 67 % des suffrages exprimés, l'accord de coalition annoncé le 30 novembre, et Marine Tondelier a retiré sa candidature.",
       "source": {
-        "titre": "LCP — Présidentielle, législatives, Ukraine, 6e République : ce que contient l'accord entre les insoumis et les écologistes",
-        "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
-        "date": "2026-12-01"
+        "titre": "franceinfo — Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+        "date": "2026-12-13"
       },
       "propositions": [
         "Rétablissement et renforcement de l'impôt de solidarité sur la fortune (ISF), avec un volet climatique visant les gros pollueurs.",
@@ -28,7 +28,7 @@
         "youtube": "https://www.youtube.com/@JLMelenchon",
         "wikipedia": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-13"
     },
     {
       "id": "faure",
@@ -355,12 +355,12 @@
       "nom": "Marine Tondelier",
       "parti": "Les Écologistes",
       "bloc": "ecolo",
-      "statut": "declare",
-      "statut_detail": "Toujours officiellement candidate. Annonce le 30 novembre 2026, au journal de 20 heures de France 2, un accord de coalition avec La France insoumise et dit vouloir « faire campagne pour que Jean-Luc Mélenchon soit au deuxième tour (…) et gagne ». L'accord, qui prévoit le soutien des Écologistes à sa candidature, est soumis au vote des adhérents du 10 au 13 décembre : « ce sont les électeurs écologistes qui décideront ».",
+      "statut": "renonce",
+      "statut_detail": "Retire sa candidature le 13 décembre 2026 : « Je quitte la course à l'Élysée, mais sûrement pas le débat présidentiel ». Les adhérents des Écologistes ont approuvé à 67 % des suffrages exprimés, avec une participation de 75 % selon le parti, l'accord de coalition conclu avec La France insoumise, qui prévoit leur soutien à la candidature de Jean-Luc Mélenchon. Elle était candidate déclarée depuis le 22 octobre 2025.",
       "source": {
-        "titre": "franceinfo — Marine Tondelier annonce que Les Écologistes ont conclu un accord avec LFI",
-        "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
-        "date": "2026-11-30"
+        "titre": "franceinfo — Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html",
+        "date": "2026-12-13"
       },
       "propositions": [
         "Augmentation du SMIC (montant non précisé) et indexation des bas salaires sur l'inflation.",
@@ -374,7 +374,7 @@
         "instagram": "https://www.instagram.com/marinetondelier",
         "wikipedia": "https://fr.wikipedia.org/wiki/Marine_Tondelier"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-13"
     },
     {
       "id": "batho",
