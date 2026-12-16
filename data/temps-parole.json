@@ -1,9 +1,9 @@
 {
-  "mise_a_jour": "2026-11-09",
+  "mise_a_jour": "2026-12-16",
   "source": {
     "titre": "Arcom — relevés des temps de parole hors périodes électorales",
     "url": "https://www.arcom.fr/temps-parole/hors-elections/recherche/source/2026",
-    "date": "2026-11-06"
+    "date": "2026-12-16"
   },
   "fichiers": [
     {
@@ -50,6 +50,11 @@
       "mois": "2026-09",
       "url": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-09-2026_30-09-2026.csv",
       "publie_le": "2026-11-06"
+    },
+    {
+      "mois": "2026-10",
+      "url": "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/Export_web_Personnalites_avec_seuil_01-10-2026_31-10-2026.csv",
+      "publie_le": "2026-12-16"
     }
   ],
   "mesure": "Temps de parole (seule mesure des fichiers Arcom hors période électorale), en minutes : somme de toutes les durées affichées pour la personnalité dans le fichier « Temps de parole des personnalités politiques » du mois, sur les 24 services relevés (TV : TF1, France 2, France 3, France 5, M6, TMC, T18, Novo19, RMC Life, RMC Découverte, RMC Story, BFMTV, CNews, LCI, franceinfo: ; radio : France Info, France Culture, France Inter, Radio Classique, BFM Business, RMC, RTL, Europe 1, Sud Radio) et les trois types d'émission (JTF, MAG, PROG). tv = chaînes généralistes + chaînes d'information ; radio = radios ; total = tv + radio.",
@@ -62,7 +67,8 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
   "candidats": {
     "melenchon": {
@@ -112,6 +118,11 @@
           "tv": 1118.8,
           "radio": 259.7,
           "total": 1378.5
+        },
+        "2026-10": {
+          "tv": 586.3,
+          "radio": 176.8,
+          "total": 763.1
         }
       }
     },
@@ -162,6 +173,11 @@
           "tv": 165.6,
           "radio": 84.7,
           "total": 250.3
+        },
+        "2026-10": {
+          "tv": 342.6,
+          "radio": 175.7,
+          "total": 518.3
         }
       }
     },
@@ -212,56 +228,11 @@
           "tv": 466.1,
           "radio": 124.2,
           "total": 590.3
-        }
-      }
-    },
-    "ruffin": {
-      "nom_arcom": "RUFFIN François",
-      "par_mois": {
-        "2026-01": {
-          "tv": 54.6,
-          "radio": 17.2,
-          "total": 71.8
         },
-        "2026-02": {
-          "tv": 21.4,
-          "radio": 19.1,
-          "total": 40.5
-        },
-        "2026-03": {
-          "tv": 9.9,
-          "radio": null,
-          "total": 9.9
-        },
-        "2026-04": {
-          "tv": 8.6,
-          "radio": 26.7,
-          "total": 35.3
-        },
-        "2026-05": {
-          "tv": 79.5,
-          "radio": 95.1,
-          "total": 174.6
-        },
-        "2026-06": {
-          "tv": 60.9,
-          "radio": 18.9,
-          "total": 79.8
-        },
-        "2026-07": {
-          "tv": 61.2,
-          "radio": 23.6,
-          "total": 84.8
-        },
-        "2026-08": {
-          "tv": 1.6,
-          "radio": null,
-          "total": 1.6
-        },
-        "2026-09": {
-          "tv": 62.9,
-          "radio": 10.0,
-          "total": 72.9
+        "2026-10": {
+          "tv": 126.3,
+          "radio": 12.3,
+          "total": 138.7
         }
       }
     },
@@ -297,6 +268,11 @@
           "tv": 38.4,
           "radio": 18.1,
           "total": 56.5
+        },
+        "2026-10": {
+          "tv": 46.5,
+          "radio": null,
+          "total": 46.5
         }
       }
     },
@@ -337,6 +313,11 @@
           "tv": 47.3,
           "radio": 14.4,
           "total": 61.7
+        },
+        "2026-10": {
+          "tv": 44.1,
+          "radio": 1.4,
+          "total": 45.5
         }
       }
     },
@@ -387,6 +368,11 @@
           "tv": 209.3,
           "radio": 51.4,
           "total": 260.7
+        },
+        "2026-10": {
+          "tv": 28.3,
+          "radio": 21.2,
+          "total": 49.5
         }
       }
     },
@@ -427,56 +413,21 @@
           "tv": 16.8,
           "radio": null,
           "total": 16.8
+        },
+        "2026-10": {
+          "tv": 93.4,
+          "radio": null,
+          "total": 93.4
         }
       }
     },
-    "tondelier": {
-      "nom_arcom": "TONDELIER Marine",
+    "labib": {
+      "nom_arcom": "LABIB SELMA",
       "par_mois": {
-        "2026-01": {
-          "tv": 37.4,
-          "radio": 33.0,
-          "total": 70.4
-        },
-        "2026-02": {
-          "tv": 43.2,
-          "radio": 93.9,
-          "total": 137.1
-        },
-        "2026-03": {
-          "tv": 46.8,
-          "radio": 56.5,
-          "total": 103.3
-        },
-        "2026-04": {
-          "tv": 46.3,
-          "radio": 53.4,
-          "total": 99.7
-        },
-        "2026-05": {
-          "tv": 70.3,
-          "radio": 29.8,
-          "total": 100.1
-        },
-        "2026-06": {
-          "tv": 133.7,
-          "radio": 181.0,
-          "total": 314.7
-        },
-        "2026-07": {
-          "tv": 31.9,
-          "radio": 16.6,
-          "total": 48.5
-        },
-        "2026-08": {
-          "tv": 141.2,
-          "radio": 7.6,
-          "total": 148.8
-        },
-        "2026-09": {
-          "tv": 416.8,
-          "radio": 126.5,
-          "total": 543.2
+        "2026-10": {
+          "tv": 13.9,
+          "radio": null,
+          "total": 13.9
         }
       }
     },
@@ -547,6 +498,11 @@
           "tv": 113.8,
           "radio": 75.3,
           "total": 189.1
+        },
+        "2026-10": {
+          "tv": 249.4,
+          "radio": 15.2,
+          "total": 264.6
         }
       }
     },
@@ -597,6 +553,31 @@
           "tv": 1008.6,
           "radio": 176.7,
           "total": 1185.3
+        },
+        "2026-10": {
+          "tv": 435.1,
+          "radio": 89.7,
+          "total": 524.8
+        }
+      }
+    },
+    "becht": {
+      "nom_arcom": "BECHT Olivier",
+      "par_mois": {
+        "2026-07": {
+          "tv": null,
+          "radio": 4.9,
+          "total": 4.9
+        },
+        "2026-09": {
+          "tv": 9.5,
+          "radio": null,
+          "total": 9.5
+        },
+        "2026-10": {
+          "tv": 2.6,
+          "radio": 15.0,
+          "total": 17.6
         }
       }
     },
@@ -647,6 +628,11 @@
           "tv": 236.2,
           "radio": 59.3,
           "total": 295.5
+        },
+        "2026-10": {
+          "tv": 195.7,
+          "radio": 11.7,
+          "total": 207.4
         }
       }
     },
@@ -687,6 +673,11 @@
           "tv": 160.4,
           "radio": 48.4,
           "total": 208.8
+        },
+        "2026-10": {
+          "tv": 100.8,
+          "radio": 49.2,
+          "total": 150.0
         }
       }
     },
@@ -737,6 +728,11 @@
           "tv": 852.6,
           "radio": 138.9,
           "total": 991.6
+        },
+        "2026-10": {
+          "tv": 454.4,
+          "radio": 159.2,
+          "total": 613.6
         }
       }
     },
@@ -782,6 +778,56 @@
           "tv": 81.9,
           "radio": 21.5,
           "total": 103.5
+        },
+        "2026-10": {
+          "tv": 212.6,
+          "radio": 105.5,
+          "total": 318.1
+        }
+      }
+    },
+    "platret": {
+      "nom_arcom": "PLATRET Gilles",
+      "par_mois": {
+        "2026-01": {
+          "tv": 12.7,
+          "radio": 4.5,
+          "total": 17.1
+        },
+        "2026-03": {
+          "tv": 13.3,
+          "radio": 5.6,
+          "total": 18.9
+        },
+        "2026-04": {
+          "tv": 13.6,
+          "radio": 13.0,
+          "total": 26.6
+        },
+        "2026-05": {
+          "tv": null,
+          "radio": 23.8,
+          "total": 23.8
+        },
+        "2026-06": {
+          "tv": 4.6,
+          "radio": 34.5,
+          "total": 39.1
+        },
+        "2026-07": {
+          "tv": null,
+          "radio": 14.3,
+          "total": 14.3
+        },
+        "2026-09": {
+          "tv": null,
+          "radio": 50.6,
+          "total": 50.6
+        },
+        "2026-10": {
+          "tv": 3.1,
+          "radio": 11.9,
+          "total": 15.0
         }
       }
     },
@@ -832,6 +878,11 @@
           "tv": null,
           "radio": 11.6,
           "total": 11.6
+        },
+        "2026-10": {
+          "tv": 18.0,
+          "radio": null,
+          "total": 18.0
         }
       }
     },
@@ -882,6 +933,11 @@
           "tv": 700.0,
           "radio": 161.3,
           "total": 861.3
+        },
+        "2026-10": {
+          "tv": 744.6,
+          "radio": 245.3,
+          "total": 989.9
         }
       }
     },
@@ -932,6 +988,11 @@
           "tv": 169.5,
           "radio": 14.2,
           "total": 183.6
+        },
+        "2026-10": {
+          "tv": 162.4,
+          "radio": 38.6,
+          "total": 201.0
         }
       }
     },
@@ -977,6 +1038,11 @@
           "tv": 80.0,
           "radio": 46.2,
           "total": 126.2
+        },
+        "2026-10": {
+          "tv": 134.3,
+          "radio": 56.4,
+          "total": 190.6
         }
       }
     },
@@ -1017,6 +1083,36 @@
           "tv": 13.8,
           "radio": null,
           "total": 13.8
+        },
+        "2026-10": {
+          "tv": 8.4,
+          "radio": null,
+          "total": 8.4
+        }
+      }
+    },
+    "asselineau": {
+      "nom_arcom": "ASSELINEAU François",
+      "par_mois": {
+        "2026-10": {
+          "tv": 3.2,
+          "radio": 1.3,
+          "total": 4.5
+        }
+      }
+    },
+    "polony": {
+      "nom_arcom": "POLONY Natacha",
+      "par_mois": {
+        "2026-09": {
+          "tv": 56.2,
+          "radio": 5.4,
+          "total": 61.6
+        },
+        "2026-10": {
+          "tv": 178.2,
+          "radio": 42.9,
+          "total": 221.1
         }
       }
     }
@@ -1039,6 +1135,7 @@
     "David Lisnard apparaît sous deux appartenances en mars 2026 (Les Républicains et Nouvelle Energie) : les deux lignes sont additionnées.",
     "Bruno Le Maire est classé « Renaissance » par l'Arcom (« Ex-Renaissance » dans candidats.json) : rattaché par le nom, sans homonyme dans les fichiers.",
     "Le fichier personnalités de février 2026 porte une date Last-Modified du 2026-09-09, bien après les autres fichiers de ce mois : il a pu être remplacé (révision non signalée sur la page).",
-    "Mars 2026, Reconquête : la somme des personnalités (90,9 min) dépasse le total du parti dans le fichier des partis (90,0 min), incohérence mineure entre les deux fichiers de l'Arcom."
+    "Mars 2026, Reconquête : la somme des personnalités (90,9 min) dépasse le total du parti dans le fichier des partis (90,0 min), incohérence mineure entre les deux fichiers de l'Arcom.",
+    "Fichier d'octobre 2026 : les trois lignes d'en-tête répètent deux fois les colonnes de services (146 colonnes pour 74 dans les lignes de données) ; la seconde moitié, copie exacte de la première, est ignorée."
   ]
 }

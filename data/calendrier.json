@@ -1,10 +1,12 @@
 {
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-16",
   "etapes": [
     { "date": "2026-10-09", "fin": "2026-10-11", "titre": "Primaire PS / Place publique / GRS : Raphaël Glucksmann désigné dès le 1er tour (66,17 % ; 120 787 votants sur 140 282 inscrits ; vote électronique prolongé après une cyberattaque)", "statut": "officielle",
       "source": { "titre": "LCP — Primaire socialiste : vainqueur dès le 1er tour, Raphaël Glucksmann sera le candidat de la gauche sociale-démocrate à la présidentielle", "url": "https://lcp.fr/actualites/primaire-socialiste-vainqueur-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-de-la", "date": "2026-10-11" } },
     { "date": "2026-12-10", "fin": "2026-12-13", "titre": "Vote des adhérents des Écologistes : l'accord de coalition avec La France insoumise et le soutien à la candidature de Jean-Luc Mélenchon sont approuvés à 67 % des suffrages exprimés (participation : 75 %, selon le parti) ; Marine Tondelier retire sa candidature", "statut": "officielle",
       "source": { "titre": "franceinfo — Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle", "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html", "date": "2026-12-13" } },
+    { "date": "2026-12-15", "titre": "Consultation des formations politiques au ministère de l'Intérieur sur les dates du scrutin : une large majorité des équipes de campagne se prononce pour les 11 et 25 avril 2027 ; La France insoumise et le PCF s'accommodent des dates initiales ; aucune décision annoncée", "statut": "officielle",
+      "source": { "titre": "franceinfo — La majorité des candidats à l'élection présidentielle ont plaidé pour un changement des dates de scrutin, face au ministre de l'Intérieur", "url": "https://www.franceinfo.fr/elections/la-majorite-des-candidats-a-l-election-presidentielle-ont-plaide-pour-un-changement-des-dates-de-scrutin-face-au-ministre-de-l-interieur_8331420.html", "date": "2026-12-16" } },
     { "date": "2027-02-07", "titre": "Décret de convocation des électeurs (au plus tard)", "statut": "estimee",
       "source": { "titre": "Toute l'Europe", "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/", "date": "2026-08-18" } },
     { "date": "2027-03-04", "titre": "Cour de cassation : audience possible sur le pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du FN (décision attendue environ quatre semaines plus tard ; début juin si une question de constitutionnalité est transmise)", "statut": "prevue",

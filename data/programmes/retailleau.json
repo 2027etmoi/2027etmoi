@@ -1,6 +1,6 @@
 {
   "id": "retailleau",
-  "mise_a_jour": "2026-11-18",
+  "mise_a_jour": "2026-12-16",
   "programme": {
     "titre": "Le projet — site de campagne Retailleau 2027",
     "url": "https://www.avecretailleau.fr/projet",
@@ -232,9 +232,9 @@
     },
     {
       "theme": "securite",
-      "texte": "Vérification des antécédents de tout adulte au contact d'enfants avant la prise de poste, puis surveillance permanente, sur le modèle britannique.",
+      "texte": "Contrôle obligatoire, renouvelé chaque année, de tous les adultes au contact d'enfants, via un fichier national unique ; suspension immédiate en cas d'enquête.",
       "nature": "programme",
-      "source": { "titre": "Retailleau 2027 — Protéger nos enfants : aucun adulte sans contrôle", "url": "https://www.avecretailleau.fr/projet/mesure/refaire-de-l-ecole-un-sanctuaire-restaurer-l-autorite-et", "date": "2026-09-22" }
+      "source": { "titre": "Retailleau 2027 — 100 % des adultes contrôlés chaque année", "url": "https://www.avecretailleau.fr/projet/mesure/autour-de-l-ecole-100-des-adultes-controles-chaque-annee", "date": "2026-12-16" }
     },
     {
       "theme": "securite",

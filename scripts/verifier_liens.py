@@ -25,11 +25,24 @@ def urls_in(obj, where, out):
         out.setdefault(obj, set()).add(where)
 
 
+def attend_pdf(url):
+    if "web.archive.org/" in url:  # la Wayback Machine sert ses PDF dans une page HTML selon le client
+        return False
+    chemin = url.split("?", 1)[0].split("#", 1)[0].lower()
+    return chemin.endswith(".pdf") or "commission-des-sondages.fr/notices/add/" in chemin
+
+
 def status(url):
     for method in ("HEAD", "GET"):
         try:
             req = urllib.request.Request(url, method=method, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=20) as r:
+                # « Faux 200 » : un PDF attendu qui renvoie une page HTML générique (cas de la Commission des
+                # sondages après son changement d'adresses, décembre 2026).
+                if attend_pdf(url) and r.headers.get_content_type() == "text/html":
+                    if method == "HEAD":
+                        continue  # à confirmer par un GET (certaines archives répondent différemment à HEAD)
+                    return "HTML au lieu d'un PDF"
                 return r.status
         except urllib.error.HTTPError as e:
             if method == "HEAD" and e.code in (403, 405, 400, 404):

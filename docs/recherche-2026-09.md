@@ -28,7 +28,7 @@ Temps de parole : la recommandation de l'Arcom pour 2027 n'est pas encore publi�
 ## Sondages
 
 - [Wikipédia — liste des sondages 2027](https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027)
-- [Commission des sondages — notices Présidentielle 2027](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027) (source officielle)
+- [Commission des sondages — notices Présidentielle 2027](https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle) (source officielle)
 - Tendance début septembre 2026 ([Ipsos pour Le Parisien, 5 sept.](https://www.ipsos.com/fr-fr/presidentielle-2027-marine-le-pen-conserve-une-avance-nette-dans-les-intentions-de-vote)) :
   - Marine Le Pen à 34-36 % ;
   - Édouard Philippe à 15-22 % selon les hypothèses ;

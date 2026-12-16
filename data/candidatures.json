@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-16",
   "candidatures": {
     "philippe": {
       "declaration": {
@@ -1290,13 +1290,13 @@
       },
       "precedentes": [],
       "chiffrage": {
-        "publie": null,
-        "detail": "Pas de programme détaillé publié au 14 octobre 2026.",
-        "url": null,
+        "publie": false,
+        "detail": "Les « 15 mesures pour changer la France » sont accompagnées de premiers leviers de financement (30 milliards d'euros d'économies sur les niches fiscales, 5 milliards de recettes sur les très hauts patrimoines et les héritages, désindexation des pensions supérieures à 2 500 euros par mois) ; le « chiffrage intégral » du programme est annoncé pour janvier 2027.",
+        "url": "https://www.npolony.fr/projet/mesures",
         "source": {
-          "titre": "Natacha Polony 2027 — Nous sommes la France (site de campagne)",
-          "url": "https://www.natachapolony2027.fr/",
-          "date": "2026-10-14"
+          "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "date": "2026-12-16"
         }
       }
     },

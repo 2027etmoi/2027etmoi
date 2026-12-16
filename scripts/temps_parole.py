@@ -39,7 +39,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 BASE = "https://www.arcom.fr/sites/default/files/tphe/files/speaking_time_files/"
-FICHIERS = [  # (mois, url) — 9 mois publiés au 2026-11-09
+FICHIERS = [  # (mois, url) — 10 mois publiés au 2026-12-16
     ("2026-01", BASE + "Export_web_Personnalites_avec_seuil_01-01-2026_31-01-2026.csv"),
     ("2026-02", BASE + "Export_web_Personnalites_avec_seuil_01-02-2026_28-02-2026.csv"),
     ("2026-03", BASE + "Export_web_Personnalites_avec_seuil_01-03-2026_31-03-2026.csv"),
@@ -49,6 +49,7 @@ FICHIERS = [  # (mois, url) — 9 mois publiés au 2026-11-09
     ("2026-07", BASE + "Export_web_Personnalites_avec_seuil_01-07-2026_31-07-2026.csv"),
     ("2026-08", BASE + "Export_web_Personnalites_avec_seuil_01-08-2026_31-08-2026.csv"),
     ("2026-09", BASE + "Export_web_Personnalites_avec_seuil_01-09-2026_30-09-2026.csv"),
+    ("2026-10", BASE + "Export_web_Personnalites_avec_seuil_01-10-2026_31-10-2026.csv"),
 ]
 SOURCE = {
     "titre": "Arcom — relevés des temps de parole hors périodes électorales",
@@ -88,6 +89,12 @@ ALIAS = {
     "zemmour": [("ZEMMOUR ERIC", None)],
     "dupont-aignan": [("DUPONT AIGNAN NICOLAS", None)],
     "philippot": [("PHILIPPOT FLORIAN", None)],
+    "polony": [("POLONY NATACHA", None)],  # appartenance « Divers » ; présente à partir de septembre 2026
+    # Candidats déclarés dont le nom figure dans les fichiers sans homonyme (contrôle du 16/12/2026).
+    "becht": [("BECHT OLIVIER", None)],
+    "platret": [("PLATRET GILLES", None)],
+    "labib": [("LABIB SELMA", None)],
+    "asselineau": [("ASSELINEAU FRANCOIS", None)],
 }
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -118,6 +125,15 @@ def lire(path):
     rows = list(csv.reader(path.open(encoding="utf-8-sig", newline=""), delimiter=";"))
     services, types_service, types_emission = rows[0], rows[1], rows[2]
     assert types_service[0] == "Type de service" and types_emission[0] == "Type d'émission", path
+    # Fichier d'octobre 2026 : les trois lignes d'en-tête répètent deux fois les 72 colonnes de services
+    # (146 colonnes), alors que les lignes de données en ont 74. On ne retient la première moitié que si
+    # la seconde en est la copie exacte et si toutes les lignes de données ont bien la largeur attendue.
+    largeurs = {len(r) for r in rows[3:] if r and r[0].strip()}
+    n = len(services) - 2
+    if largeurs == {2 + n // 2} and n % 2 == 0 and all(
+            h[2:2 + n // 2] == h[2 + n // 2:] for h in (services, types_service, types_emission)):
+        print(f"[info] {path.name} : en-têtes dupliqués, première moitié retenue", file=sys.stderr)
+        services, types_service, types_emission = (h[:2 + n // 2] for h in (services, types_service, types_emission))
     inconnus = set(types_service[2:]) - TV_TYPES - RADIO_TYPES
     assert not inconnus, f"type de service inconnu : {inconnus}"
     assert set(types_emission[2:]) <= {"JTF", "MAG", "PROG"}, set(types_emission[2:])
@@ -250,6 +266,7 @@ def main():
             "les autres fichiers de ce mois : il a pu être remplacé (révision non signalée sur la page).",
             "Mars 2026, Reconquête : la somme des personnalités (90,9 min) dépasse le total du parti dans le "
             "fichier des partis (90,0 min), incohérence mineure entre les deux fichiers de l'Arcom.",
+            "Fichier d'octobre 2026 : les trois lignes d'en-tête répètent deux fois les colonnes de services (146 colonnes pour 74 dans les lignes de données) ; la seconde moitié, copie exacte de la première, est ignorée.",
         ],
     }
     dest = ROOT / "data" / "temps-parole.json"

@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-16",
   "candidats": [
     {
       "id": "melenchon",
@@ -505,11 +505,11 @@
       "parti": "Renaissance",
       "bloc": "centre",
       "statut": "declare",
-      "statut_detail": "Candidature officialisée à Mur-de-Barrez (Aveyron) le 22 mai 2026. Défend une primaire de la droite et du centre, discutée depuis le 17 novembre avec les équipes de Bruno Retailleau et de David Lisnard. Le 2 décembre, en présentant 74 engagements : « on a jusqu'à Noël pour décider d'un mode de départage » ; à défaut, proposera aux candidats « qui ne veulent ni du Rassemblement national, ni de La France insoumise » de se réunir en janvier. Son entourage indique le 6 décembre qu'il participera au débat proposé par 187 parlementaires pour le 12 janvier 2027.",
+      "statut_detail": "Candidature officialisée à Mur-de-Barrez (Aveyron) le 22 mai 2026. A défendu une primaire de la droite et du centre, discutée à partir du 17 novembre avec les équipes de Bruno Retailleau et de David Lisnard. Le 14 décembre, dans Le Figaro, juge qu'elle n'aura pas lieu — « il n'y a plus d'outil de sélection des candidatures avant le premier tour » — et dit maintenir sa candidature « jusqu'au bout ». Son entourage indiquait le 6 décembre qu'il participerait au débat proposé par 187 parlementaires pour le 12 janvier 2027.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/debattons-on-a-du-commun-repond-edouard-philippe-a-la-proposition-d-un-debat-des-candidats-de-la-droite-et-du-centre_8317164.html",
-        "date": "2026-12-06"
+        "titre": "LCP — Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+        "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+        "date": "2026-12-14"
       },
       "propositions": [
         "Revenir sous 3 % de déficit en 2032 et atteindre l'équilibre en 2037, soit 120 milliards d'euros d'économies.",
@@ -524,7 +524,7 @@
         "x": "https://x.com/GabrielAttal",
         "wikipedia": "https://fr.wikipedia.org/wiki/Gabriel_Attal"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-16"
     },
     {
       "id": "becht",
@@ -614,18 +614,18 @@
       "parti": "MoDem",
       "bloc": "centre",
       "statut": "renonce",
-      "statut_detail": "« Je ne suis pas candidat. » Ne soutient personne pour l'instant.",
+      "statut_detail": "« Je ne suis pas candidat. » Le 14 décembre 2026, sur RTL, exclut à nouveau de se présenter, dit ne pas trouver de candidat « dans la proposition qui [lui] est faite » et s'attend à « des candidats nouveaux » au centre en janvier.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/presidentielle/l-ancien-premier-ministre-francois-bayrou-n-est-pas-candidat-a-l-election-presidentielle-de-2027_8054486.html",
-        "date": "2026-06-10"
+        "titre": "LCP — Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+        "date": "2026-12-14"
       },
       "propositions": [],
       "liens": {
         "parti": "https://www.mouvementdemocrate.fr/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Bayrou"
       },
-      "verifie_le": "2026-09-22"
+      "verifie_le": "2026-12-16"
     },
     {
       "id": "retailleau",
@@ -661,11 +661,11 @@
       "parti": "Nouvelle Énergie",
       "bloc": "droite",
       "statut": "declare",
-      "statut_detail": "A quitté LR. Réélu président de l'Association des maires de France le 25 novembre 2026. Favorable à une primaire de la droite et du centre ; le 10 décembre, sur France 2, n'accepte le débat du 12 janvier 2027 proposé par 187 parlementaires que s'il est suivi d'un vote : « le débat avec un vote à la fin ». Dit qu'il ne gouvernerait « jamais » avec Marine Le Pen.",
+      "statut_detail": "A quitté LR. Réélu président de l'Association des maires de France le 25 novembre 2026. Favorable à une primaire de la droite et du centre ; le 10 décembre, sur France 2, n'accepte le débat du 12 janvier 2027 proposé par 187 parlementaires que s'il est suivi d'un vote : « le débat avec un vote à la fin ». Le 13 décembre, tient à Lyon son premier grand meeting de campagne (15 000 personnes revendiquées). Dit qu'il ne gouvernerait « jamais » avec Marine Le Pen.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
-        "date": "2026-12-10"
+        "titre": "LCP — A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+        "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+        "date": "2026-12-13"
       },
       "propositions": [
         "200 milliards d'euros d'économies répartis : 120 milliards rendus aux actifs, 40 milliards de baisse des impôts de production (dont suppression de la C3S), 40 milliards pour la dette.",
@@ -680,7 +680,7 @@
         "youtube": "https://www.youtube.com/@david_lisnard",
         "wikipedia": "https://fr.wikipedia.org/wiki/David_Lisnard"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-16"
     },
     {
       "id": "platret",
@@ -1122,25 +1122,26 @@
       "parti": "Nous sommes la France (mouvement)",
       "bloc": "autre",
       "statut": "declare",
-      "statut_detail": "Journaliste et essayiste, directrice de la revue L'Audace !, ancienne directrice de la rédaction de Marianne. Candidature annoncée le 14 octobre 2026 sur France Inter, portée par le mouvement « Nous sommes la France » lancé fin août 2026 ; se réclame du gaullisme social. Le 6 décembre sur BFMTV, dit être « en train d'atteindre les 300 parrainages ».",
+      "statut_detail": "Journaliste et essayiste, directrice de la revue L'Audace !, ancienne directrice de la rédaction de Marianne. Candidature annoncée le 14 octobre 2026 sur France Inter, portée par le mouvement « Nous sommes la France » lancé fin août 2026 ; se réclame du gaullisme social. Le 6 décembre sur BFMTV, dit être « en train d'atteindre les 300 parrainages ». Premier meeting de campagne le 12 décembre 2026 à Paris ; publie « 15 mesures pour changer la France » et annonce un programme chiffré pour janvier 2027.",
       "source": {
-        "titre": "franceinfo",
-        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
-        "date": "2026-12-06"
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
       },
       "propositions": [
-        "Hausse des salaires de 20 à 30 %.",
-        "« État d'urgence de la production » et priorité à la production française dans la commande publique.",
-        "Fin des aides aux entreprises non liées à une production sur le sol français."
+        "Hausse de 250 euros du salaire net mensuel jusqu'à 4 500 euros brut, financée par une CSG à assiette élargie.",
+        "Fonds souverain d'au moins 400 milliards d'euros et priorité à la production française dans la commande publique.",
+        "Référendum d'initiative citoyenne."
       ],
       "liens": {
-        "campagne": "https://www.natachapolony2027.fr/",
+        "campagne": "https://www.npolony.fr/",
+        "programme": "https://www.npolony.fr/projet",
         "x": "https://x.com/NPolony",
         "youtube": "https://www.youtube.com/@Natacha.Polony",
-        "instagram": "https://www.instagram.com/polony.info/",
+        "instagram": "https://www.instagram.com/natachapolony2027/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Natacha_Polony"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-16"
     },
     {
       "id": "billetdoux",
@@ -1253,7 +1254,7 @@
         "x": "https://x.com/dubuisson2027",
         "youtube": "https://www.youtube.com/@E_Dubuisson"
       },
-      "verifie_le": "2026-10-28"
+      "verifie_le": "2026-12-16"
     },
     {
       "id": "massard",
