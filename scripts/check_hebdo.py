@@ -98,7 +98,7 @@ if age is None or age > SEUIL_SONDAGES:
     alertes += 1
 sections.append("## 5. Sondages\n\n" + (
     f"⚠️ Dernier sondage : terrain achevé le {dernier} ({age} jours). Rechercher les nouvelles notices de la "
-    "[Commission des sondages](https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027) "
+    "[Commission des sondages](https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle) "
     "et mettre à jour `data/sondages.json` (et la fenêtre de calcul)." if age is None or age > SEUIL_SONDAGES
     else f"✅ Dernier sondage : terrain achevé le {dernier} ({age} jours).") + "\n")
 

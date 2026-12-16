@@ -1,256 +1,114 @@
 {
-  "mise_a_jour": "2026-12-11",
+  "mise_a_jour": "2026-12-16",
   "fenetre": {
     "debut": "2026-08-17",
-    "fin": "2026-12-09"
+    "fin": "2026-12-15"
   },
   "noms_hors_liste": {
     "bonnal": "Sébastien Bonnal"
   },
   "sondages": [
     {
-      "institut": "Ipsos bva",
-      "commanditaire": "Le Parisien",
-      "terrain_debut": "2026-10-21",
-      "terrain_fin": "2026-10-22",
-      "echantillon": 1500,
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6 et RTL",
+      "terrain_debut": "2026-08-18",
+      "terrain_fin": "2026-08-19",
+      "echantillon": 1764,
       "source": {
-        "titre": "Commission des sondages – notice Ipsos bva pour Le Parisien",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
-        "date": "2026-10-24"
+        "titre": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
+        "date": "2026-08-24"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
         {
-          "label": "Hypothèse Attal et Philippe candidats",
+          "label": "Hypothèse Glucksmann, Attal et Philippe",
           "scores": {
-            "arthaud": 0.5,
-            "melenchon": 17,
+            "arthaud": 1,
+            "melenchon": 16,
             "roussel": 2,
-            "tondelier": 3.5,
-            "glucksmann": 13,
-            "attal": 4,
-            "philippe": 13,
-            "retailleau": 7.5,
-            "dupont-aignan": 1.5,
-            "le-pen": 33.5,
-            "zemmour": 4.5
-          }
-        },
-        {
-          "label": "Hypothèse Philippe candidat unique Renaissance-MoDem-Horizons",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 3.5,
-            "glucksmann": 14,
-            "philippe": 15,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 33.5,
-            "zemmour": 4.5
-          }
-        },
-        {
-          "label": "Hypothèse Attal candidat unique Renaissance-MoDem-Horizons",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 17,
-            "roussel": 2.5,
-            "tondelier": 3.5,
-            "glucksmann": 15.5,
-            "attal": 9.5,
-            "retailleau": 11.5,
-            "dupont-aignan": 2,
-            "le-pen": 33.5,
-            "zemmour": 4.5
-          }
-        },
-        {
-          "label": "Hypothèse Philippe et Lisnard candidats",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 17,
-            "roussel": 2.5,
-            "tondelier": 3.5,
-            "glucksmann": 13,
+            "tondelier": 3,
+            "glucksmann": 10,
+            "attal": 8,
             "philippe": 14,
-            "retailleau": 5.5,
-            "lisnard": 6.5,
-            "dupont-aignan": 1.5,
-            "le-pen": 32,
+            "retailleau": 6,
+            "dupont-aignan": 2,
+            "le-pen": 35,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Glucksmann et Philippe",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 3,
+            "glucksmann": 10,
+            "philippe": 17,
+            "retailleau": 7,
+            "dupont-aignan": 3,
+            "le-pen": 35,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Glucksmann et Attal",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 11,
+            "attal": 15,
+            "retailleau": 9,
+            "dupont-aignan": 2,
+            "le-pen": 37,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Hollande et Philippe",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 4,
+            "hollande": 8,
+            "philippe": 19,
+            "retailleau": 7,
+            "dupont-aignan": 2,
+            "le-pen": 35,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Hollande et Attal",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 4,
+            "hollande": 8,
+            "attal": 14,
+            "retailleau": 9,
+            "dupont-aignan": 2,
+            "le-pen": 38,
             "zemmour": 4
           }
         }
       ]
     },
     {
-      "institut": "Toluna Harris Interactive",
-      "commanditaire": "M6 et RTL",
-      "terrain_debut": "2026-10-19",
-      "terrain_fin": "2026-10-21",
-      "echantillon": 2094,
-      "source": {
-        "titre": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
-        "date": "2026-10-23"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse Philippe, Villepin et Lisnard",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 2,
-            "glucksmann": 12,
-            "philippe": 15,
-            "villepin": 1,
-            "lisnard": 7,
-            "retailleau": 4,
-            "dupont-aignan": 1,
-            "le-pen": 33,
-            "zemmour": 5
-          }
-        },
-        {
-          "label": "Hypothèse Attal, Villepin et Lisnard",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 2,
-            "glucksmann": 14,
-            "attal": 10,
-            "villepin": 2,
-            "lisnard": 8,
-            "retailleau": 5,
-            "dupont-aignan": 1,
-            "le-pen": 33,
-            "zemmour": 5
-          }
-        },
-        {
-          "label": "Hypothèse Attal et Philippe",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 1,
-            "tondelier": 2,
-            "glucksmann": 12,
-            "attal": 5,
-            "philippe": 13,
-            "retailleau": 6,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 6
-          }
-        },
-        {
-          "label": "Hypothèse Philippe candidat unique du centre",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 2,
-            "glucksmann": 13,
-            "philippe": 16,
-            "retailleau": 7,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 5
-          }
-        },
-        {
-          "label": "Hypothèse Attal candidat unique du centre",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 19,
-            "roussel": 2,
-            "tondelier": 2,
-            "glucksmann": 13,
-            "attal": 11,
-            "retailleau": 9,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 6
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Cluster17",
-      "commanditaire": "Politico",
-      "terrain_debut": "2026-10-19",
-      "terrain_fin": "2026-10-22",
-      "echantillon": 2817,
-      "source": {
-        "titre": "Commission des sondages – notice Cluster17 pour Politico",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
-        "date": "2026-10-26"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Philippe candidat du centre (chiffres publiés)",
-          "scores": {
-            "retailleau": 8,
-            "philippe": 16,
-            "zemmour": 4,
-            "roussel": 2,
-            "melenchon": 18.5,
-            "le-pen": 33,
-            "tondelier": 2,
-            "arthaud": 0.5,
-            "dupont-aignan": 3,
-            "glucksmann": 13
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Attal candidat du centre (chiffres publiés)",
-          "scores": {
-            "retailleau": 10,
-            "zemmour": 4,
-            "roussel": 2,
-            "attal": 12,
-            "melenchon": 19.5,
-            "le-pen": 32.5,
-            "tondelier": 2,
-            "arthaud": 0.5,
-            "dupont-aignan": 3.5,
-            "glucksmann": 14
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Philippe, Lisnard et Hollande (chiffres publiés)",
-          "scores": {
-            "retailleau": 7,
-            "lisnard": 8,
-            "philippe": 17,
-            "roussel": 2,
-            "hollande": 6.5,
-            "melenchon": 19.5,
-            "le-pen": 30.5,
-            "tondelier": 2.5,
-            "arthaud": 0.5,
-            "dupont-aignan": 3,
-            "zemmour": 3.5
-          }
-        }
-      ]
-    },
-    {
       "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI, Le Figaro et Sud Radio (baromètre, vague 7)",
-      "terrain_debut": "2026-10-17",
-      "terrain_fin": "2026-10-19",
-      "echantillon": 1928,
+      "commanditaire": "LCI, Le Figaro et Sud Radio (baromètre, vague 5)",
+      "terrain_debut": "2026-08-24",
+      "terrain_fin": "2026-08-25",
+      "echantillon": 1598,
       "source": {
-        "titre": "Commission des sondages – notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (baromètre, vague 7)",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
-        "date": "2026-10-20"
+        "titre": "Commission des sondages – notice Ifop baromètre de l'élection présidentielle vague 5",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
+        "date": "2026-08-26"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
@@ -258,247 +116,31 @@
           "label": "Hypothèse Philippe et Attal candidats",
           "scores": {
             "arthaud": 0.5,
-            "melenchon": 16.5,
+            "melenchon": 16,
             "roussel": 3,
             "tondelier": 3,
-            "glucksmann": 13.5,
-            "attal": 5,
-            "philippe": 12,
-            "retailleau": 5,
-            "dupont-aignan": 2,
-            "le-pen": 36,
+            "glucksmann": 11,
+            "attal": 8,
+            "philippe": 14.5,
+            "retailleau": 6,
+            "dupont-aignan": 1.5,
+            "le-pen": 33,
             "zemmour": 3.5
           }
         },
         {
           "label": "Hypothèse Philippe candidat du bloc central",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 16.5,
-            "roussel": 2.5,
-            "tondelier": 3,
-            "glucksmann": 14,
-            "philippe": 15,
-            "retailleau": 7.5,
-            "dupont-aignan": 1.5,
-            "le-pen": 36,
-            "zemmour": 3.5
-          }
-        },
-        {
-          "label": "Hypothèse Attal candidat du bloc central",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 16,
-            "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 16,
-            "attal": 13,
-            "retailleau": 7,
-            "dupont-aignan": 1.5,
-            "le-pen": 38,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Mélenchon et Glucksmann seuls candidats de gauche",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 18,
-            "glucksmann": 16,
-            "philippe": 16,
-            "retailleau": 6.5,
-            "dupont-aignan": 2.5,
-            "le-pen": 37,
-            "zemmour": 3.5
-          }
-        },
-        {
-          "label": "Hypothèse Mélenchon et Hollande seuls candidats de gauche",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 20,
-            "hollande": 10,
-            "attal": 6.5,
-            "philippe": 14,
-            "retailleau": 6,
-            "dupont-aignan": 2,
-            "le-pen": 38,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse avec Ruffin, Villepin et Lisnard (Arthaud « - »)",
-          "scores": {
-            "melenchon": 15,
-            "roussel": 2,
-            "ruffin": 1.5,
-            "tondelier": 2.5,
-            "glucksmann": 12,
-            "attal": 4,
-            "philippe": 12,
-            "villepin": 1.5,
-            "retailleau": 5.5,
-            "lisnard": 5.5,
-            "dupont-aignan": 1.5,
-            "le-pen": 34,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Lisnard seul candidat de droite",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15.5,
-            "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 13,
-            "attal": 5,
-            "philippe": 13,
-            "lisnard": 7,
-            "dupont-aignan": 2,
-            "le-pen": 36,
-            "zemmour": 3
-          }
-        }
-      ]
-    },
-    {
-      "institut": "YouGov",
-      "commanditaire": "Le HuffPost",
-      "terrain_debut": "2026-10-12",
-      "terrain_fin": "2026-10-15",
-      "echantillon": 976,
-      "source": {
-        "titre": "Commission des sondages – notice YouGov pour Le HuffPost",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
-        "date": "2026-10-18"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Attal, Philippe et Glucksmann (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 0,
-            "melenchon": 15,
-            "roussel": 3,
-            "tondelier": 6,
-            "glucksmann": 12,
-            "attal": 6,
-            "philippe": 10,
-            "retailleau": 6,
-            "dupont-aignan": 3,
-            "le-pen": 36,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Attal candidat du centre (chiffres pondérés, au point)",
-          "scores": {
-            "arthaud": 0,
-            "melenchon": 15,
-            "roussel": 3,
-            "tondelier": 6,
-            "glucksmann": 14,
-            "attal": 10,
-            "retailleau": 9,
-            "dupont-aignan": 3,
-            "le-pen": 37,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Philippe candidat du centre (chiffres pondérés, au point)",
-          "scores": {
-            "arthaud": 0,
-            "melenchon": 15,
-            "roussel": 3,
-            "tondelier": 6,
-            "glucksmann": 13,
-            "philippe": 13,
-            "retailleau": 7,
-            "dupont-aignan": 3,
-            "le-pen": 36,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse 4 : Hollande candidat socialiste, avec Philippe (chiffres pondérés, au point)",
           "scores": {
             "arthaud": 1,
-            "melenchon": 16,
+            "melenchon": 17,
             "roussel": 3,
-            "tondelier": 6,
-            "hollande": 9,
-            "philippe": 15,
-            "retailleau": 7,
-            "dupont-aignan": 3,
-            "le-pen": 37,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse 5 : avec Lisnard, Villepin et Ruffin (chiffres pondérés, au point)",
-          "scores": {
-            "arthaud": 0,
-            "melenchon": 13,
-            "roussel": 2,
-            "tondelier": 5,
-            "ruffin": 2,
+            "tondelier": 3,
             "glucksmann": 12,
-            "attal": 6,
-            "philippe": 8,
-            "villepin": 1,
-            "lisnard": 4,
-            "retailleau": 5,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 4
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI et Sud Radio (le climat politique après la primaire du PS et de Place publique)",
-      "terrain_debut": "2026-10-12",
-      "terrain_fin": "2026-10-14",
-      "echantillon": 1390,
-      "source": {
-        "titre": "Commission des sondages – notice Ifop-Fiducial pour LCI et Sud Radio",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
-        "date": "2026-10-14"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse Philippe et Attal candidats (Arthaud « - »)",
-          "scores": {
-            "melenchon": 16,
-            "roussel": 2.5,
-            "tondelier": 2,
-            "glucksmann": 14,
-            "attal": 6,
-            "philippe": 14,
-            "retailleau": 6.5,
-            "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Philippe candidat du bloc central",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 16,
-            "roussel": 3,
-            "tondelier": 2.5,
-            "glucksmann": 13.5,
             "philippe": 18,
-            "retailleau": 6.5,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 3
+            "retailleau": 8,
+            "dupont-aignan": 1.5,
+            "le-pen": 33,
+            "zemmour": 3.5
           }
         },
         {
@@ -506,63 +148,576 @@
           "scores": {
             "arthaud": 0.5,
             "melenchon": 17,
-            "roussel": 2.5,
-            "tondelier": 2,
-            "glucksmann": 16,
-            "attal": 13,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 36,
+            "roussel": 3,
+            "tondelier": 3,
+            "glucksmann": 15,
+            "attal": 14,
+            "retailleau": 9,
+            "dupont-aignan": 1.5,
+            "le-pen": 34,
             "zemmour": 3
           }
         },
         {
-          "label": "Hypothèse avec Ruffin, Villepin et Lisnard (Arthaud « - »)",
+          "label": "Hypothèse Philippe (bloc central) et Glucksmann candidat unique de la gauche non LFI",
           "scores": {
-            "melenchon": 16,
-            "roussel": 2,
-            "ruffin": 2,
-            "tondelier": 2,
-            "glucksmann": 11.5,
-            "attal": 5,
-            "philippe": 13,
-            "villepin": 1.5,
-            "lisnard": 6,
-            "retailleau": 5,
-            "dupont-aignan": 1,
-            "le-pen": 32,
+            "arthaud": 1,
+            "melenchon": 18,
+            "glucksmann": 15,
+            "philippe": 19,
+            "retailleau": 8,
+            "dupont-aignan": 2.5,
+            "le-pen": 33,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Hypothèse Attal (bloc central) et Glucksmann candidat unique de la gauche non LFI",
+          "scores": {
+            "arthaud": 1.5,
+            "melenchon": 18.5,
+            "glucksmann": 17,
+            "attal": 15,
+            "retailleau": 9,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Philippe (bloc central) et Hollande candidat unique de la gauche non LFI",
+          "scores": {
+            "arthaud": 1.5,
+            "melenchon": 19,
+            "hollande": 12,
+            "philippe": 21,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 2.5
+          }
+        },
+        {
+          "label": "Hypothèse Le Maire candidat du bloc central",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 3,
+            "glucksmann": 18,
+            "le-maire": 6,
+            "retailleau": 12,
+            "dupont-aignan": 2,
+            "le-pen": 35,
             "zemmour": 3
           }
         }
       ]
     },
     {
-      "institut": "OpinionWay",
-      "commanditaire": "Les Echos et Radio Classique (Présitrack, vague 3)",
-      "terrain_debut": "2026-10-13",
-      "terrain_fin": "2026-10-14",
-      "echantillon": 978,
+      "institut": "Elabe",
+      "commanditaire": "BFMTV et La Tribune Dimanche",
+      "terrain_debut": "2026-08-26",
+      "terrain_fin": "2026-08-28",
+      "echantillon": 1501,
       "source": {
-        "titre": "Commission des sondages – notice OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 3)",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
-        "date": "2026-10-15"
+        "titre": "Commission des sondages – notice Elabe",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
+        "date": "2026-08-29"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
         {
-          "label": "Hypothèse 1 : Attal et Philippe candidats du centre (Arthaud « <1 % », noté 0,5 ; colonne « Publié »)",
+          "label": "Configuration Q3 : Glucksmann, Philippe, Villepin",
+          "scores": {
+            "arthaud": 1.5,
+            "roussel": 3,
+            "melenchon": 14,
+            "tondelier": 3.5,
+            "glucksmann": 11.5,
+            "philippe": 17,
+            "villepin": 2,
+            "retailleau": 6.5,
+            "dupont-aignan": 3,
+            "le-pen": 34,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Configuration Q4 : Glucksmann, Attal, Villepin",
+          "scores": {
+            "arthaud": 1.5,
+            "roussel": 3,
+            "melenchon": 14,
+            "tondelier": 3,
+            "glucksmann": 14,
+            "attal": 12,
+            "villepin": 2.5,
+            "retailleau": 9.5,
+            "dupont-aignan": 2,
+            "le-pen": 34.5,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Configuration Q5 : Hollande, Philippe, Lisnard",
+          "scores": {
+            "arthaud": 2,
+            "roussel": 3.5,
+            "melenchon": 14,
+            "tondelier": 4,
+            "hollande": 7.5,
+            "philippe": 19.5,
+            "retailleau": 6,
+            "lisnard": 3,
+            "dupont-aignan": 2.5,
+            "le-pen": 34,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Configuration Q6 : Ruffin, Hollande, Attal, Lisnard",
+          "scores": {
+            "arthaud": 1.5,
+            "roussel": 4,
+            "melenchon": 14,
+            "ruffin": 6,
+            "hollande": 8,
+            "attal": 12.5,
+            "retailleau": 9,
+            "lisnard": 3.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 34.5,
+            "zemmour": 4.5
+          }
+        },
+        {
+          "label": "Configuration Q7 : Faure, Philippe, Villepin",
+          "scores": {
+            "arthaud": 1.5,
+            "roussel": 4.5,
+            "melenchon": 14.5,
+            "tondelier": 4,
+            "faure": 3.5,
+            "philippe": 20.5,
+            "villepin": 2.5,
+            "retailleau": 7,
+            "dupont-aignan": 2.5,
+            "le-pen": 35.5,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Configuration Q8 : Glucksmann, Attal, Philippe (sans Tondelier)",
+          "scores": {
+            "arthaud": 1.5,
+            "roussel": 3,
+            "melenchon": 14.5,
+            "glucksmann": 12.5,
+            "attal": 6.5,
+            "philippe": 14.5,
+            "retailleau": 7,
+            "dupont-aignan": 2.5,
+            "le-pen": 34,
+            "zemmour": 4
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Cluster17",
+      "commanditaire": "Le Point",
+      "terrain_debut": "2026-08-31",
+      "terrain_fin": "2026-09-01",
+      "echantillon": 1711,
+      "source": {
+        "titre": "Commission des sondages – notice Cluster17 pour Le Point",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
+        "date": "2026-09-05"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Philippe et Villepin (chiffres redressés de la notice, à la décimale)",
+          "scores": {
+            "arthaud": 0.9,
+            "melenchon": 17.9,
+            "roussel": 2.1,
+            "tondelier": 2.2,
+            "glucksmann": 11.6,
+            "philippe": 18.2,
+            "villepin": 3.2,
+            "retailleau": 7.5,
+            "dupont-aignan": 2.9,
+            "le-pen": 30.0,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Attal et Villepin (chiffres redressés de la notice, à la décimale)",
+          "scores": {
+            "arthaud": 0.9,
+            "melenchon": 18.2,
+            "roussel": 2.1,
+            "tondelier": 2.5,
+            "glucksmann": 11.5,
+            "attal": 13.5,
+            "villepin": 4.0,
+            "retailleau": 8.9,
+            "dupont-aignan": 2.8,
+            "le-pen": 31.6,
+            "zemmour": 4.0
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Philippe, Villepin, Ruffin et Lisnard, sans Tondelier (chiffres redressés de la notice, à la décimale)",
+          "scores": {
+            "arthaud": 0.8,
+            "melenchon": 16.9,
+            "roussel": 1.9,
+            "ruffin": 3.9,
+            "glucksmann": 10.8,
+            "philippe": 16.8,
+            "villepin": 3.5,
+            "retailleau": 6.5,
+            "lisnard": 4.2,
+            "dupont-aignan": 2.2,
+            "le-pen": 29.2,
+            "zemmour": 3.3
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Ipsos bva",
+      "commanditaire": "Le Parisien",
+      "terrain_debut": "2026-08-31",
+      "terrain_fin": "2026-09-02",
+      "echantillon": 1500,
+      "source": {
+        "titre": "Commission des sondages – notice Ipsos bva pour Le Parisien",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
+        "date": "2026-09-05"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse Glucksmann, Attal, Philippe",
           "scores": {
             "arthaud": 0.5,
-            "melenchon": 14,
+            "melenchon": 15,
+            "roussel": 2.5,
+            "tondelier": 3.5,
+            "glucksmann": 11.5,
+            "attal": 7.5,
+            "philippe": 14.5,
+            "retailleau": 6,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Glucksmann, Philippe",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 15,
+            "roussel": 2.5,
+            "tondelier": 4,
+            "glucksmann": 12,
+            "philippe": 19,
+            "retailleau": 7.5,
+            "dupont-aignan": 2,
+            "le-pen": 34.5,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Glucksmann, Attal",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 15,
+            "roussel": 2.5,
+            "tondelier": 4,
+            "glucksmann": 14,
+            "attal": 14,
+            "retailleau": 9.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 35,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Faure, Attal, Philippe",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16,
             "roussel": 3,
-            "tondelier": 3,
+            "tondelier": 5,
+            "faure": 4.5,
+            "attal": 8.5,
+            "philippe": 16.5,
+            "retailleau": 6,
+            "dupont-aignan": 2,
+            "le-pen": 34.5,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Faure, Philippe",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16.5,
+            "roussel": 3.5,
+            "tondelier": 5,
+            "faure": 4.5,
+            "philippe": 22.5,
+            "retailleau": 7.5,
+            "dupont-aignan": 2,
+            "le-pen": 34.5,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Faure, Attal",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3.5,
+            "tondelier": 5.5,
+            "faure": 5.5,
+            "attal": 15.5,
+            "retailleau": 10,
+            "dupont-aignan": 2.5,
+            "le-pen": 36,
+            "zemmour": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "Le JDD",
+      "terrain_debut": "2026-09-02",
+      "terrain_fin": "2026-09-03",
+      "echantillon": 1003,
+      "source": {
+        "titre": "Commission des sondages – notice OpinionWay pour le JDD",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
+        "date": "2026-09-07"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Attal candidat du centre",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 4,
             "glucksmann": 13,
+            "attal": 13,
+            "retailleau": 11,
+            "zemmour": 3,
+            "le-pen": 35
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Philippe candidat du centre",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16,
+            "roussel": 3,
+            "tondelier": 4,
+            "glucksmann": 12,
+            "philippe": 20,
+            "retailleau": 8,
+            "zemmour": 3,
+            "le-pen": 33
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Attal et Philippe candidats",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 11,
             "attal": 7,
-            "philippe": 12,
+            "philippe": 15,
+            "retailleau": 7,
+            "zemmour": 3,
+            "le-pen": 34
+          }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "Sébastien Bonnal (candidat déclaré ; diffusion sur Facebook)",
+      "terrain_debut": "2026-09-02",
+      "terrain_fin": "2026-09-04",
+      "echantillon": 1034,
+      "source": {
+        "titre": "Commission des sondages – notice OpinionWay pour Sébastien Bonnal",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
+        "date": "2026-09-15"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique avec Sébastien Bonnal (Bonnal « <1 % », noté 0,5)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 12,
+            "attal": 7,
+            "bonnal": 0.5,
+            "philippe": 15,
+            "retailleau": 7,
+            "zemmour": 3,
+            "le-pen": 34
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Ipsos bva",
+      "commanditaire": "Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 3)",
+      "terrain_debut": "2026-09-03",
+      "terrain_fin": "2026-09-09",
+      "echantillon": 13060,
+      "source": {
+        "titre": "Commission des sondages – notice Ipsos bva Enquête électorale (Le Monde)",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+        "date": "2026-09-13"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse Glucksmann, Attal, Philippe",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 15.5,
+            "roussel": 2.5,
+            "tondelier": 4,
+            "glucksmann": 11.5,
+            "attal": 6,
+            "philippe": 14,
             "retailleau": 7,
             "dupont-aignan": 2,
-            "zemmour": 4,
-            "le-pen": 35
+            "le-pen": 33,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Glucksmann, Philippe",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 15.5,
+            "roussel": 2.5,
+            "tondelier": 4,
+            "glucksmann": 12.5,
+            "philippe": 17.5,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 33.5,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Glucksmann, Attal",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 15.5,
+            "roussel": 2.5,
+            "tondelier": 4.5,
+            "glucksmann": 13.5,
+            "attal": 13,
+            "retailleau": 10,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 4.5
+          }
+        },
+        {
+          "label": "Hypothèse Faure, Attal, Philippe",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 16.5,
+            "roussel": 3,
+            "tondelier": 5,
+            "faure": 4.5,
+            "attal": 7.5,
+            "philippe": 16,
+            "retailleau": 7,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Faure, Philippe",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 16.5,
+            "roussel": 3.5,
+            "tondelier": 5.5,
+            "faure": 5,
+            "philippe": 21,
+            "retailleau": 7.5,
+            "dupont-aignan": 2,
+            "le-pen": 34.5,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Faure, Attal",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 3.5,
+            "tondelier": 5.5,
+            "faure": 5.5,
+            "attal": 15.5,
+            "retailleau": 10.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 35,
+            "zemmour": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "Les Echos et Radio Classique (Présitrack, vague 2)",
+      "terrain_debut": "2026-09-08",
+      "terrain_fin": "2026-09-09",
+      "echantillon": 1001,
+      "source": {
+        "titre": "Commission des sondages – notice OpinionWay Présitrack pour Les Echos",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
+        "date": "2026-09-10"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Attal et Philippe candidats du centre (Arthaud « <1 % », noté 0,5 ; lignes Le Pen/Zemmour inversées dans la notice, corrigées)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 15,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 9,
+            "attal": 8,
+            "philippe": 15,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 4
           }
         },
         {
@@ -571,13 +726,13 @@
             "arthaud": 1,
             "melenchon": 15,
             "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 16,
-            "attal": 11,
-            "retailleau": 9,
+            "tondelier": 4,
+            "glucksmann": 12,
+            "attal": 14,
+            "retailleau": 12,
             "dupont-aignan": 2,
             "zemmour": 4,
-            "le-pen": 37
+            "le-pen": 34
           }
         },
         {
@@ -585,14 +740,14 @@
           "scores": {
             "arthaud": 1,
             "melenchon": 15,
-            "roussel": 2,
+            "roussel": 1,
             "tondelier": 3,
-            "glucksmann": 15,
-            "philippe": 15,
-            "retailleau": 8,
-            "dupont-aignan": 2,
+            "glucksmann": 10,
+            "philippe": 19,
+            "retailleau": 10,
+            "dupont-aignan": 3,
             "zemmour": 4,
-            "le-pen": 35
+            "le-pen": 34
           }
         }
       ]
@@ -600,32 +755,68 @@
     {
       "institut": "OpinionWay",
       "commanditaire": "CNews",
-      "terrain_debut": "2026-10-13",
-      "terrain_fin": "2026-10-14",
-      "echantillon": 978,
+      "terrain_debut": "2026-09-09",
+      "terrain_fin": "2026-09-10",
+      "echantillon": 1001,
       "source": {
         "titre": "Commission des sondages – notice OpinionWay pour CNews",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
-        "date": "2026-10-15"
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
+        "date": "2026-09-11"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
         {
-          "label": "Hypothèse unique avec Attal, Philippe, Lisnard et Bouamrane (colonne « Publié » reconstituée, tableau mal aligné dans la notice ; Tondelier « <1 % », noté 0,5)",
+          "label": "Hypothèse 1 : François Hollande candidat socialiste",
           "scores": {
             "arthaud": 1,
-            "melenchon": 15,
-            "roussel": 1,
-            "tondelier": 0.5,
-            "glucksmann": 13,
+            "melenchon": 16,
+            "roussel": 3,
+            "tondelier": 3,
+            "hollande": 7,
             "bouamrane": 1,
-            "attal": 5,
-            "philippe": 12,
-            "lisnard": 4,
-            "retailleau": 6,
+            "attal": 8,
+            "philippe": 16,
+            "retailleau": 7,
+            "lisnard": 2,
             "dupont-aignan": 2,
-            "zemmour": 5,
-            "le-pen": 35
+            "zemmour": 2,
+            "le-pen": 32
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Ségolène Royal candidate socialiste",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 4,
+            "tondelier": 3,
+            "royal": 3,
+            "bouamrane": 1,
+            "attal": 8,
+            "philippe": 16,
+            "retailleau": 7,
+            "lisnard": 2,
+            "dupont-aignan": 3,
+            "zemmour": 2,
+            "le-pen": 33
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Raphaël Glucksmann candidat socialiste (Arthaud et Bouamrane « <1 % », notés 0,5)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 9,
+            "bouamrane": 0.5,
+            "attal": 7,
+            "philippe": 15,
+            "retailleau": 7,
+            "lisnard": 2,
+            "dupont-aignan": 2,
+            "zemmour": 2,
+            "le-pen": 34
           }
         }
       ]
@@ -633,13 +824,13 @@
     {
       "institut": "Toluna Harris Interactive",
       "commanditaire": "M6 et RTL",
-      "terrain_debut": "2026-10-05",
-      "terrain_fin": "2026-10-08",
-      "echantillon": 2004,
+      "terrain_debut": "2026-09-08",
+      "terrain_fin": "2026-09-10",
+      "echantillon": 2052,
       "source": {
         "titre": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
-        "date": "2026-10-12"
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
+        "date": "2026-09-14"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
@@ -647,15 +838,15 @@
           "label": "Hypothèse Glucksmann, Attal et Philippe",
           "scores": {
             "arthaud": 1,
-            "melenchon": 18,
+            "melenchon": 16,
             "roussel": 2,
-            "tondelier": 2,
-            "glucksmann": 10,
-            "attal": 5,
-            "philippe": 13,
+            "tondelier": 3,
+            "glucksmann": 9,
+            "attal": 8,
+            "philippe": 14,
             "retailleau": 7,
             "dupont-aignan": 2,
-            "le-pen": 35,
+            "le-pen": 33,
             "zemmour": 5
           }
         },
@@ -663,29 +854,29 @@
           "label": "Hypothèse Glucksmann et Philippe",
           "scores": {
             "arthaud": 1,
-            "melenchon": 18,
-            "roussel": 2,
+            "melenchon": 17,
+            "roussel": 3,
             "tondelier": 3,
             "glucksmann": 10,
             "philippe": 17,
             "retailleau": 7,
-            "dupont-aignan": 2,
-            "le-pen": 36,
-            "zemmour": 4
+            "dupont-aignan": 3,
+            "le-pen": 34,
+            "zemmour": 5
           }
         },
         {
           "label": "Hypothèse Glucksmann et Attal",
           "scores": {
             "arthaud": 1,
-            "melenchon": 18,
+            "melenchon": 17,
             "roussel": 2,
             "tondelier": 3,
-            "glucksmann": 11,
-            "attal": 12,
-            "retailleau": 10,
+            "glucksmann": 12,
+            "attal": 14,
+            "retailleau": 9,
             "dupont-aignan": 2,
-            "le-pen": 36,
+            "le-pen": 35,
             "zemmour": 5
           }
         },
@@ -693,29 +884,202 @@
           "label": "Hypothèse Hollande et Philippe",
           "scores": {
             "arthaud": 1,
-            "melenchon": 18,
+            "melenchon": 17,
             "roussel": 3,
             "tondelier": 4,
             "hollande": 7,
-            "philippe": 17,
-            "retailleau": 8,
+            "philippe": 19,
+            "retailleau": 9,
             "dupont-aignan": 2,
-            "le-pen": 36,
-            "zemmour": 4
+            "le-pen": 33,
+            "zemmour": 5
           }
         },
         {
           "label": "Hypothèse Hollande et Attal",
           "scores": {
             "arthaud": 1,
-            "melenchon": 19,
-            "roussel": 2,
-            "tondelier": 5,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 4,
             "hollande": 7,
-            "attal": 12,
+            "attal": 15,
             "retailleau": 10,
             "dupont-aignan": 2,
+            "le-pen": 36,
+            "zemmour": 5
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "terrain_debut": "2026-09-15",
+      "terrain_fin": "2026-09-16",
+      "echantillon": 1943,
+      "source": {
+        "titre": "Commission des sondages – notice Cluster17 pour Politico",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
+        "date": "2026-09-24"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Philippe et Glucksmann (chiffres redressés de la notice, à la décimale)",
+          "scores": {
+            "arthaud": 0.4,
+            "melenchon": 19.1,
+            "roussel": 2.2,
+            "tondelier": 2.6,
+            "glucksmann": 11.8,
+            "philippe": 18.8,
+            "retailleau": 7.6,
+            "dupont-aignan": 3.2,
+            "le-pen": 30.8,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Attal et Glucksmann (chiffres redressés de la notice, à la décimale)",
+          "scores": {
+            "arthaud": 0.4,
+            "melenchon": 19.8,
+            "roussel": 2.5,
+            "tondelier": 2.6,
+            "glucksmann": 14.0,
+            "attal": 13.4,
+            "retailleau": 9.5,
+            "dupont-aignan": 3.2,
+            "le-pen": 31.0,
+            "zemmour": 3.6
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Hollande, Philippe et Lisnard, sans Zemmour (chiffres redressés de la notice, à la décimale)",
+          "scores": {
+            "arthaud": 0.7,
+            "melenchon": 19.6,
+            "roussel": 2.9,
+            "tondelier": 3.0,
+            "hollande": 7.4,
+            "philippe": 19.4,
+            "retailleau": 7.6,
+            "lisnard": 5.2,
+            "dupont-aignan": 4.0,
+            "le-pen": 30.2
+          }
+        }
+      ]
+    },
+    {
+      "institut": "YouGov",
+      "commanditaire": "Le HuffPost",
+      "terrain_debut": "2026-09-17",
+      "terrain_fin": "2026-09-21",
+      "echantillon": 1008,
+      "source": {
+        "titre": "Commission des sondages – notice YouGov pour Le HuffPost",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
+        "date": "2026-09-23"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Attal, Philippe et Glucksmann (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 8,
+            "attal": 9,
+            "philippe": 12,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 6
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Bruno Le Maire pour Renaissance (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 9,
+            "le-maire": 3,
+            "philippe": 13,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 35,
+            "zemmour": 6
+          }
+        },
+        {
+          "label": "Hypothèse 2 bis : Gabriel Attal sans Édouard Philippe (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3,
+            "tondelier": 3,
+            "glucksmann": 9,
+            "attal": 14,
+            "retailleau": 10,
+            "dupont-aignan": 2,
+            "le-pen": 35,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Édouard Philippe sans Attal ni Glucksmann (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 18,
+            "roussel": 3,
+            "tondelier": 7,
+            "philippe": 17,
+            "retailleau": 8,
+            "dupont-aignan": 2,
             "le-pen": 37,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "Hypothèse 4 : Olivier Faure candidat socialiste (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 16,
+            "roussel": 2,
+            "tondelier": 4,
+            "faure": 5,
+            "attal": 9,
+            "philippe": 12,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 35,
+            "zemmour": 6
+          }
+        },
+        {
+          "label": "Hypothèse 5 : liste élargie (Hollande, Lisnard, Villepin, Ruffin, Bertrand) (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 15,
+            "roussel": 1,
+            "tondelier": 2,
+            "glucksmann": 5,
+            "hollande": 4,
+            "ruffin": 2,
+            "attal": 8,
+            "philippe": 10,
+            "villepin": 2,
+            "lisnard": 2,
+            "bertrand": 1,
+            "retailleau": 7,
+            "dupont-aignan": 2,
+            "le-pen": 33,
             "zemmour": 5
           }
         }
@@ -729,7 +1093,7 @@
       "echantillon": 1393,
       "source": {
         "titre": "Commission des sondages – notice Ifop baromètre de l'élection présidentielle vague 6",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf",
         "date": "2026-09-30"
       },
       "source_primaire_verifiee": true,
@@ -892,257 +1256,15 @@
       ]
     },
     {
-      "institut": "YouGov",
-      "commanditaire": "Le HuffPost",
-      "terrain_debut": "2026-09-17",
-      "terrain_fin": "2026-09-21",
-      "echantillon": 1008,
-      "source": {
-        "titre": "Commission des sondages – notice YouGov pour Le HuffPost",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf",
-        "date": "2026-09-23"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Attal, Philippe et Glucksmann (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 8,
-            "attal": 9,
-            "philippe": 12,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 6
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Bruno Le Maire pour Renaissance (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 9,
-            "le-maire": 3,
-            "philippe": 13,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 6
-          }
-        },
-        {
-          "label": "Hypothèse 2 bis : Gabriel Attal sans Édouard Philippe (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
-            "tondelier": 3,
-            "glucksmann": 9,
-            "attal": 14,
-            "retailleau": 10,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 5
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Édouard Philippe sans Attal ni Glucksmann (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 18,
-            "roussel": 3,
-            "tondelier": 7,
-            "philippe": 17,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 37,
-            "zemmour": 5
-          }
-        },
-        {
-          "label": "Hypothèse 4 : Olivier Faure candidat socialiste (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 16,
-            "roussel": 2,
-            "tondelier": 4,
-            "faure": 5,
-            "attal": 9,
-            "philippe": 12,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 35,
-            "zemmour": 6
-          }
-        },
-        {
-          "label": "Hypothèse 5 : liste élargie (Hollande, Lisnard, Villepin, Ruffin, Bertrand) (chiffres pondérés de la notice, au point)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 15,
-            "roussel": 1,
-            "tondelier": 2,
-            "glucksmann": 5,
-            "hollande": 4,
-            "ruffin": 2,
-            "attal": 8,
-            "philippe": 10,
-            "villepin": 2,
-            "lisnard": 2,
-            "bertrand": 1,
-            "retailleau": 7,
-            "dupont-aignan": 2,
-            "le-pen": 33,
-            "zemmour": 5
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Cluster17",
-      "commanditaire": "Politico",
-      "terrain_debut": "2026-09-15",
-      "terrain_fin": "2026-09-16",
-      "echantillon": 1943,
-      "source": {
-        "titre": "Commission des sondages – notice Cluster17 pour Politico",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf",
-        "date": "2026-09-24"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Philippe et Glucksmann (chiffres redressés de la notice, à la décimale)",
-          "scores": {
-            "arthaud": 0.4,
-            "melenchon": 19.1,
-            "roussel": 2.2,
-            "tondelier": 2.6,
-            "glucksmann": 11.8,
-            "philippe": 18.8,
-            "retailleau": 7.6,
-            "dupont-aignan": 3.2,
-            "le-pen": 30.8,
-            "zemmour": 3.5
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Attal et Glucksmann (chiffres redressés de la notice, à la décimale)",
-          "scores": {
-            "arthaud": 0.4,
-            "melenchon": 19.8,
-            "roussel": 2.5,
-            "tondelier": 2.6,
-            "glucksmann": 14.0,
-            "attal": 13.4,
-            "retailleau": 9.5,
-            "dupont-aignan": 3.2,
-            "le-pen": 31.0,
-            "zemmour": 3.6
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Hollande, Philippe et Lisnard, sans Zemmour (chiffres redressés de la notice, à la décimale)",
-          "scores": {
-            "arthaud": 0.7,
-            "melenchon": 19.6,
-            "roussel": 2.9,
-            "tondelier": 3.0,
-            "hollande": 7.4,
-            "philippe": 19.4,
-            "retailleau": 7.6,
-            "lisnard": 5.2,
-            "dupont-aignan": 4.0,
-            "le-pen": 30.2
-          }
-        }
-      ]
-    },
-    {
-      "institut": "OpinionWay",
-      "commanditaire": "CNews",
-      "terrain_debut": "2026-09-09",
-      "terrain_fin": "2026-09-10",
-      "echantillon": 1001,
-      "source": {
-        "titre": "Commission des sondages – notice OpinionWay pour CNews",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf",
-        "date": "2026-09-11"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : François Hollande candidat socialiste",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 16,
-            "roussel": 3,
-            "tondelier": 3,
-            "hollande": 7,
-            "bouamrane": 1,
-            "attal": 8,
-            "philippe": 16,
-            "retailleau": 7,
-            "lisnard": 2,
-            "dupont-aignan": 2,
-            "zemmour": 2,
-            "le-pen": 32
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Ségolène Royal candidate socialiste",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 4,
-            "tondelier": 3,
-            "royal": 3,
-            "bouamrane": 1,
-            "attal": 8,
-            "philippe": 16,
-            "retailleau": 7,
-            "lisnard": 2,
-            "dupont-aignan": 3,
-            "zemmour": 2,
-            "le-pen": 33
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Raphaël Glucksmann candidat socialiste (Arthaud et Bouamrane « <1 % », notés 0,5)",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 9,
-            "bouamrane": 0.5,
-            "attal": 7,
-            "philippe": 15,
-            "retailleau": 7,
-            "lisnard": 2,
-            "dupont-aignan": 2,
-            "zemmour": 2,
-            "le-pen": 34
-          }
-        }
-      ]
-    },
-    {
       "institut": "Toluna Harris Interactive",
       "commanditaire": "M6 et RTL",
-      "terrain_debut": "2026-09-08",
-      "terrain_fin": "2026-09-10",
-      "echantillon": 2052,
+      "terrain_debut": "2026-10-05",
+      "terrain_fin": "2026-10-08",
+      "echantillon": 2004,
       "source": {
         "titre": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf",
-        "date": "2026-09-14"
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf",
+        "date": "2026-10-12"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
@@ -1150,15 +1272,15 @@
           "label": "Hypothèse Glucksmann, Attal et Philippe",
           "scores": {
             "arthaud": 1,
-            "melenchon": 16,
+            "melenchon": 18,
             "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 9,
-            "attal": 8,
-            "philippe": 14,
+            "tondelier": 2,
+            "glucksmann": 10,
+            "attal": 5,
+            "philippe": 13,
             "retailleau": 7,
             "dupont-aignan": 2,
-            "le-pen": 33,
+            "le-pen": 35,
             "zemmour": 5
           }
         },
@@ -1166,29 +1288,29 @@
           "label": "Hypothèse Glucksmann et Philippe",
           "scores": {
             "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
+            "melenchon": 18,
+            "roussel": 2,
             "tondelier": 3,
             "glucksmann": 10,
             "philippe": 17,
             "retailleau": 7,
-            "dupont-aignan": 3,
-            "le-pen": 34,
-            "zemmour": 5
+            "dupont-aignan": 2,
+            "le-pen": 36,
+            "zemmour": 4
           }
         },
         {
           "label": "Hypothèse Glucksmann et Attal",
           "scores": {
             "arthaud": 1,
-            "melenchon": 17,
+            "melenchon": 18,
             "roussel": 2,
             "tondelier": 3,
-            "glucksmann": 12,
-            "attal": 14,
-            "retailleau": 9,
+            "glucksmann": 11,
+            "attal": 12,
+            "retailleau": 10,
             "dupont-aignan": 2,
-            "le-pen": 35,
+            "le-pen": 36,
             "zemmour": 5
           }
         },
@@ -1196,168 +1318,139 @@
           "label": "Hypothèse Hollande et Philippe",
           "scores": {
             "arthaud": 1,
-            "melenchon": 17,
+            "melenchon": 18,
             "roussel": 3,
             "tondelier": 4,
             "hollande": 7,
-            "philippe": 19,
-            "retailleau": 9,
+            "philippe": 17,
+            "retailleau": 8,
             "dupont-aignan": 2,
-            "le-pen": 33,
-            "zemmour": 5
+            "le-pen": 36,
+            "zemmour": 4
           }
         },
         {
           "label": "Hypothèse Hollande et Attal",
           "scores": {
             "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
-            "tondelier": 4,
+            "melenchon": 19,
+            "roussel": 2,
+            "tondelier": 5,
             "hollande": 7,
-            "attal": 15,
+            "attal": 12,
             "retailleau": 10,
             "dupont-aignan": 2,
-            "le-pen": 36,
+            "le-pen": 37,
             "zemmour": 5
           }
         }
       ]
     },
     {
-      "institut": "Ipsos bva",
-      "commanditaire": "Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 3)",
-      "terrain_debut": "2026-09-03",
-      "terrain_fin": "2026-09-09",
-      "echantillon": 13060,
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI et Sud Radio (le climat politique après la primaire du PS et de Place publique)",
+      "terrain_debut": "2026-10-12",
+      "terrain_fin": "2026-10-14",
+      "echantillon": 1390,
       "source": {
-        "titre": "Commission des sondages – notice Ipsos bva Enquête électorale (Le Monde)",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
-        "date": "2026-09-13"
+        "titre": "Commission des sondages – notice Ifop-Fiducial pour LCI et Sud Radio",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf",
+        "date": "2026-10-14"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
         {
-          "label": "Hypothèse Glucksmann, Attal, Philippe",
+          "label": "Hypothèse Philippe et Attal candidats (Arthaud « - »)",
           "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15.5,
+            "melenchon": 16,
             "roussel": 2.5,
-            "tondelier": 4,
-            "glucksmann": 11.5,
+            "tondelier": 2,
+            "glucksmann": 14,
             "attal": 6,
             "philippe": 14,
-            "retailleau": 7,
-            "dupont-aignan": 2,
-            "le-pen": 33,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse Glucksmann, Philippe",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15.5,
-            "roussel": 2.5,
-            "tondelier": 4,
-            "glucksmann": 12.5,
-            "philippe": 17.5,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 33.5,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse Glucksmann, Attal",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15.5,
-            "roussel": 2.5,
-            "tondelier": 4.5,
-            "glucksmann": 13.5,
-            "attal": 13,
-            "retailleau": 10,
+            "retailleau": 6.5,
             "dupont-aignan": 2,
             "le-pen": 34,
-            "zemmour": 4.5
+            "zemmour": 3
           }
         },
         {
-          "label": "Hypothèse Faure, Attal, Philippe",
+          "label": "Hypothèse Philippe candidat du bloc central",
           "scores": {
             "arthaud": 0.5,
-            "melenchon": 16.5,
+            "melenchon": 16,
             "roussel": 3,
-            "tondelier": 5,
-            "faure": 4.5,
-            "attal": 7.5,
-            "philippe": 16,
-            "retailleau": 7,
+            "tondelier": 2.5,
+            "glucksmann": 13.5,
+            "philippe": 18,
+            "retailleau": 6.5,
             "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 4
+            "le-pen": 35,
+            "zemmour": 3
           }
         },
         {
-          "label": "Hypothèse Faure, Philippe",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 16.5,
-            "roussel": 3.5,
-            "tondelier": 5.5,
-            "faure": 5,
-            "philippe": 21,
-            "retailleau": 7.5,
-            "dupont-aignan": 2,
-            "le-pen": 34.5,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse Faure, Attal",
+          "label": "Hypothèse Attal candidat du bloc central",
           "scores": {
             "arthaud": 0.5,
             "melenchon": 17,
-            "roussel": 3.5,
-            "tondelier": 5.5,
-            "faure": 5.5,
-            "attal": 15.5,
-            "retailleau": 10.5,
-            "dupont-aignan": 2.5,
-            "le-pen": 35,
-            "zemmour": 4.5
+            "roussel": 2.5,
+            "tondelier": 2,
+            "glucksmann": 16,
+            "attal": 13,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 36,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse avec Ruffin, Villepin et Lisnard (Arthaud « - »)",
+          "scores": {
+            "melenchon": 16,
+            "roussel": 2,
+            "ruffin": 2,
+            "tondelier": 2,
+            "glucksmann": 11.5,
+            "attal": 5,
+            "philippe": 13,
+            "villepin": 1.5,
+            "lisnard": 6,
+            "retailleau": 5,
+            "dupont-aignan": 1,
+            "le-pen": 32,
+            "zemmour": 3
           }
         }
       ]
     },
     {
       "institut": "OpinionWay",
-      "commanditaire": "Les Echos et Radio Classique (Présitrack, vague 2)",
-      "terrain_debut": "2026-09-08",
-      "terrain_fin": "2026-09-09",
-      "echantillon": 1001,
+      "commanditaire": "Les Echos et Radio Classique (Présitrack, vague 3)",
+      "terrain_debut": "2026-10-13",
+      "terrain_fin": "2026-10-14",
+      "echantillon": 978,
       "source": {
-        "titre": "Commission des sondages – notice OpinionWay Présitrack pour Les Echos",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf",
-        "date": "2026-09-10"
+        "titre": "Commission des sondages – notice OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 3)",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf",
+        "date": "2026-10-15"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
         {
-          "label": "Hypothèse 1 : Attal et Philippe candidats du centre (Arthaud « <1 % », noté 0,5 ; lignes Le Pen/Zemmour inversées dans la notice, corrigées)",
+          "label": "Hypothèse 1 : Attal et Philippe candidats du centre (Arthaud « <1 % », noté 0,5 ; colonne « Publié »)",
           "scores": {
             "arthaud": 0.5,
-            "melenchon": 15,
-            "roussel": 2,
+            "melenchon": 14,
+            "roussel": 3,
             "tondelier": 3,
-            "glucksmann": 9,
-            "attal": 8,
-            "philippe": 15,
-            "retailleau": 8,
+            "glucksmann": 13,
+            "attal": 7,
+            "philippe": 12,
+            "retailleau": 7,
             "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 4
+            "zemmour": 4,
+            "le-pen": 35
           }
         },
         {
@@ -1366,13 +1459,13 @@
             "arthaud": 1,
             "melenchon": 15,
             "roussel": 2,
-            "tondelier": 4,
-            "glucksmann": 12,
-            "attal": 14,
-            "retailleau": 12,
+            "tondelier": 3,
+            "glucksmann": 16,
+            "attal": 11,
+            "retailleau": 9,
             "dupont-aignan": 2,
             "zemmour": 4,
-            "le-pen": 34
+            "le-pen": 37
           }
         },
         {
@@ -1380,383 +1473,141 @@
           "scores": {
             "arthaud": 1,
             "melenchon": 15,
-            "roussel": 1,
-            "tondelier": 3,
-            "glucksmann": 10,
-            "philippe": 19,
-            "retailleau": 10,
-            "dupont-aignan": 3,
-            "zemmour": 4,
-            "le-pen": 34
-          }
-        }
-      ]
-    },
-    {
-      "institut": "OpinionWay",
-      "commanditaire": "Sébastien Bonnal (candidat déclaré ; diffusion sur Facebook)",
-      "terrain_debut": "2026-09-02",
-      "terrain_fin": "2026-09-04",
-      "echantillon": 1034,
-      "source": {
-        "titre": "Commission des sondages – notice OpinionWay pour Sébastien Bonnal",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf",
-        "date": "2026-09-15"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse unique avec Sébastien Bonnal (Bonnal « <1 % », noté 0,5)",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 16,
             "roussel": 2,
             "tondelier": 3,
-            "glucksmann": 12,
-            "attal": 7,
-            "bonnal": 0.5,
+            "glucksmann": 15,
             "philippe": 15,
-            "retailleau": 7,
-            "zemmour": 3,
-            "le-pen": 34
-          }
-        }
-      ]
-    },
-    {
-      "institut": "OpinionWay",
-      "commanditaire": "Le JDD",
-      "terrain_debut": "2026-09-02",
-      "terrain_fin": "2026-09-03",
-      "echantillon": 1003,
-      "source": {
-        "titre": "Commission des sondages – notice OpinionWay pour le JDD",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf",
-        "date": "2026-09-07"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Attal candidat du centre",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
-            "tondelier": 4,
-            "glucksmann": 13,
-            "attal": 13,
-            "retailleau": 11,
-            "zemmour": 3,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "zemmour": 4,
             "le-pen": 35
           }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "terrain_debut": "2026-10-13",
+      "terrain_fin": "2026-10-14",
+      "echantillon": 978,
+      "source": {
+        "titre": "Commission des sondages – notice OpinionWay pour CNews",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf",
+        "date": "2026-10-15"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique avec Attal, Philippe, Lisnard et Bouamrane (colonne « Publié » reconstituée, tableau mal aligné dans la notice ; Tondelier « <1 % », noté 0,5)",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 15,
+            "roussel": 1,
+            "tondelier": 0.5,
+            "glucksmann": 13,
+            "bouamrane": 1,
+            "attal": 5,
+            "philippe": 12,
+            "lisnard": 4,
+            "retailleau": 6,
+            "dupont-aignan": 2,
+            "zemmour": 5,
+            "le-pen": 35
+          }
+        }
+      ]
+    },
+    {
+      "institut": "YouGov",
+      "commanditaire": "Le HuffPost",
+      "terrain_debut": "2026-10-12",
+      "terrain_fin": "2026-10-15",
+      "echantillon": 976,
+      "source": {
+        "titre": "Commission des sondages – notice YouGov pour Le HuffPost",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf",
+        "date": "2026-10-18"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Attal, Philippe et Glucksmann (chiffres pondérés de la notice, au point)",
+          "scores": {
+            "arthaud": 0,
+            "melenchon": 15,
+            "roussel": 3,
+            "tondelier": 6,
+            "glucksmann": 12,
+            "attal": 6,
+            "philippe": 10,
+            "retailleau": 6,
+            "dupont-aignan": 3,
+            "le-pen": 36,
+            "zemmour": 3
+          }
         },
         {
-          "label": "Hypothèse 2 : Philippe candidat du centre",
+          "label": "Hypothèse 2 : Attal candidat du centre (chiffres pondérés, au point)",
+          "scores": {
+            "arthaud": 0,
+            "melenchon": 15,
+            "roussel": 3,
+            "tondelier": 6,
+            "glucksmann": 14,
+            "attal": 10,
+            "retailleau": 9,
+            "dupont-aignan": 3,
+            "le-pen": 37,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Philippe candidat du centre (chiffres pondérés, au point)",
+          "scores": {
+            "arthaud": 0,
+            "melenchon": 15,
+            "roussel": 3,
+            "tondelier": 6,
+            "glucksmann": 13,
+            "philippe": 13,
+            "retailleau": 7,
+            "dupont-aignan": 3,
+            "le-pen": 36,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse 4 : Hollande candidat socialiste, avec Philippe (chiffres pondérés, au point)",
           "scores": {
             "arthaud": 1,
             "melenchon": 16,
             "roussel": 3,
-            "tondelier": 4,
-            "glucksmann": 12,
-            "philippe": 20,
-            "retailleau": 8,
-            "zemmour": 3,
-            "le-pen": 33
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Attal et Philippe candidats",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 11,
-            "attal": 7,
+            "tondelier": 6,
+            "hollande": 9,
             "philippe": 15,
             "retailleau": 7,
-            "zemmour": 3,
-            "le-pen": 34
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Ipsos bva",
-      "commanditaire": "Le Parisien",
-      "terrain_debut": "2026-08-31",
-      "terrain_fin": "2026-09-02",
-      "echantillon": 1500,
-      "source": {
-        "titre": "Commission des sondages – notice Ipsos bva pour Le Parisien",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf",
-        "date": "2026-09-05"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse Glucksmann, Attal, Philippe",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15,
-            "roussel": 2.5,
-            "tondelier": 3.5,
-            "glucksmann": 11.5,
-            "attal": 7.5,
-            "philippe": 14.5,
-            "retailleau": 6,
-            "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Glucksmann, Philippe",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15,
-            "roussel": 2.5,
-            "tondelier": 4,
-            "glucksmann": 12,
-            "philippe": 19,
-            "retailleau": 7.5,
-            "dupont-aignan": 2,
-            "le-pen": 34.5,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Glucksmann, Attal",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 15,
-            "roussel": 2.5,
-            "tondelier": 4,
-            "glucksmann": 14,
-            "attal": 14,
-            "retailleau": 9.5,
-            "dupont-aignan": 2.5,
-            "le-pen": 35,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Faure, Attal, Philippe",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 16,
-            "roussel": 3,
-            "tondelier": 5,
-            "faure": 4.5,
-            "attal": 8.5,
-            "philippe": 16.5,
-            "retailleau": 6,
-            "dupont-aignan": 2,
-            "le-pen": 34.5,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Faure, Philippe",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 16.5,
-            "roussel": 3.5,
-            "tondelier": 5,
-            "faure": 4.5,
-            "philippe": 22.5,
-            "retailleau": 7.5,
-            "dupont-aignan": 2,
-            "le-pen": 34.5,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Faure, Attal",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3.5,
-            "tondelier": 5.5,
-            "faure": 5.5,
-            "attal": 15.5,
-            "retailleau": 10,
-            "dupont-aignan": 2.5,
-            "le-pen": 36,
-            "zemmour": 3.5
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Cluster17",
-      "commanditaire": "Le Point",
-      "terrain_debut": "2026-08-31",
-      "terrain_fin": "2026-09-01",
-      "echantillon": 1711,
-      "source": {
-        "titre": "Commission des sondages – notice Cluster17 pour Le Point",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf",
-        "date": "2026-09-05"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Philippe et Villepin (chiffres redressés de la notice, à la décimale)",
-          "scores": {
-            "arthaud": 0.9,
-            "melenchon": 17.9,
-            "roussel": 2.1,
-            "tondelier": 2.2,
-            "glucksmann": 11.6,
-            "philippe": 18.2,
-            "villepin": 3.2,
-            "retailleau": 7.5,
-            "dupont-aignan": 2.9,
-            "le-pen": 30.0,
-            "zemmour": 3.5
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Attal et Villepin (chiffres redressés de la notice, à la décimale)",
-          "scores": {
-            "arthaud": 0.9,
-            "melenchon": 18.2,
-            "roussel": 2.1,
-            "tondelier": 2.5,
-            "glucksmann": 11.5,
-            "attal": 13.5,
-            "villepin": 4.0,
-            "retailleau": 8.9,
-            "dupont-aignan": 2.8,
-            "le-pen": 31.6,
-            "zemmour": 4.0
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Philippe, Villepin, Ruffin et Lisnard, sans Tondelier (chiffres redressés de la notice, à la décimale)",
-          "scores": {
-            "arthaud": 0.8,
-            "melenchon": 16.9,
-            "roussel": 1.9,
-            "ruffin": 3.9,
-            "glucksmann": 10.8,
-            "philippe": 16.8,
-            "villepin": 3.5,
-            "retailleau": 6.5,
-            "lisnard": 4.2,
-            "dupont-aignan": 2.2,
-            "le-pen": 29.2,
-            "zemmour": 3.3
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Elabe",
-      "commanditaire": "BFMTV et La Tribune Dimanche",
-      "terrain_debut": "2026-08-26",
-      "terrain_fin": "2026-08-28",
-      "echantillon": 1501,
-      "source": {
-        "titre": "Commission des sondages – notice Elabe",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf",
-        "date": "2026-08-29"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Configuration Q3 : Glucksmann, Philippe, Villepin",
-          "scores": {
-            "arthaud": 1.5,
-            "roussel": 3,
-            "melenchon": 14,
-            "tondelier": 3.5,
-            "glucksmann": 11.5,
-            "philippe": 17,
-            "villepin": 2,
-            "retailleau": 6.5,
             "dupont-aignan": 3,
-            "le-pen": 34,
+            "le-pen": 37,
             "zemmour": 4
           }
         },
         {
-          "label": "Configuration Q4 : Glucksmann, Attal, Villepin",
+          "label": "Hypothèse 5 : avec Lisnard, Villepin et Ruffin (chiffres pondérés, au point)",
           "scores": {
-            "arthaud": 1.5,
-            "roussel": 3,
-            "melenchon": 14,
-            "tondelier": 3,
-            "glucksmann": 14,
-            "attal": 12,
-            "villepin": 2.5,
-            "retailleau": 9.5,
+            "arthaud": 0,
+            "melenchon": 13,
+            "roussel": 2,
+            "tondelier": 5,
+            "ruffin": 2,
+            "glucksmann": 12,
+            "attal": 6,
+            "philippe": 8,
+            "villepin": 1,
+            "lisnard": 4,
+            "retailleau": 5,
             "dupont-aignan": 2,
-            "le-pen": 34.5,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Configuration Q5 : Hollande, Philippe, Lisnard",
-          "scores": {
-            "arthaud": 2,
-            "roussel": 3.5,
-            "melenchon": 14,
-            "tondelier": 4,
-            "hollande": 7.5,
-            "philippe": 19.5,
-            "retailleau": 6,
-            "lisnard": 3,
-            "dupont-aignan": 2.5,
-            "le-pen": 34,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Configuration Q6 : Ruffin, Hollande, Attal, Lisnard",
-          "scores": {
-            "arthaud": 1.5,
-            "roussel": 4,
-            "melenchon": 14,
-            "ruffin": 6,
-            "hollande": 8,
-            "attal": 12.5,
-            "retailleau": 9,
-            "lisnard": 3.5,
-            "dupont-aignan": 2.5,
-            "le-pen": 34.5,
-            "zemmour": 4.5
-          }
-        },
-        {
-          "label": "Configuration Q7 : Faure, Philippe, Villepin",
-          "scores": {
-            "arthaud": 1.5,
-            "roussel": 4.5,
-            "melenchon": 14.5,
-            "tondelier": 4,
-            "faure": 3.5,
-            "philippe": 20.5,
-            "villepin": 2.5,
-            "retailleau": 7,
-            "dupont-aignan": 2.5,
-            "le-pen": 35.5,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Configuration Q8 : Glucksmann, Attal, Philippe (sans Tondelier)",
-          "scores": {
-            "arthaud": 1.5,
-            "roussel": 3,
-            "melenchon": 14.5,
-            "glucksmann": 12.5,
-            "attal": 6.5,
-            "philippe": 14.5,
-            "retailleau": 7,
-            "dupont-aignan": 2.5,
-            "le-pen": 34,
+            "le-pen": 35,
             "zemmour": 4
           }
         }
@@ -1764,14 +1615,14 @@
     },
     {
       "institut": "Ifop-Fiducial",
-      "commanditaire": "LCI, Le Figaro et Sud Radio (baromètre, vague 5)",
-      "terrain_debut": "2026-08-24",
-      "terrain_fin": "2026-08-25",
-      "echantillon": 1598,
+      "commanditaire": "LCI, Le Figaro et Sud Radio (baromètre, vague 7)",
+      "terrain_debut": "2026-10-17",
+      "terrain_fin": "2026-10-19",
+      "echantillon": 1928,
       "source": {
-        "titre": "Commission des sondages – notice Ifop baromètre de l'élection présidentielle vague 5",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf",
-        "date": "2026-08-26"
+        "titre": "Commission des sondages – notice Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (baromètre, vague 7)",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf",
+        "date": "2026-10-20"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
@@ -1779,30 +1630,30 @@
           "label": "Hypothèse Philippe et Attal candidats",
           "scores": {
             "arthaud": 0.5,
-            "melenchon": 16,
+            "melenchon": 16.5,
             "roussel": 3,
             "tondelier": 3,
-            "glucksmann": 11,
-            "attal": 8,
-            "philippe": 14.5,
-            "retailleau": 6,
-            "dupont-aignan": 1.5,
-            "le-pen": 33,
+            "glucksmann": 13.5,
+            "attal": 5,
+            "philippe": 12,
+            "retailleau": 5,
+            "dupont-aignan": 2,
+            "le-pen": 36,
             "zemmour": 3.5
           }
         },
         {
           "label": "Hypothèse Philippe candidat du bloc central",
           "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
+            "arthaud": 0.5,
+            "melenchon": 16.5,
+            "roussel": 2.5,
             "tondelier": 3,
-            "glucksmann": 12,
-            "philippe": 18,
-            "retailleau": 8,
+            "glucksmann": 14,
+            "philippe": 15,
+            "retailleau": 7.5,
             "dupont-aignan": 1.5,
-            "le-pen": 33,
+            "le-pen": 36,
             "zemmour": 3.5
           }
         },
@@ -1810,68 +1661,75 @@
           "label": "Hypothèse Attal candidat du bloc central",
           "scores": {
             "arthaud": 0.5,
-            "melenchon": 17,
-            "roussel": 3,
+            "melenchon": 16,
+            "roussel": 2,
             "tondelier": 3,
-            "glucksmann": 15,
-            "attal": 14,
-            "retailleau": 9,
+            "glucksmann": 16,
+            "attal": 13,
+            "retailleau": 7,
+            "dupont-aignan": 1.5,
+            "le-pen": 38,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Mélenchon et Glucksmann seuls candidats de gauche",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 18,
+            "glucksmann": 16,
+            "philippe": 16,
+            "retailleau": 6.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 37,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Hypothèse Mélenchon et Hollande seuls candidats de gauche",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 20,
+            "hollande": 10,
+            "attal": 6.5,
+            "philippe": 14,
+            "retailleau": 6,
+            "dupont-aignan": 2,
+            "le-pen": 38,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse avec Ruffin, Villepin et Lisnard (Arthaud « - »)",
+          "scores": {
+            "melenchon": 15,
+            "roussel": 2,
+            "ruffin": 1.5,
+            "tondelier": 2.5,
+            "glucksmann": 12,
+            "attal": 4,
+            "philippe": 12,
+            "villepin": 1.5,
+            "retailleau": 5.5,
+            "lisnard": 5.5,
             "dupont-aignan": 1.5,
             "le-pen": 34,
             "zemmour": 3
           }
         },
         {
-          "label": "Hypothèse Philippe (bloc central) et Glucksmann candidat unique de la gauche non LFI",
+          "label": "Hypothèse Lisnard seul candidat de droite",
           "scores": {
-            "arthaud": 1,
-            "melenchon": 18,
-            "glucksmann": 15,
-            "philippe": 19,
-            "retailleau": 8,
-            "dupont-aignan": 2.5,
-            "le-pen": 33,
-            "zemmour": 3.5
-          }
-        },
-        {
-          "label": "Hypothèse Attal (bloc central) et Glucksmann candidat unique de la gauche non LFI",
-          "scores": {
-            "arthaud": 1.5,
-            "melenchon": 18.5,
-            "glucksmann": 17,
-            "attal": 15,
-            "retailleau": 9,
-            "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Philippe (bloc central) et Hollande candidat unique de la gauche non LFI",
-          "scores": {
-            "arthaud": 1.5,
-            "melenchon": 19,
-            "hollande": 12,
-            "philippe": 21,
-            "retailleau": 8,
-            "dupont-aignan": 2,
-            "le-pen": 34,
-            "zemmour": 2.5
-          }
-        },
-        {
-          "label": "Hypothèse Le Maire candidat du bloc central",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
+            "arthaud": 0.5,
+            "melenchon": 15.5,
+            "roussel": 2,
             "tondelier": 3,
-            "glucksmann": 18,
-            "le-maire": 6,
-            "retailleau": 12,
+            "glucksmann": 13,
+            "attal": 5,
+            "philippe": 13,
+            "lisnard": 7,
             "dupont-aignan": 2,
-            "le-pen": 35,
+            "le-pen": 36,
             "zemmour": 3
           }
         }
@@ -1880,90 +1738,232 @@
     {
       "institut": "Toluna Harris Interactive",
       "commanditaire": "M6 et RTL",
-      "terrain_debut": "2026-08-18",
-      "terrain_fin": "2026-08-19",
-      "echantillon": 1764,
+      "terrain_debut": "2026-10-19",
+      "terrain_fin": "2026-10-21",
+      "echantillon": 2094,
       "source": {
         "titre": "Commission des sondages – notice Toluna Harris Interactive pour M6 et RTL",
-        "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf",
-        "date": "2026-08-24"
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
+        "date": "2026-10-23"
       },
       "source_primaire_verifiee": true,
       "hypotheses": [
         {
-          "label": "Hypothèse Glucksmann, Attal et Philippe",
+          "label": "Hypothèse Philippe, Villepin et Lisnard",
           "scores": {
             "arthaud": 1,
-            "melenchon": 16,
+            "melenchon": 17,
             "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 10,
-            "attal": 8,
-            "philippe": 14,
+            "tondelier": 2,
+            "glucksmann": 12,
+            "philippe": 15,
+            "villepin": 1,
+            "lisnard": 7,
+            "retailleau": 4,
+            "dupont-aignan": 1,
+            "le-pen": 33,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "Hypothèse Attal, Villepin et Lisnard",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 14,
+            "attal": 10,
+            "villepin": 2,
+            "lisnard": 8,
+            "retailleau": 5,
+            "dupont-aignan": 1,
+            "le-pen": 33,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "Hypothèse Attal et Philippe",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 1,
+            "tondelier": 2,
+            "glucksmann": 12,
+            "attal": 5,
+            "philippe": 13,
             "retailleau": 6,
             "dupont-aignan": 2,
             "le-pen": 35,
-            "zemmour": 3
+            "zemmour": 6
           }
         },
         {
-          "label": "Hypothèse Glucksmann et Philippe",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
-            "tondelier": 3,
-            "glucksmann": 10,
-            "philippe": 17,
-            "retailleau": 7,
-            "dupont-aignan": 3,
-            "le-pen": 35,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse Glucksmann et Attal",
+          "label": "Hypothèse Philippe candidat unique du centre",
           "scores": {
             "arthaud": 1,
             "melenchon": 17,
             "roussel": 2,
-            "tondelier": 3,
-            "glucksmann": 11,
-            "attal": 15,
-            "retailleau": 9,
-            "dupont-aignan": 2,
-            "le-pen": 37,
-            "zemmour": 3
-          }
-        },
-        {
-          "label": "Hypothèse Hollande et Philippe",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
-            "tondelier": 4,
-            "hollande": 8,
-            "philippe": 19,
+            "tondelier": 2,
+            "glucksmann": 13,
+            "philippe": 16,
             "retailleau": 7,
             "dupont-aignan": 2,
             "le-pen": 35,
-            "zemmour": 4
+            "zemmour": 5
           }
         },
         {
-          "label": "Hypothèse Hollande et Attal",
+          "label": "Hypothèse Attal candidat unique du centre",
           "scores": {
             "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3,
-            "tondelier": 4,
-            "hollande": 8,
-            "attal": 14,
+            "melenchon": 19,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 13,
+            "attal": 11,
             "retailleau": 9,
             "dupont-aignan": 2,
-            "le-pen": 38,
+            "le-pen": 35,
+            "zemmour": 6
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Ipsos bva",
+      "commanditaire": "Le Parisien",
+      "terrain_debut": "2026-10-21",
+      "terrain_fin": "2026-10-22",
+      "echantillon": 1500,
+      "source": {
+        "titre": "Commission des sondages – notice Ipsos bva pour Le Parisien",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
+        "date": "2026-10-24"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse Attal et Philippe candidats",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3.5,
+            "glucksmann": 13,
+            "attal": 4,
+            "philippe": 13,
+            "retailleau": 7.5,
+            "dupont-aignan": 1.5,
+            "le-pen": 33.5,
+            "zemmour": 4.5
+          }
+        },
+        {
+          "label": "Hypothèse Philippe candidat unique Renaissance-MoDem-Horizons",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 2,
+            "tondelier": 3.5,
+            "glucksmann": 14,
+            "philippe": 15,
+            "retailleau": 8,
+            "dupont-aignan": 2,
+            "le-pen": 33.5,
+            "zemmour": 4.5
+          }
+        },
+        {
+          "label": "Hypothèse Attal candidat unique Renaissance-MoDem-Horizons",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 2.5,
+            "tondelier": 3.5,
+            "glucksmann": 15.5,
+            "attal": 9.5,
+            "retailleau": 11.5,
+            "dupont-aignan": 2,
+            "le-pen": 33.5,
+            "zemmour": 4.5
+          }
+        },
+        {
+          "label": "Hypothèse Philippe et Lisnard candidats",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 17,
+            "roussel": 2.5,
+            "tondelier": 3.5,
+            "glucksmann": 13,
+            "philippe": 14,
+            "retailleau": 5.5,
+            "lisnard": 6.5,
+            "dupont-aignan": 1.5,
+            "le-pen": 32,
             "zemmour": 4
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Cluster17",
+      "commanditaire": "Politico",
+      "terrain_debut": "2026-10-19",
+      "terrain_fin": "2026-10-22",
+      "echantillon": 2817,
+      "source": {
+        "titre": "Commission des sondages – notice Cluster17 pour Politico",
+        "url": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
+        "date": "2026-10-26"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Philippe candidat du centre (chiffres publiés)",
+          "scores": {
+            "retailleau": 8,
+            "philippe": 16,
+            "zemmour": 4,
+            "roussel": 2,
+            "melenchon": 18.5,
+            "le-pen": 33,
+            "tondelier": 2,
+            "arthaud": 0.5,
+            "dupont-aignan": 3,
+            "glucksmann": 13
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Attal candidat du centre (chiffres publiés)",
+          "scores": {
+            "retailleau": 10,
+            "zemmour": 4,
+            "roussel": 2,
+            "attal": 12,
+            "melenchon": 19.5,
+            "le-pen": 32.5,
+            "tondelier": 2,
+            "arthaud": 0.5,
+            "dupont-aignan": 3.5,
+            "glucksmann": 14
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Philippe, Lisnard et Hollande (chiffres publiés)",
+          "scores": {
+            "retailleau": 7,
+            "lisnard": 8,
+            "philippe": 17,
+            "roussel": 2,
+            "hollande": 6.5,
+            "melenchon": 19.5,
+            "le-pen": 30.5,
+            "tondelier": 2.5,
+            "arthaud": 0.5,
+            "dupont-aignan": 3,
+            "zemmour": 3.5
           }
         }
       ]
@@ -1976,7 +1976,7 @@
       "echantillon": 1501,
       "source": {
         "titre": "Commission des sondages – notice n° 10351, Ifop pour LCI (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2376",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2376",
         "date": "2026-11-03"
       },
       "source_primaire_verifiee": true,
@@ -2047,6 +2047,77 @@
       ]
     },
     {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "Sud Radio (hypothèses de candidat unique de la droite et du centre)",
+      "terrain_debut": "2026-11-02",
+      "terrain_fin": "2026-11-04",
+      "echantillon": 1834,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10392, Ifop-Fiducial pour Sud Radio (hypothèses de candidat unique de la droite et du centre) (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2416",
+        "date": "2026-11-20"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse Philippe candidat unique de la droite et du centre",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 18,
+            "roussel": 3,
+            "tondelier": 3,
+            "glucksmann": 13,
+            "philippe": 19,
+            "dupont-aignan": 1.5,
+            "le-pen": 37,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "Hypothèse Retailleau candidat unique de la droite et du centre",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 18,
+            "roussel": 3,
+            "tondelier": 3.5,
+            "glucksmann": 17,
+            "retailleau": 14,
+            "dupont-aignan": 2,
+            "le-pen": 38,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Lisnard candidat unique de la droite et du centre",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 17,
+            "roussel": 3.5,
+            "tondelier": 3.5,
+            "glucksmann": 18,
+            "lisnard": 14,
+            "dupont-aignan": 2,
+            "le-pen": 37,
+            "zemmour": 4
+          }
+        },
+        {
+          "label": "Hypothèse Attal candidat unique de la droite et du centre",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 18,
+            "roussel": 3,
+            "tondelier": 3,
+            "glucksmann": 16,
+            "attal": 13,
+            "dupont-aignan": 3,
+            "le-pen": 38,
+            "zemmour": 5
+          }
+        }
+      ]
+    },
+    {
       "institut": "Toluna Harris Interactive",
       "commanditaire": "M6 et RTL",
       "terrain_debut": "2026-11-03",
@@ -2054,7 +2125,7 @@
       "echantillon": 2101,
       "source": {
         "titre": "Commission des sondages – notice n° 10362, Toluna Harris Interactive pour M6 et RTL (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2381",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2381",
         "date": "2026-11-09"
       },
       "source_primaire_verifiee": true,
@@ -2149,7 +2220,7 @@
       "echantillon": 982,
       "source": {
         "titre": "Commission des sondages – notice n° 10372, OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 4) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2396",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2396",
         "date": "2026-11-13"
       },
       "source_primaire_verifiee": true,
@@ -2213,7 +2284,7 @@
       "echantillon": 1164,
       "source": {
         "titre": "Commission des sondages – notice n° 10368, Cluster17 pour Politico (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2387",
         "date": "2026-11-11"
       },
       "source_primaire_verifiee": true,
@@ -2299,7 +2370,7 @@
       "echantillon": 964,
       "source": {
         "titre": "Commission des sondages – notice n° 10371, OpinionWay pour CNews (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2393",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2393",
         "date": "2026-11-12"
       },
       "source_primaire_verifiee": true,
@@ -2351,7 +2422,7 @@
       "echantillon": 1391,
       "source": {
         "titre": "Commission des sondages – notice n° 10375, Elabe pour BFMTV et La Tribune Dimanche (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2402",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2402",
         "date": "2026-11-14"
       },
       "source_primaire_verifiee": true,
@@ -2458,161 +2529,13 @@
     },
     {
       "institut": "Ifop-Fiducial",
-      "commanditaire": "Sud Radio (hypothèses de candidat unique de la droite et du centre)",
-      "terrain_debut": "2026-11-02",
-      "terrain_fin": "2026-11-04",
-      "echantillon": 1834,
-      "source": {
-        "titre": "Commission des sondages – notice n° 10392, Ifop-Fiducial pour Sud Radio (hypothèses de candidat unique de la droite et du centre) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2416",
-        "date": "2026-11-20"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse Philippe candidat unique de la droite et du centre",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 18,
-            "roussel": 3,
-            "tondelier": 3,
-            "glucksmann": 13,
-            "philippe": 19,
-            "dupont-aignan": 1.5,
-            "le-pen": 37,
-            "zemmour": 5
-          }
-        },
-        {
-          "label": "Hypothèse Retailleau candidat unique de la droite et du centre",
-          "scores": {
-            "arthaud": 0.5,
-            "melenchon": 18,
-            "roussel": 3,
-            "tondelier": 3.5,
-            "glucksmann": 17,
-            "retailleau": 14,
-            "dupont-aignan": 2,
-            "le-pen": 38,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse Lisnard candidat unique de la droite et du centre",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 17,
-            "roussel": 3.5,
-            "tondelier": 3.5,
-            "glucksmann": 18,
-            "lisnard": 14,
-            "dupont-aignan": 2,
-            "le-pen": 37,
-            "zemmour": 4
-          }
-        },
-        {
-          "label": "Hypothèse Attal candidat unique de la droite et du centre",
-          "scores": {
-            "arthaud": 1,
-            "melenchon": 18,
-            "roussel": 3,
-            "tondelier": 3,
-            "glucksmann": 16,
-            "attal": 13,
-            "dupont-aignan": 3,
-            "le-pen": 38,
-            "zemmour": 5
-          }
-        }
-      ]
-    },
-    {
-      "institut": "YouGov",
-      "commanditaire": "Le HuffPost",
-      "terrain_debut": "2026-11-12",
-      "terrain_fin": "2026-11-17",
-      "echantillon": 952,
-      "source": {
-        "titre": "Commission des sondages – notice n° 10382, YouGov pour Le HuffPost (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2410",
-        "date": "2026-11-19"
-      },
-      "source_primaire_verifiee": true,
-      "hypotheses": [
-        {
-          "label": "Hypothèse 1 : Attal, Philippe, Retailleau et Lisnard (chiffres pondérés de la notice)",
-          "scores": {
-            "retailleau": 6,
-            "philippe": 8,
-            "zemmour": 3,
-            "roussel": 2,
-            "attal": 5,
-            "melenchon": 19,
-            "le-pen": 32,
-            "tondelier": 4,
-            "arthaud": 1,
-            "dupont-aignan": 2,
-            "glucksmann": 9,
-            "lisnard": 9
-          }
-        },
-        {
-          "label": "Hypothèse 2 : Attal, Retailleau et Lisnard (chiffres pondérés de la notice)",
-          "scores": {
-            "retailleau": 8,
-            "zemmour": 3,
-            "roussel": 2,
-            "attal": 7,
-            "melenchon": 19,
-            "le-pen": 34,
-            "tondelier": 6,
-            "arthaud": 1,
-            "dupont-aignan": 1,
-            "glucksmann": 10,
-            "lisnard": 10
-          }
-        },
-        {
-          "label": "Hypothèse 3 : Philippe, Retailleau et Lisnard (chiffres pondérés de la notice)",
-          "scores": {
-            "retailleau": 7,
-            "zemmour": 3,
-            "roussel": 3,
-            "philippe": 9,
-            "melenchon": 19,
-            "le-pen": 33,
-            "tondelier": 4,
-            "arthaud": 1,
-            "dupont-aignan": 2,
-            "glucksmann": 10,
-            "lisnard": 10
-          }
-        },
-        {
-          "label": "Hypothèse 4 : Philippe seul, sans Retailleau, Lisnard ni Tondelier (chiffres pondérés de la notice)",
-          "scores": {
-            "zemmour": 4,
-            "roussel": 3,
-            "philippe": 16,
-            "melenchon": 22,
-            "le-pen": 40,
-            "arthaud": 1,
-            "dupont-aignan": 2,
-            "glucksmann": 12
-          }
-        }
-      ]
-    },
-    {
-      "institut": "Ifop-Fiducial",
       "commanditaire": "TF1-LCI, Le Figaro et Sud Radio (baromètre)",
       "terrain_debut": "2026-11-13",
       "terrain_fin": "2026-11-16",
       "echantillon": 1690,
       "source": {
         "titre": "Commission des sondages – notice n° 10384, Ifop-Fiducial pour TF1-LCI, Le Figaro et Sud Radio (baromètre) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2406",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2406",
         "date": "2026-11-18"
       },
       "source_primaire_verifiee": true,
@@ -2703,6 +2626,83 @@
       ]
     },
     {
+      "institut": "YouGov",
+      "commanditaire": "Le HuffPost",
+      "terrain_debut": "2026-11-12",
+      "terrain_fin": "2026-11-17",
+      "echantillon": 952,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10382, YouGov pour Le HuffPost (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2410",
+        "date": "2026-11-19"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Attal, Philippe, Retailleau et Lisnard (chiffres pondérés de la notice)",
+          "scores": {
+            "retailleau": 6,
+            "philippe": 8,
+            "zemmour": 3,
+            "roussel": 2,
+            "attal": 5,
+            "melenchon": 19,
+            "le-pen": 32,
+            "tondelier": 4,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 9,
+            "lisnard": 9
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Attal, Retailleau et Lisnard (chiffres pondérés de la notice)",
+          "scores": {
+            "retailleau": 8,
+            "zemmour": 3,
+            "roussel": 2,
+            "attal": 7,
+            "melenchon": 19,
+            "le-pen": 34,
+            "tondelier": 6,
+            "arthaud": 1,
+            "dupont-aignan": 1,
+            "glucksmann": 10,
+            "lisnard": 10
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Philippe, Retailleau et Lisnard (chiffres pondérés de la notice)",
+          "scores": {
+            "retailleau": 7,
+            "zemmour": 3,
+            "roussel": 3,
+            "philippe": 9,
+            "melenchon": 19,
+            "le-pen": 33,
+            "tondelier": 4,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 10,
+            "lisnard": 10
+          }
+        },
+        {
+          "label": "Hypothèse 4 : Philippe seul, sans Retailleau, Lisnard ni Tondelier (chiffres pondérés de la notice)",
+          "scores": {
+            "zemmour": 4,
+            "roussel": 3,
+            "philippe": 16,
+            "melenchon": 22,
+            "le-pen": 40,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 12
+          }
+        }
+      ]
+    },
+    {
       "institut": "Toluna Harris Interactive",
       "commanditaire": "M6, RTL et L'Express (vague 10)",
       "terrain_debut": "2026-11-18",
@@ -2710,7 +2710,7 @@
       "echantillon": 2088,
       "source": {
         "titre": "Commission des sondages – notice n° 10393, Toluna Harris Interactive pour M6, RTL et L'Express (vague 10) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2417",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2417",
         "date": "2026-11-23"
       },
       "source_primaire_verifiee": true,
@@ -2780,7 +2780,7 @@
       "echantillon": 1534,
       "source": {
         "titre": "Commission des sondages – notice n° 10404, Cluster17 pour Politico (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2430",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2430",
         "date": "2026-11-30"
       },
       "source_primaire_verifiee": true,
@@ -2877,7 +2877,7 @@
       "echantillon": 912,
       "source": {
         "titre": "Commission des sondages – notice n° 10400, OpinionWay pour CNews (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2424",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2424",
         "date": "2026-11-26"
       },
       "source_primaire_verifiee": true,
@@ -2912,7 +2912,7 @@
       "echantillon": 912,
       "source": {
         "titre": "Commission des sondages – notice n° 10406, OpinionWay pour RCF et La Vie (baromètre, vague 1 ; même échantillon que l'enquête pour CNews) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2432",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2432",
         "date": "2026-12-02"
       },
       "source_primaire_verifiee": true,
@@ -2946,7 +2946,7 @@
       "echantillon": 1694,
       "source": {
         "titre": "Commission des sondages – notice n° 10405, Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (baromètre) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2431",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2431",
         "date": "2026-12-01"
       },
       "source_primaire_verifiee": true,
@@ -3067,7 +3067,7 @@
       "echantillon": 12490,
       "source": {
         "titre": "Commission des sondages – notice n° 10415, Ipsos bva pour Le Monde, CEVIPOF, Fondation Jean-Jaurès, Institut Montaigne (Enquête électorale française, vague 4) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2444",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2444",
         "date": "2026-12-06"
       },
       "source_primaire_verifiee": true,
@@ -3170,7 +3170,7 @@
       "echantillon": 2103,
       "source": {
         "titre": "Commission des sondages – notice n° 10414, Toluna Harris Interactive pour M6, RTL et L'Express (vague 11) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2443",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2443",
         "date": "2026-12-06"
       },
       "source_primaire_verifiee": true,
@@ -3285,6 +3285,67 @@
       ]
     },
     {
+      "institut": "Odoxa",
+      "commanditaire": "Public Sénat, la presse régionale et Le Nouvel Obs",
+      "terrain_debut": "2026-12-02",
+      "terrain_fin": "2026-12-03",
+      "echantillon": 1202,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10419, Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (intentions de vote au 1er tour ; la notice ne reproduit pas les résultats : lien vers le rapport publié par Odoxa)",
+        "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+        "date": "2026-12-08"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Philippe et Lisnard candidats (rapport, p. 12)",
+          "scores": {
+            "arthaud": 0.5,
+            "roussel": 1,
+            "melenchon": 19.5,
+            "tondelier": 2,
+            "glucksmann": 11.5,
+            "philippe": 9,
+            "lisnard": 17.5,
+            "dupont-aignan": 2,
+            "le-pen": 30.5,
+            "zemmour": 3.5,
+            "riner": 3
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Philippe seul candidat de la droite et du centre (rapport, p. 16)",
+          "scores": {
+            "arthaud": 1,
+            "roussel": 1,
+            "melenchon": 21,
+            "tondelier": 1.5,
+            "glucksmann": 13,
+            "philippe": 15.5,
+            "dupont-aignan": 2,
+            "le-pen": 37,
+            "zemmour": 5,
+            "riner": 3
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Lisnard seul candidat de la droite et du centre (rapport, p. 18)",
+          "scores": {
+            "arthaud": 1,
+            "roussel": 1,
+            "melenchon": 21,
+            "tondelier": 1.5,
+            "glucksmann": 14,
+            "lisnard": 20,
+            "dupont-aignan": 2,
+            "le-pen": 31.5,
+            "zemmour": 4.5,
+            "riner": 3.5
+          }
+        }
+      ]
+    },
+    {
       "institut": "Ifop-Fiducial",
       "commanditaire": "LCI et Sud Radio",
       "terrain_debut": "2026-12-07",
@@ -3292,7 +3353,7 @@
       "echantillon": 1884,
       "source": {
         "titre": "Commission des sondages – notice n° 10423, Ifop-Fiducial pour LCI et Sud Radio (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2454",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2454",
         "date": "2026-12-10"
       },
       "source_primaire_verifiee": true,
@@ -3384,7 +3445,7 @@
       "echantillon": 944,
       "source": {
         "titre": "Commission des sondages – notice n° 10424, OpinionWay pour Les Echos et Radio Classique (Présitrack, vague 5) (intentions de vote au 1er tour)",
-        "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2455",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2455",
         "date": "2026-12-10"
       },
       "source_primaire_verifiee": true,
@@ -3443,19 +3504,142 @@
           }
         }
       ]
+    },
+    {
+      "institut": "Elabe",
+      "commanditaire": "BFMTV et La Tribune Dimanche",
+      "terrain_debut": "2026-12-10",
+      "terrain_fin": "2026-12-11",
+      "echantillon": 1420,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10430, Elabe pour BFMTV et La Tribune Dimanche (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2459",
+        "date": "2026-12-12"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : quinze noms testés, dont Tondelier, Polony, Riner, Villepin, Attal, Philippe, Retailleau et Lisnard",
+          "scores": {
+            "arthaud": 1,
+            "roussel": 1.5,
+            "melenchon": 17,
+            "tondelier": 1.5,
+            "glucksmann": 11.5,
+            "polony": 1.5,
+            "riner": 1.5,
+            "villepin": 2,
+            "attal": 3,
+            "philippe": 6.5,
+            "retailleau": 2.5,
+            "lisnard": 14.5,
+            "dupont-aignan": 3,
+            "le-pen": 30,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Glucksmann, Philippe et Lisnard",
+          "scores": {
+            "arthaud": 1.5,
+            "roussel": 2,
+            "melenchon": 18.5,
+            "glucksmann": 13,
+            "philippe": 9.5,
+            "lisnard": 18,
+            "dupont-aignan": 3,
+            "le-pen": 31,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Hollande, Philippe et Lisnard",
+          "scores": {
+            "arthaud": 1,
+            "roussel": 3,
+            "melenchon": 20,
+            "hollande": 8,
+            "philippe": 10.5,
+            "lisnard": 19.5,
+            "dupont-aignan": 3,
+            "le-pen": 32,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse 4 : Glucksmann et Lisnard, sans Philippe",
+          "scores": {
+            "arthaud": 1,
+            "roussel": 2.5,
+            "melenchon": 19,
+            "glucksmann": 17,
+            "lisnard": 21,
+            "dupont-aignan": 3.5,
+            "le-pen": 33,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse 5 : Glucksmann et Philippe, sans Lisnard",
+          "scores": {
+            "arthaud": 1,
+            "roussel": 3,
+            "melenchon": 19,
+            "glucksmann": 15.5,
+            "philippe": 15.5,
+            "dupont-aignan": 3.5,
+            "le-pen": 38.5,
+            "zemmour": 4
+          }
+        }
+      ]
+    },
+    {
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "terrain_debut": "2026-12-14",
+      "terrain_fin": "2026-12-15",
+      "echantillon": 1001,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10433, OpinionWay pour CNews (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2462",
+        "date": "2026-12-15"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique : Attal, Philippe, Retailleau et Lisnard candidats, sans Tondelier (Arthaud « <1 % », noté 0,5 ; colonne « Publié » lue sur le tableau de la notice)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 19,
+            "roussel": 1,
+            "glucksmann": 12,
+            "villepin": 2,
+            "attal": 2,
+            "philippe": 7,
+            "riner": 1,
+            "retailleau": 3,
+            "lisnard": 18,
+            "dupont-aignan": 1,
+            "zemmour": 2,
+            "le-pen": 32
+          }
+        }
+      ]
     }
   ],
   "a_verifier": [
     "Baromètre Toluna Harris Interactive pour M6-RTL, vague 6 (terrain du 22 au 24 septembre 2026) : notice 10277 et rapport de l'institut publiés en PDF image, chiffres non lisibles automatiquement ; à saisir à la main hypothèse par hypothèse.",
     "Notice Ifop vague 6 (10284) : les dates de terrain et l'échantillon ne sont pas lisibles dans le texte du PDF ; ils sont repris de la fiche technique publiée par Sud Radio, commanditaire (25-29 septembre 2026, 1 393 inscrits).",
     "Notices 10271 (Ifop / Paris Match, 22 septembre) et 10278-10279 (CSA / CNews, 24 et 29 septembre) : PDF image, objet à vérifier — intentions de vote au 1er tour ou autre question.",
-    "Toutes les notices de la présidentielle sont listées sur https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027 : à utiliser pour la veille.",
+    "Toutes les notices de la présidentielle sont listées sur https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle : à utiliser pour la veille.",
     "Odoxa pour Backbone, Public Sénat, la presse régionale et Le Nouvel Obs (notice 10310, terrain du 24 septembre au 7 octobre 2026, 11 103 inscrits) : la notice ne contient pas les résultats, publiés dans le rapport sur odoxa.fr ; Public Sénat n'en cite qu'une partie (Mélenchon 18 %, Philippe 17 % ; hypothèse Attal : Le Pen 38 %, Mélenchon 18,5 %, Attal 11 %, Glucksmann 10,5 %, Retailleau 9 %). À saisir depuis le rapport complet.",
     "Elabe pour BFMTV et La Tribune Dimanche (notice 10324, terrain du 14 au 16 octobre 2026, 1 553 inscrits) : la notice ne contient que le questionnaire, les résultats sont publiés sur elabe.fr ; à saisir depuis le rapport.",
     "OpinionWay pour CNews (notice 10333, terrain 21-22 octobre 2026, 973 inscrits) : tableau des intentions de vote illisible dans le PDF (lignes mélangées), chiffres non repris ; à saisir à la main depuis la notice.",
     "Veille du 18 novembre 2026 : notices non intégrées car elles ne portent pas sur des intentions de vote au 1er tour — candidature de Teddy Riner (CSA 10366, Toluna Harris 10367, Odoxa 10369, Ifop / Paris Match 10379), primaire du centre et de la droite (Ifop / Sud Radio 10370), participation à un second tour Mélenchon – Le Pen (Ifop / Franc-Tireur 10381). Seconds tours testés par Elabe, OpinionWay et Toluna Harris non saisis (le fichier ne recense que les premiers tours).",
     "Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre.",
     "Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.",
-    "Veille du 11 décembre 2026 : Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (notice n° 10419, terrain des 2 et 3 décembre 2026, 1 202 inscrits, trois hypothèses de 1er tour) : la notice ne contient pas les résultats, publiés dans le rapport sur odoxa.fr ; à saisir depuis le rapport. Notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre."
+    "Veille du 11 décembre 2026 — notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.",
+    "Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis."
   ]
 }

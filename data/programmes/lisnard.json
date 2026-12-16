@@ -1,6 +1,6 @@
 {
   "id": "lisnard",
-  "mise_a_jour": "2026-12-11",
+  "mise_a_jour": "2026-12-16",
   "programme": {
     "titre": "Notre programme — Nouvelle Énergie",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -337,6 +337,60 @@
       "texte": "« Mise en concurrence » de la Sécurité sociale, sur le modèle des Pays-Bas.",
       "nature": "declaration",
       "source": { "titre": "LCP — Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?", "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580", "date": "2026-12-10" }
+    },
+    {
+      "theme": "travail",
+      "texte": "Baisse de trois points de la CSG des actifs pour augmenter le salaire net.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "travail",
+      "texte": "Sortie du « carcan rigide » des 35 heures.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Suppression des cotisations sociales pendant douze mois pour les jeunes entrepreneurs.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "retraites",
+      "texte": "Étage de capitalisation « obligatoire et individuel » ; chacun choisirait son âge de départ « en fonction de ce qu'il aura cotisé ».",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Inscription du principe de subsidiarité dans la Constitution.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Abaissement du seuil du référendum d'initiative partagée (RIP).",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "logement",
+      "texte": "Fin de l'objectif « zéro artificialisation nette » (ZAN).",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "logement",
+      "texte": "Expulsion immédiate des squatteurs ; il reviendrait à l'occupant de prouver son droit à rester dans le logement.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "securite",
+      "texte": "« Lutte contre l'incivisme » déclarée « grande cause nationale ».",
+      "nature": "declaration",
+      "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
     }
   ],
   "ressources": [
@@ -347,6 +401,7 @@
     { "titre": "LCP — David Lisnard quitte LR et se déclare candidat", "url": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite", "type": "article", "date": "2026-03-31" }
   ],
   "a_verifier": [
+    "Meeting de Lyon du 13 décembre 2026 : capitalisation « obligatoire et individuel[le] » et âge de départ choisi librement, alors que les pages de Nouvelle Énergie décrivent une capitalisation « obligatoire et collective » et le maintien de la réforme de 2023 ; selon LCP (14 décembre), le programme de campagne n'a pas encore été présenté officiellement : à reprendre à sa publication.",
     "Le site lisnard2027.fr indique « ouvre prochainement » au 22/09/2026 : à surveiller pour un programme de campagne complet.",
     "Les pages d'axes du programme (« Être maître de notre destin », « Réussir une nouvelle ambition française ») semblent reprendre un texte de 2021 (références au Covid) ; elles proposent l'âge légal à 65 ans et une capitalisation individuelle, ce qui diffère des positions de 2026 (maintien de la réforme 2023, capitalisation collective). Seules des mesures non contradictoires en ont été reprises (contrat unique, charges négatives RSA, article 55 SRU).",
     "Page nucléaire : les détails chiffrés (60 ans, six EPR) sont attribués au livre de David Lisnard, que nous n'avons pas consulté directement.",

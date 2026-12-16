@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-16",
   "echelle": [
     "pour",
     "plutot_pour",
@@ -2026,12 +2026,12 @@
         }
       },
       "q23": {
-        "position": "plutot_pour",
-        "resume": "Juge l'approche du ZAN « inapplicable » pour les communes, sans proposer explicitement son abrogation.",
+        "position": "pour",
+        "resume": "Annonce « la fin du Zéro artificialisation nette des sols (ZAN) », qu'il qualifie d'« aberration » (mesure relevée par LCP après son meeting de Lyon du 13 décembre 2026).",
         "source": {
-          "titre": "Nouvelle Énergie — Quel candidat défend une écologie pragmatique et non punitive ?",
-          "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
-          "date": "2026-08-22"
+          "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "date": "2026-12-14"
         }
       },
       "q28": {
@@ -2886,6 +2886,53 @@
           "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
           "url": "https://uneautrevoix2027.fr/conventions.html",
           "date": "2026-12-12"
+        }
+      }
+    },
+    "polony": {
+      "q07": {
+        "position": "pour",
+        "resume": "Propose un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension, afin de déployer 20 000 médecins dans les territoires sous-dotés.",
+        "source": {
+          "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "date": "2026-12-16"
+        }
+      },
+      "q11": {
+        "position": "plutot_pour",
+        "resume": "« Je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération » ; ne chiffre pas de nouveaux réacteurs dans ce discours.",
+        "source": {
+          "titre": "Natacha Polony 2027 — Discours de Natacha Polony, premier meeting, 12 décembre 2026",
+          "url": "https://www.npolony.fr/discours/premier-meeting",
+          "date": "2026-12-12"
+        }
+      },
+      "q15": {
+        "position": "pour",
+        "resume": "Propose des peines planchers de prison ferme, « courtes, immédiates et incompressibles », dès la première condamnation pour violence physique volontaire, infraction avec arme ou narcotrafic.",
+        "source": {
+          "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "date": "2026-12-16"
+        }
+      },
+      "q19": {
+        "position": "pour",
+        "resume": "Propose un référendum d'initiative citoyenne « inspiré du modèle suisse » : révision de la Constitution, proposition de loi ou abrogation d'une loi nouvelle ; lois budgétaires exclues.",
+        "source": {
+          "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "date": "2026-12-16"
+        }
+      },
+      "q21": {
+        "position": "plutot_pour",
+        "resume": "Propose d'encadrer les loyers par un système national de points fixant le loyer maximal des logements « soumis à la réglementation », gelé cinq ans ; ne précise pas le périmètre géographique.",
+        "source": {
+          "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+          "url": "https://www.npolony.fr/projet/mesures",
+          "date": "2026-12-16"
         }
       }
     }

@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 673 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-16 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 683 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -580,6 +580,7 @@ Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs
 
 ### David Lisnard (`data/programmes/lisnard.json`)
 
+- [ ] Meeting de Lyon du 13 décembre 2026 : capitalisation « obligatoire et individuel[le] » et âge de départ choisi librement, alors que les pages de Nouvelle Énergie décrivent une capitalisation « obligatoire et collective » et le maintien de la réforme de 2023 ; selon LCP (14 décembre), le programme de campagne n'a pas encore été présenté officiellement : à reprendre à sa publication.
 - [ ] Le site lisnard2027.fr indique « ouvre prochainement » au 22/09/2026 : à surveiller pour un programme de campagne complet.
 - [ ] Les pages d'axes du programme (« Être maître de notre destin », « Réussir une nouvelle ambition française ») semblent reprendre un texte de 2021 (références au Covid) ; elles proposent l'âge légal à 65 ans et une capitalisation individuelle, ce qui diffère des positions de 2026 (maintien de la réforme 2023, capitalisation collective). Seules des mesures non contradictoires en ont été reprises (contrat unique, charges négatives RSA, article 55 SRU).
 - [ ] Page nucléaire : les détails chiffrés (60 ans, six EPR) sont attribués au livre de David Lisnard, que nous n'avons pas consulté directement.
@@ -650,6 +651,13 @@ Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs
 ### Natacha Polony (`data/programmes/polony.json`)
 
 - [ ] Déclaration de candidature publiée sur X le 14 octobre 2026 : « reconstruire notre puissance industrielle, garantir notre souveraineté énergétique, restaurer l'autorité de l'école, soutenir nos agriculteurs, protéger nos services publics et lutter fermement contre la corruption » (citée par CNews) : orientations sans mesure identifiable, non reprises.
+- [ ] Programme présidentiel « intégralement chiffré » et trajectoire budgétaire annoncés pour janvier 2027 : à reprendre à leur publication (état du programme, chiffrage).
+- [ ] Soutien de Jean-Pierre Chevènement : affirmé par la candidate dans son discours du 12 décembre 2026 (« sa reconnaissance pour son engagement et pour son soutien ») ; pas de source indépendante lue, non inscrit comme soutien.
+- [ ] RMC (15 décembre 2026) écrit qu'elle « veut supprimer le baccalauréat » au profit de certifications nationales ; la page des 15 mesures ne mentionne que la suppression des voies technologiques du baccalauréat : formulation de RMC non reprise.
+- [ ] Émission « Votre voix » (France Télévisions, jeudi 17 décembre 2026, 20 h 30) annoncée à son agenda : à recenser dans les prises de parole après diffusion.
+- [ ] Le site de campagne renvoie aussi vers des comptes Facebook, TikTok, LinkedIn et une chaîne WhatsApp : types de liens non prévus dans la fiche (seuls X, YouTube et Instagram sont affichés).
+- [ ] Affluence du meeting du 12 décembre (« plus de 1 500 sur place », « plus de 100 000 en ligne ») : chiffres de l'équipe de campagne, non repris.
+- [ ] Les pages du pacte Outre-mer et du plan handicap comptent chacune de nombreux engagements : seuls les principaux sont repris ici.
 
 ### Bruno Retailleau (`data/programmes/retailleau.json`)
 
@@ -767,6 +775,7 @@ Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Bruno Le Maire est classé « Renaissance » par l'Arcom (« Ex-Renaissance » dans candidats.json) : rattaché par le nom, sans homonyme dans les fichiers.
 - [ ] Le fichier personnalités de février 2026 porte une date Last-Modified du 2026-09-09, bien après les autres fichiers de ce mois : il a pu être remplacé (révision non signalée sur la page).
 - [ ] Mars 2026, Reconquête : la somme des personnalités (90,9 min) dépasse le total du parti dans le fichier des partis (90,0 min), incohérence mineure entre les deux fichiers de l'Arcom.
+- [ ] Fichier d'octobre 2026 : les trois lignes d'en-tête répètent deux fois les colonnes de services (146 colonnes pour 74 dans les lignes de données) ; la seconde moitié, copie exacte de la première, est ignorée.
 
 ## Questions clés (`data/questions.json`)
 
@@ -956,14 +965,15 @@ Généré le 2026-12-13 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Baromètre Toluna Harris Interactive pour M6-RTL, vague 6 (terrain du 22 au 24 septembre 2026) : notice 10277 et rapport de l'institut publiés en PDF image, chiffres non lisibles automatiquement ; à saisir à la main hypothèse par hypothèse.
 - [ ] Notice Ifop vague 6 (10284) : les dates de terrain et l'échantillon ne sont pas lisibles dans le texte du PDF ; ils sont repris de la fiche technique publiée par Sud Radio, commanditaire (25-29 septembre 2026, 1 393 inscrits).
 - [ ] Notices 10271 (Ifop / Paris Match, 22 septembre) et 10278-10279 (CSA / CNews, 24 et 29 septembre) : PDF image, objet à vérifier — intentions de vote au 1er tour ou autre question.
-- [ ] Toutes les notices de la présidentielle sont listées sur https://www.commission-des-sondages.fr/notices/medias/fichiers/bytag/14/Presidentielle-2027 : à utiliser pour la veille.
+- [ ] Toutes les notices de la présidentielle sont listées sur https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle : à utiliser pour la veille.
 - [ ] Odoxa pour Backbone, Public Sénat, la presse régionale et Le Nouvel Obs (notice 10310, terrain du 24 septembre au 7 octobre 2026, 11 103 inscrits) : la notice ne contient pas les résultats, publiés dans le rapport sur odoxa.fr ; Public Sénat n'en cite qu'une partie (Mélenchon 18 %, Philippe 17 % ; hypothèse Attal : Le Pen 38 %, Mélenchon 18,5 %, Attal 11 %, Glucksmann 10,5 %, Retailleau 9 %). À saisir depuis le rapport complet.
 - [ ] Elabe pour BFMTV et La Tribune Dimanche (notice 10324, terrain du 14 au 16 octobre 2026, 1 553 inscrits) : la notice ne contient que le questionnaire, les résultats sont publiés sur elabe.fr ; à saisir depuis le rapport.
 - [ ] OpinionWay pour CNews (notice 10333, terrain 21-22 octobre 2026, 973 inscrits) : tableau des intentions de vote illisible dans le PDF (lignes mélangées), chiffres non repris ; à saisir à la main depuis la notice.
 - [ ] Veille du 18 novembre 2026 : notices non intégrées car elles ne portent pas sur des intentions de vote au 1er tour — candidature de Teddy Riner (CSA 10366, Toluna Harris 10367, Odoxa 10369, Ifop / Paris Match 10379), primaire du centre et de la droite (Ifop / Sud Radio 10370), participation à un second tour Mélenchon – Le Pen (Ifop / Franc-Tireur 10381). Seconds tours testés par Elabe, OpinionWay et Toluna Harris non saisis (le fichier ne recense que les premiers tours).
 - [ ] Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre.
 - [ ] Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.
-- [ ] Veille du 11 décembre 2026 : Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs (notice n° 10419, terrain des 2 et 3 décembre 2026, 1 202 inscrits, trois hypothèses de 1er tour) : la notice ne contient pas les résultats, publiés dans le rapport sur odoxa.fr ; à saisir depuis le rapport. Notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.
+- [ ] Veille du 11 décembre 2026 — notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.
+- [ ] Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis.
 
 ## Votes au Parlement (`data/votes.json`)
 

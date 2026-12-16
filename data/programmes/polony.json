@@ -1,11 +1,11 @@
 {
   "id": "polony",
-  "mise_a_jour": "2026-10-14",
+  "mise_a_jour": "2026-12-16",
   "programme": {
-    "titre": "Orientations publiées sur le site de campagne, sans programme détaillé",
-    "url": "https://www.natachapolony2027.fr/",
+    "titre": "« 15 mesures pour changer la France » et propositions thématiques du projet « Nous sommes la France »",
+    "url": "https://www.npolony.fr/projet",
     "etat": "partiel",
-    "note": "Au 14 octobre 2026, le site présente trois orientations (« Transmettre pour émanciper », « Produire pour choisir », « Faire vivre la démocratie ») sans liste de mesures ; les mesures ci-dessous sont celles annoncées dans les médias."
+    "note": "Au 16 décembre 2026, le site de campagne (npolony.fr, vers lequel redirige natachapolony2027.fr) publie « 15 mesures pour changer la France » (décembre 2026), un plan handicap, un pacte pour les Outre-mer et des propositions thématiques ; il annonce pour janvier 2027 un programme présidentiel « intégralement chiffré ». Quand une page n'est pas datée, la date indiquée est celle de la consultation."
   },
   "reperes": [
     {
@@ -23,9 +23,365 @@
         "url": "https://www.franceinfo.fr/elections/presidentielle/l-essayiste-natacha-polony-annonce-sa-candidature-a-l-election-presidentielle_8236714.html",
         "date": "2026-10-14"
       }
+    },
+    {
+      "texte": "Cadre budgétaire affiché : déficit public ramené sous 3 % du PIB d'ici 2032 et balance commerciale à l'équilibre d'ici 2035.",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "texte": "Premier meeting de campagne le 12 décembre 2026 à l'Espace Charenton (Paris 12e).",
+      "source": {
+        "titre": "Natacha Polony 2027 — Discours de Natacha Polony, premier meeting, 12 décembre 2026",
+        "url": "https://www.npolony.fr/discours/premier-meeting",
+        "date": "2026-12-12"
+      }
     }
   ],
   "mesures": [
+    {
+      "theme": "travail",
+      "texte": "Hausse de 250 euros du salaire net mensuel jusqu'à 4 500 euros brut, par bascule d'une partie des cotisations salariales et patronales vers une CSG à assiette élargie.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Fonds souverain d'au moins 400 milliards d'euros, alimenté notamment par l'épargne des Français ; loi de programmation industrielle sur sept filières ; objectif d'un million d'emplois industriels directs d'ici 2040.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Priorité à la production française, puis européenne, dans les achats de l'État, des collectivités et des établissements publics.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Contribution sociale sur les gains de l'intelligence artificielle et de la robotisation lorsqu'ils alimentent les dividendes, affectée aux retraites, à la baisse des prélèvements sur le travail et aux reconversions.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "30 milliards d'euros d'économies sur les niches fiscales ; 5 milliards de recettes par une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "retraites",
+      "texte": "Désindexation des pensions de retraite supérieures à 2 500 euros par mois.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "logement",
+      "texte": "Encadrement des loyers par un système national de points inspiré du modèle néerlandais ; loyers nouvellement plafonnés gelés cinq ans, sauf amélioration du logement.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "logement",
+      "texte": "Plan national pour le logement : construction neuve, contrôle strict des locations de type « Airbnb », mobilisation des bureaux vides, taxation des multipropriétaires en zone tendue.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Recréer des Écoles normales : formation des enseignants intégrée à leur service (objectif de 100 heures par an) et hausse de leur rémunération d'au moins 20 %.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Certifications nationales anonymes de la sixième à la terminale, conçues par un organisme public indépendant et présentables plusieurs fois ; les niveaux atteints servent de repères pour l'accès au supérieur.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Suppression des voies technologiques du baccalauréat, leurs disciplines étant ouvertes à tous les lycéens ; places du supérieur ouvertes en priorité vers les métiers en besoin, par une loi de programmation à 15 ans.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Référendum d'initiative citoyenne : révision constitutionnelle avec un million de signatures en 18 mois, loi avec 500 000 en un an, abrogation avec 500 000 en 100 jours ; lois budgétaires exclues.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "securite",
+      "texte": "Peines planchers de prison ferme, courtes et incompressibles, dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "securite",
+      "texte": "Imprescriptibilité des viols et agressions sexuelles sur mineurs ; ordonnance de sûreté de l'enfant sous 24 heures ; interdiction de travailler au contact d'enfants après une condamnation pour violences sexuelles sur mineurs.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "immigration",
+      "texte": "Regroupement familial conditionné à cinq ans de résidence et à des revenus équivalents à 2 SMIC bruts ; externalisation des demandes d'asile ; rétablissement du délit de séjour irrégulier.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "immigration",
+      "texte": "Visas et aide publique au développement conditionnés à la coopération des pays d'origine pour l'exécution des OQTF ; renégociation des accords de Schengen.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "sante",
+      "texte": "Service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension, pour déployer 10 000 généralistes et 10 000 spécialistes dans les territoires sous-dotés.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "sante",
+      "texte": "Ouverture de 4 000 places supplémentaires par an en médecine ; rémunération des internes portée à 2 500-3 000 euros nets par mois.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "societe",
+      "texte": "Droit national opposable à une solution de garde dès l'âge de six mois ; 200 000 places d'accueil supplémentaires d'ici 2032, avec priorité aux familles monoparentales.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "ecologie",
+      "texte": "Plan eau : rénovation des canalisations, réutilisation des eaux usées traitées multipliée par dix d'ici 2030, eau potable 24 heures sur 24 dans les Outre-mer d'ici 2032.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — 15 mesures pour changer la France",
+        "url": "https://www.npolony.fr/projet/mesures",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Solution scolaire adaptée garantie à chaque enfant handicapé ; statut de fonctionnaire pour les accompagnants d'élèves en situation de handicap (AESH).",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Handicap : une France qui n'oublie personne",
+        "url": "https://www.npolony.fr/projet/handicap",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "theme": "societe",
+      "texte": "Cumul d'un salaire et d'une allocation pour le handicap ; congé handicap rémunéré de 16 semaines.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Handicap : une France qui n'oublie personne",
+        "url": "https://www.npolony.fr/projet/handicap",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "theme": "sante",
+      "texte": "Remboursement à 100 % des bilans de dépistage dès la suspicion d'un trouble ; plan d'urgence pour installer des psychiatres dans les territoires qui en manquent.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Handicap : une France qui n'oublie personne",
+        "url": "https://www.npolony.fr/projet/handicap",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Plan national de mise en accessibilité des gares et des métros ; Fonds national handicap de plusieurs centaines de millions d'euros pour l'accessibilité des communes.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Handicap : une France qui n'oublie personne",
+        "url": "https://www.npolony.fr/projet/handicap",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Outre-mer : fonds souverain pour produire sur place, d'une capacité « envisagée » de 5 milliards d'euros sur dix ans, « à expertiser ».",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Outre-mer : aux avant-postes",
+        "url": "https://www.npolony.fr/projet/outre-mer",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Outre-mer : octroi de mer maintenu lorsqu'il protège une production locale, supprimé progressivement sur les produits sans équivalent local.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Outre-mer : aux avant-postes",
+        "url": "https://www.npolony.fr/projet/outre-mer",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Refus d'instaurer un « État associé » dans la République et de l'inscrire dans la Constitution.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Outre-mer : aux avant-postes",
+        "url": "https://www.npolony.fr/projet/outre-mer",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "sante",
+      "texte": "Garantir aux patients les plus fragiles un médecin ou une équipe traitante sous six mois ; créer ou labelliser 500 maisons de santé.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Arrêter de laisser chaque patient chercher seul sa solution",
+        "url": "https://www.npolony.fr/projet/medecin",
+        "date": "2026-11-23"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Investir au moins 2 milliards d'euros supplémentaires dans les infrastructures et les terminaux ferroviaires.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Le train doit de nouveau relier nos territoires",
+        "url": "https://www.npolony.fr/projet/train",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "« Aucun agriculteur travaillant à temps plein ne doit gagner moins que le SMIC » ; deux normes supprimées pour une créée ; « Buy French Act » alimentaire.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Sans paysan, il y a moins de France",
+        "url": "https://www.npolony.fr/projet/paysans",
+        "date": "2026-05-30"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Rétablir une TICPE flottante sur les carburants.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Une taxe flottante sur les carburants",
+        "url": "https://www.npolony.fr/projet/carburants",
+        "date": "2026-09-23"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Pas de sortie de l'euro ; demander à la Banque de France de porter « une véritable vision française » au sein de la Banque centrale européenne, « dans le respect des traités ».",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Une France qui retrouve sa place à la table",
+        "url": "https://www.npolony.fr/projet/monnaie",
+        "date": "2026-07-04"
+      }
+    },
+    {
+      "theme": "education",
+      "texte": "Méthode syllabique pour la lecture ; moratoire sur les fermetures d'écoles rurales pendant la réorganisation de la carte scolaire.",
+      "nature": "programme",
+      "source": {
+        "titre": "Natacha Polony 2027 — Ton avenir n'est pas écrit à ta naissance",
+        "url": "https://www.npolony.fr/projet/ecoliers",
+        "date": "2026-09-04"
+      }
+    },
+    {
+      "theme": "ecologie",
+      "texte": "Rendre à EDF « sa vocation de grand service public national monopolistique » et relancer le programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération.",
+      "nature": "declaration",
+      "source": {
+        "titre": "Natacha Polony 2027 — Discours de Natacha Polony, premier meeting, 12 décembre 2026",
+        "url": "https://www.npolony.fr/discours/premier-meeting",
+        "date": "2026-12-12"
+      }
+    },
     {
       "theme": "travail",
       "texte": "Hausse des salaires de 20 à 30 %.",
@@ -39,16 +395,6 @@
     {
       "theme": "economie",
       "texte": "« État d'urgence de la production » pour réduire le déficit commercial.",
-      "nature": "declaration",
-      "source": {
-        "titre": "LCP — « Oui, je suis candidate à la présidentielle », annonce Natacha Polony",
-        "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
-        "date": "2026-10-14"
-      }
-    },
-    {
-      "theme": "economie",
-      "texte": "Priorité à la production française dans la commande publique.",
       "nature": "declaration",
       "source": {
         "titre": "LCP — « Oui, je suis candidate à la présidentielle », annonce Natacha Polony",
@@ -79,13 +425,44 @@
   ],
   "ressources": [
     {
-      "titre": "Natacha Polony 2027 — Ma vision",
-      "url": "https://www.natachapolony2027.fr/",
+      "titre": "Natacha Polony 2027 — Le projet « Nous sommes la France »",
+      "url": "https://www.npolony.fr/projet",
       "type": "site",
-      "date": "2026-10-14"
+      "date": "2026-12-16"
+    },
+    {
+      "titre": "15 mesures pour changer la France",
+      "url": "https://www.npolony.fr/projet/mesures",
+      "type": "site",
+      "date": "2026-12-16"
+    },
+    {
+      "titre": "Handicap : une France qui n'oublie personne (10 promesses)",
+      "url": "https://www.npolony.fr/projet/handicap",
+      "type": "site",
+      "date": "2026-12-01"
+    },
+    {
+      "titre": "Outre-mer : aux avant-postes (15 engagements)",
+      "url": "https://www.npolony.fr/projet/outre-mer",
+      "type": "site",
+      "date": "2026-12-16"
+    },
+    {
+      "titre": "Discours du premier meeting, 12 décembre 2026",
+      "url": "https://www.npolony.fr/discours/premier-meeting",
+      "type": "site",
+      "date": "2026-12-12"
     }
   ],
   "a_verifier": [
-    "Déclaration de candidature publiée sur X le 14 octobre 2026 : « reconstruire notre puissance industrielle, garantir notre souveraineté énergétique, restaurer l'autorité de l'école, soutenir nos agriculteurs, protéger nos services publics et lutter fermement contre la corruption » (citée par CNews) : orientations sans mesure identifiable, non reprises."
+    "Déclaration de candidature publiée sur X le 14 octobre 2026 : « reconstruire notre puissance industrielle, garantir notre souveraineté énergétique, restaurer l'autorité de l'école, soutenir nos agriculteurs, protéger nos services publics et lutter fermement contre la corruption » (citée par CNews) : orientations sans mesure identifiable, non reprises.",
+    "Programme présidentiel « intégralement chiffré » et trajectoire budgétaire annoncés pour janvier 2027 : à reprendre à leur publication (état du programme, chiffrage).",
+    "Soutien de Jean-Pierre Chevènement : affirmé par la candidate dans son discours du 12 décembre 2026 (« sa reconnaissance pour son engagement et pour son soutien ») ; pas de source indépendante lue, non inscrit comme soutien.",
+    "RMC (15 décembre 2026) écrit qu'elle « veut supprimer le baccalauréat » au profit de certifications nationales ; la page des 15 mesures ne mentionne que la suppression des voies technologiques du baccalauréat : formulation de RMC non reprise.",
+    "Émission « Votre voix » (France Télévisions, jeudi 17 décembre 2026, 20 h 30) annoncée à son agenda : à recenser dans les prises de parole après diffusion.",
+    "Le site de campagne renvoie aussi vers des comptes Facebook, TikTok, LinkedIn et une chaîne WhatsApp : types de liens non prévus dans la fiche (seuls X, YouTube et Instagram sont affichés).",
+    "Affluence du meeting du 12 décembre (« plus de 1 500 sur place », « plus de 100 000 en ligne ») : chiffres de l'équipe de campagne, non repris.",
+    "Les pages du pacte Outre-mer et du plan handicap comptent chacune de nombreux engagements : seuls les principaux sont repris ici."
   ]
 }

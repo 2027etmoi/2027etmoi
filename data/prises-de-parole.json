@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-16",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2558,6 +2558,58 @@
         "campagne"
       ],
       "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "polony",
+      "date": "2026-12-12",
+      "type": "discours",
+      "media": "Espace Charenton, Paris (meeting)",
+      "emission": "Premier meeting de campagne",
+      "titre": "Discours de Natacha Polony — premier meeting, 12 décembre 2026",
+      "url": "https://www.npolony.fr/discours/premier-meeting",
+      "declare": [
+        "Annonce : « Je rendrai à EDF sa vocation de grand service public national monopolistique » et « je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération ».",
+        "Dit à Jean-Pierre Chevènement sa « reconnaissance pour son engagement et pour son soutien »."
+      ],
+      "themes": [
+        "ecologie",
+        "campagne"
+      ],
+      "verifie_le": "2026-12-16"
+    },
+    {
+      "id": "lisnard",
+      "date": "2026-12-13",
+      "type": "discours",
+      "media": "Eurexpo, Lyon (meeting)",
+      "emission": "Premier grand meeting de campagne",
+      "titre": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+      "url": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+      "declare": [
+        "Appelle à faire « voler en éclats le scénario présenté comme inéluctable » d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon.",
+        "Annonce vouloir inscrire la subsidiarité dans la Constitution, consulter les Français par référendum « sur l'immigration ou sur la justice pénale des mineurs » et faire de « la lutte contre l'incivisme » une « grande cause nationale »."
+      ],
+      "themes": [
+        "campagne",
+        "institutions"
+      ],
+      "verifie_le": "2026-12-16"
+    },
+    {
+      "id": "attal",
+      "date": "2026-12-14",
+      "type": "interview",
+      "media": "Le Figaro (entretien rapporté par LCP)",
+      "titre": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+      "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+      "declare": [
+        "Estime que la primaire de la droite et du centre n'aura pas lieu : « il n'y a plus d'outil de sélection des candidatures avant le premier tour ».",
+        "« J'ai toutes les raisons de poursuivre ma campagne, de maintenir ma candidature et de me battre jusqu'au bout »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-16"
     }
   ],
   "a_verifier": [
