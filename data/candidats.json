@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-19",
   "candidats": [
     {
       "id": "melenchon",
@@ -63,11 +63,11 @@
       "parti": "Place publique",
       "bloc": "gauche",
       "statut": "declare",
-      "statut_detail": "Désigné candidat de la gauche sociale-démocrate (PS, Place publique, GRS) dès le premier tour de la primaire, le 11 octobre 2026 : 66,17 % des voix (79 613 voix, 120 787 votants). Premier grand meeting de campagne à Paris le 6 décembre 2026.",
+      "statut_detail": "Désigné candidat de la gauche sociale-démocrate (PS, Place publique, GRS) dès le premier tour de la primaire, le 11 octobre 2026 : 66,17 % des voix (79 613 voix, 120 787 votants). Premier grand meeting de campagne à Paris le 6 décembre 2026. Bernard Cazeneuve lui apporte son soutien le 18 décembre 2026.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
-        "date": "2026-12-11"
+        "titre": "LCP — Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+        "date": "2026-12-18"
       },
       "propositions": [
         "Taxe sur les superprofits des multinationales pétrolières.",
@@ -81,7 +81,7 @@
         "instagram": "https://www.instagram.com/raphaelglucksmann/",
         "wikipedia": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-19"
     },
     {
       "id": "guedj",
@@ -212,12 +212,12 @@
       "nom": "Bernard Cazeneuve",
       "parti": "La Convention",
       "bloc": "gauche",
-      "statut": "declare",
-      "statut_detail": "A annoncé sa candidature dans un entretien au Figaro (28 avril 2026), puis publié une « Lettre aux Français » en juillet. ICI et LCP notent qu'il ne s'est pas formellement déclaré. Décline la primaire socialiste.",
+      "statut": "renonce",
+      "statut_detail": "Le 18 décembre 2026, lors d'une conférence de presse commune à Paris, annonce son soutien à la candidature de Raphaël Glucksmann et dit vouloir lui apporter son « aide ». Il avait annoncé sa candidature dans un entretien au Figaro (28 avril 2026), puis publié une « Lettre aux Français » en juillet, sans déclaration formelle selon ICI et LCP.",
       "source": {
-        "titre": "Europe 1",
-        "url": "https://www.europe1.fr/politique/presidentielle-2027-bernard-cazeneuve-annonce-sa-candidature-le-barrage-a-jean-luc-melenchon-se-precise-929339",
-        "date": "2026-04-29"
+        "titre": "LCP — Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+        "date": "2026-12-18"
       },
       "propositions": [
         "Baisse des impôts de production, financée par une réduction des aides fiscales, au bénéfice des ETI, PME et TPE.",
@@ -230,7 +230,7 @@
         "programme": "https://www.la-convention.fr/lettre",
         "wikipedia": "https://fr.wikipedia.org/wiki/Bernard_Cazeneuve"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-19"
     },
     {
       "id": "bouamrane",
@@ -261,11 +261,11 @@
       "parti": "Parti socialiste",
       "bloc": "gauche",
       "statut": "pressenti",
-      "statut_detail": "Refuse la primaire. Le 27 octobre 2026 à Quimper, disait ne pas être « là pour rajouter une candidature ». Selon LCP (1er décembre), il attend de voir comment évolue la candidature de Raphaël Glucksmann et prévoit d'attendre janvier, le paysage n'étant « pas encore dégagé ».",
+      "statut_detail": "Le 16 décembre 2026, sur BFMTV : « Aujourd'hui, je ne suis pas candidat à l'élection présidentielle ». Dit qu'il se prononcera « à la fin du mois de janvier » et qu'il soutiendra Raphaël Glucksmann si celui-ci opère un « rassemblement large » et peut atteindre le second tour. Refuse la primaire.",
       "source": {
-        "titre": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels",
-        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-        "date": "2026-12-01"
+        "titre": "LCP — \"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+        "date": "2026-12-17"
       },
       "propositions": [
         "Âge légal de départ « aux alentours de 63 ans » au 1er janvier 2028, puis allongement de la durée de cotisation selon l'espérance de vie, ajusté par les partenaires sociaux.",
@@ -275,7 +275,7 @@
       "liens": {
         "wikipedia": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Hollande"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-19"
     },
     {
       "id": "arthaud",
@@ -771,11 +771,11 @@
       "parti": "Rassemblement national",
       "bloc": "extdroite",
       "statut": "declare",
-      "statut_detail": "Condamnée en appel le 7 juillet 2026 dans l'affaire des assistants parlementaires du FN ; l'inéligibilité ferme fixée en appel est déjà purgée. Pourvoi en cassation : selon la Cour (communiqué du 10 décembre 2026), l'audience pourrait se tenir le 4 mars 2027 et la décision être rendue début avril, si aucune question prioritaire de constitutionnalité n'est transmise (réponse attendue le 16 décembre) ; sinon, l'audience aurait lieu début juin 2027. Jordan Bardella serait son Premier ministre.",
+      "statut_detail": "Condamnée en appel le 7 juillet 2026 dans l'affaire des assistants parlementaires du FN ; l'inéligibilité ferme fixée en appel est déjà purgée. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel ses questions prioritaires de constitutionnalité : l'audience sur son pourvoi est fixée au 4 mars 2027 et la décision attendue environ un mois plus tard, avant le premier tour. Elle peut se désister de son pourvoi jusqu'à l'audience. Jordan Bardella serait son Premier ministre.",
       "source": {
-        "titre": "LCP",
-        "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
-        "date": "2026-12-11"
+        "titre": "LCP — Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
+        "date": "2026-12-16"
       },
       "propositions": [
         "Abrogation de la loi SRU, qui impose aux communes un quota minimal de logements sociaux.",
@@ -788,7 +788,7 @@
         "x": "https://x.com/MLP_officiel",
         "wikipedia": "https://fr.wikipedia.org/wiki/Marine_Le_Pen"
       },
-      "verifie_le": "2026-12-11"
+      "verifie_le": "2026-12-19"
     },
     {
       "id": "bardella",

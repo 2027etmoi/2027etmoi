@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-19",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2610,6 +2610,124 @@
         "campagne"
       ],
       "verifie_le": "2026-12-16"
+    },
+    {
+      "id": "hollande",
+      "date": "2026-12-16",
+      "type": "interview",
+      "media": "BFMTV (entretien rapporté par LCP)",
+      "titre": "\"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+      "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+      "declare": [
+        "« Aujourd'hui, je ne suis pas candidat à l'élection présidentielle » ; dit qu'il se prononcera « à la fin du mois de janvier ».",
+        "À propos de Raphaël Glucksmann : « S'il opère ce rassemblement, il doit avoir mon soutien » ; « Pour être au second tour, il va falloir faire plus de 20 %, vraisemblablement »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "melenchon",
+      "date": "2026-12-16",
+      "type": "interview",
+      "media": "Guadeloupe La 1ère (entretien rapporté par LCP)",
+      "titre": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
+      "declare": [
+        "Se dit « très surpris » par le calendrier de la Cour de cassation dans le dossier de Marine Le Pen, qui « risque de peser d'une manière qui n'est pas juste sur le vote ».",
+        "« Tout le monde sait ce qui me sépare de madame Le Pen mais pas au point d'accepter que l'élection soit en quelque sorte prise en charge par la justice »."
+      ],
+      "themes": [
+        "campagne",
+        "institutions"
+      ],
+      "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "melenchon",
+      "date": "2026-12-17",
+      "type": "discours",
+      "media": "Meeting à Capesterre-Belle-Eau (Guadeloupe)",
+      "titre": "\"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
+      "url": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html",
+      "declare": [
+        "Présente l'élection comme un choix entre deux visions : « Comment va-t-on s'en tirer ? Chacun pour soi ou tous ensemble ? »",
+        "« Dans quatre mois, nous pourrions avoir la responsabilité de gouverner la France »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "villepin",
+      "date": "2026-12-17",
+      "type": "interview",
+      "media": "LCP",
+      "emission": "Le Brevet présidentiel",
+      "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+      "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+      "declare": [
+        "Sur le contrat première embauche de 2006 : « Oui, je me suis trompé. J'ai fait une grosse erreur ».",
+        "« Je suis favorable au droit de vote à 16 ans ».",
+        "Défend une « avance » de 400 euros par mois, pendant un à deux ans, pour les 18-25 ans engagés dans un projet d'études, professionnel ou de création d'entreprise."
+      ],
+      "themes": [
+        "institutions",
+        "societe",
+        "economie"
+      ],
+      "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "polony",
+      "date": "2026-12-17",
+      "type": "interview",
+      "media": "franceinfo (canal 16)",
+      "titre": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+      "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
+      "declare": [
+        "« Je défends un projet qui porte la justice sociale et l'ordre républicain, et au-dessus de ça, l'indépendance de la nation par la production : c'est un projet gaulliste ».",
+        "Affirme avoir réuni à ce stade « 320 parrainages » sur les 500 nécessaires."
+      ],
+      "themes": [
+        "campagne",
+        "economie"
+      ],
+      "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "cazeneuve",
+      "date": "2026-12-18",
+      "type": "conference",
+      "media": "Conférence de presse commune avec Raphaël Glucksmann (Paris)",
+      "titre": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+      "declare": [
+        "Annonce son soutien à la candidature de Raphaël Glucksmann.",
+        "« Il n'y aura pas de possibilité de vaincre les dégagismes s'il n'y a pas de large rassemblement. J'appelle donc à ce rassemblement »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "glucksmann",
+      "date": "2026-12-18",
+      "type": "conference",
+      "media": "Conférence de presse commune avec Bernard Cazeneuve (Paris)",
+      "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+      "declare": [
+        "Dit vouloir « rassembler le plus largement possible », à gauche et avec « des personnalités centristes évidemment ».",
+        "« Mon but n'est pas d'être premier à gauche, mais de gagner l'élection présidentielle »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-19"
     }
   ],
   "a_verifier": [

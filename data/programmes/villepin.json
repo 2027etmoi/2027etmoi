@@ -1,6 +1,6 @@
 {
   "id": "villepin",
-  "mise_a_jour": "2026-11-24",
+  "mise_a_jour": "2026-12-19",
   "programme": {
     "titre": "« Réussir à nouveau » : 258 propositions (La France humaniste)",
     "url": "https://www.lafrancehumaniste.fr/programme/reussir-a-nouveau/",
@@ -397,6 +397,18 @@
       "texte": "« Buy European Act » orientant la commande publique selon des critères de souveraineté et de durabilité.",
       "nature": "programme",
       "source": { "titre": "La France humaniste — « Réussir à nouveau », proposition n° 91", "url": "https://www.lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html#proposition-91", "date": "2026-11-20" }
+    },
+    {
+      "theme": "societe",
+      "texte": "« Avance » de 400 euros par mois, pendant un à deux ans, pour les 18-25 ans engagés dans un projet d'études, professionnel ou de création d'entreprise ; remboursable selon les moyens.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — \"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes", "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses", "date": "2026-12-17" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Faire de chaque Français un « actionnaire de la richesse française » dès la naissance : « quelques dizaines de milliers d'euros » attribués à chaque enfant par un fonds de souveraineté et de solidarité.",
+      "nature": "declaration",
+      "source": { "titre": "LCP — \"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes", "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses", "date": "2026-12-17" }
     }
   ],
   "ressources": [
