@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-16 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 683 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 685 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -46,6 +46,7 @@ Généré le 2026-12-16 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Mandat de maire de Pau : Wikipédia indique une fin au 27 mars 2026, France 3 le présente comme maire le 11 mars 2026 ; statut après les municipales de mars 2026 à vérifier.
 - [ ] Affaire des assistants du MoDem : décision de la cour d'appel de Paris à intégrer dès qu'elle est rendue (débats jusqu'au 5 octobre 2026).
 - [ ] Bétharram : suites de la plainte déposée à Pau en février 2025 (« entrave à la justice », « recel de crime ») à vérifier.
+- [ ] Relaxe en appel du 17 décembre 2026 : un éventuel pourvoi en cassation du parquet général est à suivre ; les décisions concernant les autres prévenus et les partis (MoDem, UDF) ne sont pas détaillées par la source lue.
 
 ### Xavier Bertrand (`data/biographies/bertrand.json`)
 
@@ -653,8 +654,8 @@ Généré le 2026-12-16 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Déclaration de candidature publiée sur X le 14 octobre 2026 : « reconstruire notre puissance industrielle, garantir notre souveraineté énergétique, restaurer l'autorité de l'école, soutenir nos agriculteurs, protéger nos services publics et lutter fermement contre la corruption » (citée par CNews) : orientations sans mesure identifiable, non reprises.
 - [ ] Programme présidentiel « intégralement chiffré » et trajectoire budgétaire annoncés pour janvier 2027 : à reprendre à leur publication (état du programme, chiffrage).
 - [ ] Soutien de Jean-Pierre Chevènement : affirmé par la candidate dans son discours du 12 décembre 2026 (« sa reconnaissance pour son engagement et pour son soutien ») ; pas de source indépendante lue, non inscrit comme soutien.
-- [ ] RMC (15 décembre 2026) écrit qu'elle « veut supprimer le baccalauréat » au profit de certifications nationales ; la page des 15 mesures ne mentionne que la suppression des voies technologiques du baccalauréat : formulation de RMC non reprise.
-- [ ] Émission « Votre voix » (France Télévisions, jeudi 17 décembre 2026, 20 h 30) annoncée à son agenda : à recenser dans les prises de parole après diffusion.
+- [ ] RMC (15 décembre 2026) puis franceinfo (17 et 18 décembre) présentent sa proposition comme un remplacement du baccalauréat par des certifications ; la page des 15 mesures ne mentionne que la suppression des voies technologiques du baccalauréat : mesure reprise avec la nature « presse », à confirmer dans le programme chiffré annoncé pour janvier 2027.
+- [ ] Interview du 17 décembre 2026 sur franceinfo (canal 16) recensée d'après les comptes rendus écrits de franceinfo, sans visionnage ; son agenda annonçait l'émission « Votre voix », intitulé que ces comptes rendus ne reprennent pas.
 - [ ] Le site de campagne renvoie aussi vers des comptes Facebook, TikTok, LinkedIn et une chaîne WhatsApp : types de liens non prévus dans la fiche (seuls X, YouTube et Instagram sont affichés).
 - [ ] Affluence du meeting du 12 décembre (« plus de 1 500 sur place », « plus de 100 000 en ligne ») : chiffres de l'équipe de campagne, non repris.
 - [ ] Les pages du pacte Outre-mer et du plan handicap comptent chacune de nombreux engagements : seuls les principaux sont repris ici.
@@ -974,6 +975,7 @@ Généré le 2026-12-16 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.
 - [ ] Veille du 11 décembre 2026 — notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.
 - [ ] Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis.
+- [ ] Veille du 19 décembre 2026 : YouGov (notice 10436) teste encore Marine Tondelier dans quatre de ses six hypothèses, après son retrait du 13 décembre ; les chiffres sont repris tels que publiés. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : Odoxa 10439 (discussions pendant les fêtes) et Vardaxoglou Advisory 10429, vérifiées dans le texte ; Elabe 10438, CSA 10435, YouGov 10427, Odoxa 10431 et Ifop 10432, écartées d'après leur intitulé.
 
 ## Votes au Parlement (`data/votes.json`)
 

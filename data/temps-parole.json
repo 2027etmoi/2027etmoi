@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-19",
   "source": {
     "titre": "Arcom — relevés des temps de parole hors périodes électorales",
     "url": "https://www.arcom.fr/temps-parole/hors-elections/recherche/source/2026",
@@ -233,46 +233,6 @@
           "tv": 126.3,
           "radio": 12.3,
           "total": 138.7
-        }
-      }
-    },
-    "cazeneuve": {
-      "nom_arcom": "CAZENEUVE Bernard",
-      "par_mois": {
-        "2026-01": {
-          "tv": 64.2,
-          "radio": 47.1,
-          "total": 111.2
-        },
-        "2026-02": {
-          "tv": 36.4,
-          "radio": 14.8,
-          "total": 51.3
-        },
-        "2026-03": {
-          "tv": 7.8,
-          "radio": null,
-          "total": 7.8
-        },
-        "2026-05": {
-          "tv": 1.1,
-          "radio": 16.6,
-          "total": 17.8
-        },
-        "2026-07": {
-          "tv": 16.3,
-          "radio": 1.5,
-          "total": 17.8
-        },
-        "2026-09": {
-          "tv": 38.4,
-          "radio": 18.1,
-          "total": 56.5
-        },
-        "2026-10": {
-          "tv": 46.5,
-          "radio": null,
-          "total": 46.5
         }
       }
     },

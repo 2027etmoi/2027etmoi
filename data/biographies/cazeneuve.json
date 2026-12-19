@@ -1,6 +1,6 @@
 {
   "id": "cazeneuve",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-19",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Cazeneuve_official_PM_portrait_%28cropped%29.png",
     "page": "https://commons.wikimedia.org/wiki/File:Cazeneuve_official_PM_portrait_(cropped).png",
@@ -11,7 +11,7 @@
     "legende": "Portrait officiel de Premier ministre (Matignon)"
   },
   "presentation": {
-    "texte": "Bernard Cazeneuve est un ancien Premier ministre (décembre 2016 - mai 2017), auparavant ministre de l'Intérieur, du Budget et des Affaires européennes sous la présidence de François Hollande. Ancien maire de Cherbourg-Octeville et ancien député de la Manche, il a quitté le Parti socialiste en 2022 et fondé en 2023 le mouvement La Convention. Il a annoncé sa candidature à la présidentielle 2027 dans Le Figaro le 28 avril 2026, puis publié une « Lettre aux Français » en juillet ; ICI et LCP relèvent qu'il ne s'est pas formellement déclaré.",
+    "texte": "Bernard Cazeneuve est un ancien Premier ministre (décembre 2016 - mai 2017), auparavant ministre de l'Intérieur, du Budget et des Affaires européennes sous la présidence de François Hollande. Ancien maire de Cherbourg-Octeville et ancien député de la Manche, il a quitté le Parti socialiste en 2022 et fondé en 2023 le mouvement La Convention. Il a annoncé sa candidature à la présidentielle 2027 dans Le Figaro le 28 avril 2026, puis publié une « Lettre aux Français » en juillet ; ICI et LCP relèvent qu'il ne s'est pas formellement déclaré. Le 18 décembre 2026, il a annoncé son soutien à la candidature de Raphaël Glucksmann.",
     "sources": [
       {
         "titre": "Bernard Cazeneuve — Wikipédia",
@@ -40,6 +40,15 @@
     }
   },
   "parcours_politique": [
+    {
+      "periode": "2026",
+      "texte": "Annonce le 18 décembre 2026, lors d'une conférence de presse commune à Paris, son soutien à la candidature de Raphaël Glucksmann à l'élection présidentielle.",
+      "source": {
+        "titre": "LCP — Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+        "date": "2026-12-18"
+      }
+    },
     {
       "periode": "2026",
       "texte": "Publie en juillet 2026 une « Lettre aux Français » accompagnée d'un programme, sans déclaration officielle de candidature ; refuse de participer à la primaire socialiste.",

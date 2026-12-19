@@ -1,6 +1,6 @@
 {
   "id": "polony",
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-19",
   "programme": {
     "titre": "« 15 mesures pour changer la France » et propositions thématiques du projet « Nous sommes la France »",
     "url": "https://www.npolony.fr/projet",
@@ -38,6 +38,14 @@
         "titre": "Natacha Polony 2027 — Discours de Natacha Polony, premier meeting, 12 décembre 2026",
         "url": "https://www.npolony.fr/discours/premier-meeting",
         "date": "2026-12-12"
+      }
+    },
+    {
+      "texte": "Affirme le 17 décembre 2026, sur franceinfo, avoir réuni « 320 parrainages » sur les 500 nécessaires ; chiffre déclaré par la candidate.",
+      "source": {
+        "titre": "franceinfo — Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+        "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
+        "date": "2026-12-17"
       }
     }
   ],
@@ -421,6 +429,16 @@
         "url": "https://www.franceinfo.fr/politique/la-journaliste-natacha-polony-se-lance-en-politique-pour-perturber-l-entre-soi_8170427.html",
         "date": "2026-08-31"
       }
+    },
+    {
+      "theme": "education",
+      "texte": "Remplacement du baccalauréat par des certifications passées au fil de la scolarité, selon la présentation qu'en fait franceinfo.",
+      "nature": "presse",
+      "source": {
+        "titre": "franceinfo — Pourquoi Natacha Polony veut remplacer le bac par des certifications",
+        "url": "https://www.franceinfo.fr/politique/natacha-polony/pourquoi-natacha-polony-veut-remplacer-le-bac-par-des-certifications_8334207.html",
+        "date": "2026-12-17"
+      }
     }
   ],
   "ressources": [
@@ -459,8 +477,8 @@
     "Déclaration de candidature publiée sur X le 14 octobre 2026 : « reconstruire notre puissance industrielle, garantir notre souveraineté énergétique, restaurer l'autorité de l'école, soutenir nos agriculteurs, protéger nos services publics et lutter fermement contre la corruption » (citée par CNews) : orientations sans mesure identifiable, non reprises.",
     "Programme présidentiel « intégralement chiffré » et trajectoire budgétaire annoncés pour janvier 2027 : à reprendre à leur publication (état du programme, chiffrage).",
     "Soutien de Jean-Pierre Chevènement : affirmé par la candidate dans son discours du 12 décembre 2026 (« sa reconnaissance pour son engagement et pour son soutien ») ; pas de source indépendante lue, non inscrit comme soutien.",
-    "RMC (15 décembre 2026) écrit qu'elle « veut supprimer le baccalauréat » au profit de certifications nationales ; la page des 15 mesures ne mentionne que la suppression des voies technologiques du baccalauréat : formulation de RMC non reprise.",
-    "Émission « Votre voix » (France Télévisions, jeudi 17 décembre 2026, 20 h 30) annoncée à son agenda : à recenser dans les prises de parole après diffusion.",
+    "RMC (15 décembre 2026) puis franceinfo (17 et 18 décembre) présentent sa proposition comme un remplacement du baccalauréat par des certifications ; la page des 15 mesures ne mentionne que la suppression des voies technologiques du baccalauréat : mesure reprise avec la nature « presse », à confirmer dans le programme chiffré annoncé pour janvier 2027.",
+    "Interview du 17 décembre 2026 sur franceinfo (canal 16) recensée d'après les comptes rendus écrits de franceinfo, sans visionnage ; son agenda annonçait l'émission « Votre voix », intitulé que ces comptes rendus ne reprennent pas.",
     "Le site de campagne renvoie aussi vers des comptes Facebook, TikTok, LinkedIn et une chaîne WhatsApp : types de liens non prévus dans la fiche (seuls X, YouTube et Instagram sont affichés).",
     "Affluence du meeting du 12 décembre (« plus de 1 500 sur place », « plus de 100 000 en ligne ») : chiffres de l'équipe de campagne, non repris.",
     "Les pages du pacte Outre-mer et du plan handicap comptent chacune de nombreux engagements : seuls les principaux sont repris ici."

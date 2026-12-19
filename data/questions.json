@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-19",
   "echelle": [
     "pour",
     "plutot_pour",
@@ -1711,6 +1711,15 @@
           "titre": "France 24 (AFP) — Gaza : Villepin appelle les Occidentaux à \"isoler\" Israël pour empêcher \"une épuration ethnique\"",
           "url": "https://www.france24.com/fr/info-en-continu/20250520-gaza-villepin-appelle-les-occidentaux-%C3%A0-isoler-isra%C3%ABl-pour-emp%C3%AAcher-une-%C3%A9puration-ethnique",
           "date": "2025-05-20"
+        }
+      },
+      "q31": {
+        "position": "pour",
+        "resume": "« Je suis favorable au droit de vote à 16 ans » (LCP, 17 décembre 2026) ; son programme prévoit que les jeunes de 16 à 18 ans votent dans leur établissement scolaire.",
+        "source": {
+          "titre": "LCP — \"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+          "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+          "date": "2026-12-17"
         }
       }
     },

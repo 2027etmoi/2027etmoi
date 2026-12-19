@@ -1,8 +1,8 @@
 {
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-19",
   "fenetre": {
     "debut": "2026-08-17",
-    "fin": "2026-12-15"
+    "fin": "2026-12-16"
   },
   "noms_hors_liste": {
     "bonnal": "Sébastien Bonnal"
@@ -3626,6 +3626,192 @@
           }
         }
       ]
+    },
+    {
+      "institut": "YouGov",
+      "commanditaire": "Le HuffPost",
+      "terrain_debut": "2026-12-09",
+      "terrain_fin": "2026-12-15",
+      "echantillon": 1045,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10436, YouGov pour Le HuffPost (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2464",
+        "date": "2026-12-17"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 : Attal, Philippe, Retailleau et Lisnard, avec Villepin et Tondelier (chiffres pondérés de la notice)",
+          "scores": {
+            "retailleau": 4,
+            "philippe": 5,
+            "zemmour": 3,
+            "roussel": 3,
+            "attal": 4,
+            "melenchon": 15,
+            "le-pen": 31,
+            "tondelier": 2,
+            "arthaud": 2,
+            "dupont-aignan": 3,
+            "glucksmann": 12,
+            "lisnard": 15,
+            "villepin": 2
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Attal et Lisnard, sans Philippe ni Retailleau (chiffres pondérés de la notice)",
+          "scores": {
+            "zemmour": 4,
+            "roussel": 3,
+            "attal": 5,
+            "melenchon": 15,
+            "le-pen": 34,
+            "tondelier": 3,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 12,
+            "lisnard": 18,
+            "villepin": 3
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Philippe et Lisnard, sans Attal ni Retailleau (chiffres pondérés de la notice)",
+          "scores": {
+            "zemmour": 4,
+            "roussel": 3,
+            "philippe": 7,
+            "melenchon": 14,
+            "le-pen": 33,
+            "tondelier": 2,
+            "arthaud": 2,
+            "dupont-aignan": 2,
+            "glucksmann": 12,
+            "lisnard": 17,
+            "villepin": 4
+          }
+        },
+        {
+          "label": "Hypothèse 4 : Lisnard seul, sans Attal, Philippe, Retailleau ni Tondelier (chiffres pondérés de la notice)",
+          "scores": {
+            "zemmour": 4,
+            "roussel": 3,
+            "melenchon": 16,
+            "le-pen": 35,
+            "arthaud": 1,
+            "dupont-aignan": 3,
+            "glucksmann": 14,
+            "lisnard": 20,
+            "villepin": 5
+          }
+        },
+        {
+          "label": "Hypothèse 5 : Philippe seul, sans Attal, Retailleau, Lisnard ni Tondelier (chiffres pondérés de la notice)",
+          "scores": {
+            "zemmour": 5,
+            "roussel": 3,
+            "philippe": 12,
+            "melenchon": 16,
+            "le-pen": 39,
+            "arthaud": 2,
+            "dupont-aignan": 4,
+            "glucksmann": 15,
+            "villepin": 5
+          }
+        },
+        {
+          "label": "Hypothèse 6 : offre élargie, avec Riner et Polony (chiffres pondérés de la notice)",
+          "scores": {
+            "retailleau": 4,
+            "philippe": 6,
+            "zemmour": 4,
+            "roussel": 2,
+            "attal": 3,
+            "melenchon": 13,
+            "le-pen": 32,
+            "tondelier": 2,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 12,
+            "lisnard": 14,
+            "villepin": 2,
+            "riner": 1,
+            "polony": 1
+          }
+        }
+      ]
+    },
+    {
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Le Figaro et Sud Radio",
+      "terrain_debut": "2026-12-14",
+      "terrain_fin": "2026-12-16",
+      "echantillon": 1605,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10434, Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2467",
+        "date": "2026-12-16"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse offre élargie, avec Villepin, Polony et Riner (sans Tondelier)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 19,
+            "roussel": 2,
+            "glucksmann": 11.5,
+            "attal": 3,
+            "philippe": 6,
+            "villepin": 1.5,
+            "retailleau": 2.5,
+            "lisnard": 17,
+            "dupont-aignan": 1,
+            "le-pen": 31.5,
+            "zemmour": 2.5,
+            "polony": 1,
+            "riner": 1
+          }
+        },
+        {
+          "label": "Hypothèse Philippe et Lisnard (sans Tondelier ; Arthaud « - »)",
+          "scores": {
+            "melenchon": 20,
+            "roussel": 2.5,
+            "glucksmann": 12,
+            "philippe": 8,
+            "villepin": 2,
+            "lisnard": 18.5,
+            "dupont-aignan": 1,
+            "le-pen": 33,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse Philippe candidat unique de la droite et du centre (sans Tondelier)",
+          "scores": {
+            "arthaud": 0.5,
+            "melenchon": 21.5,
+            "roussel": 3,
+            "glucksmann": 15.5,
+            "philippe": 16.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 35.5,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "Hypothèse Lisnard candidat unique de la droite et du centre (sans Tondelier ; Arthaud « - »)",
+          "scores": {
+            "melenchon": 21.5,
+            "roussel": 3,
+            "glucksmann": 15,
+            "lisnard": 23,
+            "dupont-aignan": 2,
+            "le-pen": 33,
+            "zemmour": 2.5
+          }
+        }
+      ]
     }
   ],
   "a_verifier": [
@@ -3640,6 +3826,7 @@
     "Veille du 24 novembre 2026 : la notice Ifop-Fiducial / Sud Radio n° 10392 (terrain du 2 au 4 novembre) n'a été publiée par la Commission que le 20 novembre ; ses quatre hypothèses supposent un candidat unique de la droite et du centre. Notices non intégrées : primaire du centre et de la droite (Ifop, 10387), programmes (Elabe, 10386), baromètres de popularité (Ifop 10394, Odoxa 10395). François Ruffin, testé par Ifop-Fiducial du 13 au 16 novembre, a retiré sa candidature le 21 novembre.",
     "Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.",
     "Veille du 11 décembre 2026 — notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.",
-    "Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis."
+    "Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis.",
+    "Veille du 19 décembre 2026 : YouGov (notice 10436) teste encore Marine Tondelier dans quatre de ses six hypothèses, après son retrait du 13 décembre ; les chiffres sont repris tels que publiés. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : Odoxa 10439 (discussions pendant les fêtes) et Vardaxoglou Advisory 10429, vérifiées dans le texte ; Elabe 10438, CSA 10435, YouGov 10427, Odoxa 10431 et Ifop 10432, écartées d'après leur intitulé."
   ]
 }

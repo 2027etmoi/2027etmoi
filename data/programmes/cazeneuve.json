@@ -1,6 +1,6 @@
 {
   "id": "cazeneuve",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-19",
   "programme": {
     "titre": "Lettre aux Françaises et aux Français « Tenir la promesse de la France » (juillet 2026)",
     "url": "https://www.la-convention.fr/lettre",
@@ -38,6 +38,14 @@
         "titre": "Public Sénat",
         "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-la-candidature-de-bernard-cazeneuve-traduit-la-difficulte-de-notre-personnel-politique-a-se-renouveler-selon-bruno-cautres",
         "date": "2026-07-17"
+      }
+    },
+    {
+      "texte": "A annoncé le 18 décembre 2026 son soutien à la candidature de Raphaël Glucksmann ; les mesures recensées ici sont celles de sa « Lettre aux Français » de juillet 2026.",
+      "source": {
+        "titre": "LCP — Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+        "date": "2026-12-18"
       }
     }
   ],
