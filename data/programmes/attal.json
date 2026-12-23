@@ -1,6 +1,6 @@
 {
   "id": "attal",
-  "mise_a_jour": "2026-12-02",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "Mes chantiers capitaux",
     "url": "https://attalpresident.fr/programme",
@@ -313,6 +313,12 @@
       "texte": "Priorité aux personnes qui travaillent, notamment dans les services publics, pour l'attribution des logements sociaux.",
       "nature": "declaration",
       "source": { "titre": "LCP — Logement, associations, jeunesse...: ce qu'il faut retenir du débat présidentiel sur LCI", "url": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci", "date": "2026-11-17" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Permettre à chaque grand-parent de donner jusqu'à 100 000 euros sans impôt à chacun de ses petits-enfants ; aucune hausse d'impôt pendant le mandat, y compris sur l'héritage.",
+      "nature": "presse",
+      "source": { "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les", "date": "2026-12-21" }
     }
   ],
   "ressources": [

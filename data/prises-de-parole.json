@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-19",
+  "mise_a_jour": "2026-12-23",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2728,6 +2728,41 @@
         "campagne"
       ],
       "verifie_le": "2026-12-19"
+    },
+    {
+      "id": "melenchon",
+      "date": "2026-12-21",
+      "type": "interview",
+      "media": "Le Grand Continent (entretien rapporté par LCP)",
+      "titre": "État de droit: Jean-Luc Mélenchon estime que la police \"doit être profondément rééduquée\"",
+      "url": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+      "declare": [
+        "Estime que la police « doit être profondément rééduquée et réorganisée de la cave au grenier ».",
+        "Qualifie de « loi permis de tuer » la loi instaurant une présomption de légitime défense pour les forces de l'ordre.",
+        "« La loi est impuissante sans la force qui la protège »."
+      ],
+      "themes": [
+        "securite",
+        "institutions"
+      ],
+      "verifie_le": "2026-12-23"
+    },
+    {
+      "id": "glucksmann",
+      "date": "2026-12-22",
+      "type": "conference",
+      "media": "Déplacement à Marseille, aux côtés d'Amine Kessaci",
+      "titre": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+      "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+      "declare": [
+        "« Le soutien d'Amine m'honore et m'oblige », après le ralliement d'Amine Kessaci, qui a quitté Les Écologistes.",
+        "Voit en lui « le visage de cette écologie populaire », pour laquelle le changement climatique « frappe d'abord les plus modestes et les plus démunis »."
+      ],
+      "themes": [
+        "campagne",
+        "ecologie"
+      ],
+      "verifie_le": "2026-12-23"
     }
   ],
   "a_verifier": [

@@ -1,6 +1,6 @@
 {
   "id": "philippe",
-  "mise_a_jour": "2026-12-11",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "Les priorités — Avec Édouard 2027",
     "url": "https://www.edouardphilippe.fr/",
@@ -313,6 +313,18 @@
       "texte": "Article 11 bis de la Constitution instaurant des « votations annuelles sur de grandes orientations », dont le Parlement serait obligé de tenir compte.",
       "nature": "declaration",
       "source": { "titre": "LCP — Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français", "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les", "date": "2026-12-11" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Pérenniser la défiscalisation des donations aux enfants et petits-enfants pour un premier achat ; aucun impôt nouveau pendant le quinquennat.",
+      "nature": "presse",
+      "source": { "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les", "date": "2026-12-21" }
+    },
+    {
+      "theme": "international",
+      "texte": "L'Ukraine a vocation à rejoindre l'Otan et à être arrimée à l'Union européenne ; la France doit prendre toute sa part dans le soutien à Kiev.",
+      "nature": "presse",
+      "source": { "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la", "date": "2026-12-23" }
     }
   ],
   "ressources": [

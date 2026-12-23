@@ -1,6 +1,6 @@
 {
   "id": "retailleau",
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "Le projet — site de campagne Retailleau 2027",
     "url": "https://www.avecretailleau.fr/projet",
@@ -391,6 +391,12 @@
       "texte": "Suppression de Parcoursup.",
       "nature": "declaration",
       "source": { "titre": "France 24 — Impôts, logement, Smic : ce qu'il faut retenir du débat entre candidats à la présidentielle", "url": "https://www.france24.com/fr/info-en-continu/20261116-imp%C3%B4ts-logement-smic-ce-qu-il-faut-retenir-du-d%C3%A9bat-entre-candidats-%C3%A0-la-pr%C3%A9sidentielle", "date": "2026-11-16" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Donations exonérées jusqu'à 150 000 euros par donateur pour les moins de 30 ans et 100 000 euros pour les moins de 40 ans (dons d'argent, donations et successions immobilières).",
+      "nature": "presse",
+      "source": { "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les", "date": "2026-12-21" }
     }
   ],
   "ressources": [

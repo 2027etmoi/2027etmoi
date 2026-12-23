@@ -1,0 +1,47 @@
+{
+  "id": "petit",
+  "mise_a_jour": "2026-12-23",
+  "programme": {
+    "titre": "Aucun programme consulté",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+    "etat": "aucun",
+    "note": "Au 23 décembre 2026, seules les mesures citées dans le portrait de franceinfo sont recensées ; site ou document de campagne à identifier."
+  },
+  "reperes": [],
+  "mesures": [
+    {
+      "theme": "institutions",
+      "texte": "Donner plus de pouvoirs aux régions.",
+      "nature": "presse",
+      "source": {
+        "titre": "franceinfo — Présidentielle 2027 : qui sont les 37 candidats déjà déclarés ? Découvrez la liste actualisée (37 candidats au 18 décembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Instaurer un revenu minimum universel de 650 euros.",
+      "nature": "presse",
+      "source": {
+        "titre": "franceinfo — Présidentielle 2027 : qui sont les 37 candidats déjà déclarés ? Découvrez la liste actualisée (37 candidats au 18 décembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-18"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Développer le transport ferroviaire.",
+      "nature": "presse",
+      "source": {
+        "titre": "franceinfo — Présidentielle 2027 : qui sont les 37 candidats déjà déclarés ? Découvrez la liste actualisée (37 candidats au 18 décembre 2026)",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "date": "2026-12-18"
+      }
+    }
+  ],
+  "ressources": [],
+  "a_verifier": [
+    "Mesures reprises d'un portrait de presse, sans document de campagne consulté."
+  ]
+}

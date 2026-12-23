@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-19",
+  "mise_a_jour": "2026-12-23",
   "source": {
     "titre": "Arcom — relevés des temps de parole hors périodes électorales",
     "url": "https://www.arcom.fr/temps-parole/hors-elections/recherche/source/2026",
@@ -233,51 +233,6 @@
           "tv": 126.3,
           "radio": 12.3,
           "total": 138.7
-        }
-      }
-    },
-    "bouamrane": {
-      "nom_arcom": "BOUAMRANE Karim",
-      "par_mois": {
-        "2026-03": {
-          "tv": 16.6,
-          "radio": 8.5,
-          "total": 25.1
-        },
-        "2026-04": {
-          "tv": 25.1,
-          "radio": 4.5,
-          "total": 29.5
-        },
-        "2026-05": {
-          "tv": 29.7,
-          "radio": 33.4,
-          "total": 63.0
-        },
-        "2026-06": {
-          "tv": 94.2,
-          "radio": 51.0,
-          "total": 145.2
-        },
-        "2026-07": {
-          "tv": 58.5,
-          "radio": 7.8,
-          "total": 66.2
-        },
-        "2026-08": {
-          "tv": 11.4,
-          "radio": null,
-          "total": 11.4
-        },
-        "2026-09": {
-          "tv": 47.3,
-          "radio": 14.4,
-          "total": 61.7
-        },
-        "2026-10": {
-          "tv": 44.1,
-          "radio": 1.4,
-          "total": 45.5
         }
       }
     },
@@ -593,51 +548,6 @@
           "tv": 195.7,
           "radio": 11.7,
           "total": 207.4
-        }
-      }
-    },
-    "le-maire": {
-      "nom_arcom": "LE MAIRE Bruno",
-      "par_mois": {
-        "2026-01": {
-          "tv": 1.8,
-          "radio": null,
-          "total": 1.8
-        },
-        "2026-04": {
-          "tv": 81.6,
-          "radio": 14.7,
-          "total": 96.3
-        },
-        "2026-05": {
-          "tv": 134.2,
-          "radio": 17.6,
-          "total": 151.8
-        },
-        "2026-06": {
-          "tv": 195.4,
-          "radio": 21.3,
-          "total": 216.7
-        },
-        "2026-07": {
-          "tv": 20.4,
-          "radio": 58.8,
-          "total": 79.2
-        },
-        "2026-08": {
-          "tv": 26.0,
-          "radio": 38.1,
-          "total": 64.1
-        },
-        "2026-09": {
-          "tv": 160.4,
-          "radio": 48.4,
-          "total": 208.8
-        },
-        "2026-10": {
-          "tv": 100.8,
-          "radio": 49.2,
-          "total": 150.0
         }
       }
     },
