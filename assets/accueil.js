@@ -1,6 +1,6 @@
 // Accueil : compte à rebours et prochaines étapes du calendrier (data/calendrier.json).
 
-const PREMIER_TOUR = new Date("2027-04-18T08:00:00+02:00");
+const PREMIER_TOUR = new Date("2027-04-11T08:00:00+02:00");
 const STATUT_ETAPE = { officielle: "Date officielle", prevue: "Prévue", estimee: "Estimée" };
 
 (async () => {

@@ -1,6 +1,6 @@
 {
   "id": "bouamrane",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "Manifeste « La France humaine et forte »",
     "url": "https://www.karimbouamrane2027.org/",
@@ -23,6 +23,10 @@
     {
       "texte": "A déclaré le 2 juillet 2026 qu'il ne participerait pas à la primaire du Parti socialiste.",
       "source": { "titre": "Sud Radio", "url": "https://www.sudradio.fr/linvite-politique/karim-bouamrane-je-nirai-pas-a-la-primaire-du-parti-socialiste", "date": "2026-07-02" }
+    },
+    {
+      "texte": "A retiré sa candidature le 3 décembre 2026 au profit de Raphaël Glucksmann ; les mesures recensées ici sont celles de son manifeste.",
+      "source": { "titre": "LCP — Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann", "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et", "date": "2026-12-03" }
     }
   ],
   "mesures": [

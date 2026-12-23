@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-19",
+  "mise_a_jour": "2026-12-23",
   "echelle": [
     "pour",
     "plutot_pour",
@@ -1678,12 +1678,12 @@
     },
     "villepin": {
       "q01": {
-        "position": "plutot_pour",
-        "resume": "Propose un « impôt unique sur le patrimoine » incluant toutes les sources de fortune, et une imposition renforcée des successions.",
+        "position": "pour",
+        "resume": "Souhaite rétablir l'ISF selon un barème proche de celui de 2016, dans le cadre d'un impôt unique sur le patrimoine visant les 1 % les plus riches ; biens professionnels exonérés.",
         "source": {
-          "titre": "La France humaniste — Big Bang : la règle républicaine",
-          "url": "https://www.lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
-          "date": "2026-08-28"
+          "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "date": "2026-12-21"
         }
       },
       "q17": {
@@ -1720,6 +1720,15 @@
           "titre": "LCP — \"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
           "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
           "date": "2026-12-17"
+        }
+      },
+      "q05": {
+        "position": "nuance",
+        "resume": "Propose que chacun choisisse son âge de départ, la pension dépendant des points acquis, de leur valeur et de l'espérance de vie à cet âge selon le métier.",
+        "source": {
+          "titre": "LCP — Faut-il faire payer davantage les retraités les plus aisés? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+          "date": "2026-12-20"
         }
       }
     },
@@ -2069,6 +2078,15 @@
           "url": "https://www.unenouvelleenergie.fr/une-experience-formatrice-quil-ne-faut-pas-idealiser-david-lisnard-raconte-son-service-militaire/",
           "date": "2025-12-12"
         }
+      },
+      "q17": {
+        "position": "plutot_pour",
+        "resume": "Se dit « intransigeant dans le soutien à l'Ukraine », en excluant l'envoi de troupes combattantes françaises.",
+        "source": {
+          "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "date": "2026-12-23"
+        }
       }
     },
     "bertrand": {
@@ -2228,12 +2246,12 @@
         }
       },
       "q17": {
-        "position": "nuance",
-        "resume": "Estime que la France ne peut plus financer l'Ukraine au niveau actuel, mais peut continuer à former ses soldats et à fournir du matériel.",
+        "position": "plutot_contre",
+        "resume": "Entend mettre fin à l'aide à l'Ukraine (« Nous n'en avons plus les moyens »), en maintenant une aide matérielle ou humanitaire ponctuelle.",
         "source": {
-          "titre": "franceinfo – Marine Le Pen estime que la France ne peut plus aider l'Ukraine autant qu'actuellement",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/face-a-l-etat-des-finances-publiques-marine-le-pen-estime-que-la-france-ne-peut-plus-aider-l-ukraine-autant-qu-actuellement_8197058.html",
-          "date": "2026-09-17"
+          "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "date": "2026-12-23"
         }
       },
       "q18": {
@@ -2461,6 +2479,24 @@
           "titre": "franceinfo — Vrai ou faux : l'interdiction des réseaux sociaux aux moins de 15 ans permettrait-elle de « fliquer » la population ?",
           "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/vrai-ou-faux-l-interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-permettrait-elle-de-fliquer-la-population-comme-le-denonce-eric-zemmour_7767827.html",
           "date": "2026-01-29"
+        }
+      },
+      "q17": {
+        "position": "pour",
+        "resume": "Souhaite maintenir les livraisons d'armes françaises à l'Ukraine, tout en estimant que « l'Ukraine, ce n'est pas la guerre de la France ».",
+        "source": {
+          "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "date": "2026-12-23"
+        }
+      },
+      "q01": {
+        "position": "plutot_contre",
+        "resume": "Défend la suppression de l'impôt sur la fortune immobilière (IFI), selon LCP ; pas de déclaration relevée sur un rétablissement de l'ISF.",
+        "source": {
+          "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "date": "2026-12-21"
         }
       }
     },

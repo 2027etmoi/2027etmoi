@@ -72,7 +72,7 @@ JOURS_FR = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanc
 
 
 def date_courte(iso):
-    """2027-04-18 -> 18 avril 2027 (chaîne vide si le format est inattendu)."""
+    """2027-04-11 -> 11 avril 2027 (chaîne vide si le format est inattendu)."""
     try:
         d = date(*(int(x) for x in iso.split("-")))
     except (TypeError, ValueError, AttributeError):
@@ -81,7 +81,7 @@ def date_courte(iso):
 
 
 def date_fr(iso):
-    """2027-04-18 -> dimanche 18 avril 2027 (chaîne vide si le format est inattendu)."""
+    """2027-04-11 -> dimanche 11 avril 2027 (chaîne vide si le format est inattendu)."""
     try:
         d = date(*(int(x) for x in iso.split("-")))
     except (TypeError, ValueError, AttributeError):
@@ -536,7 +536,7 @@ if accueil.exists():
     partis = ('<details class="card partis"><summary><h3>Répartition par parti ou mouvement</h3></summary><ul class="partis-list">'
               + "".join(f'<li><span>{esc(pt)}</span><strong>{n}</strong></li>' for pt, n in sorted(par_parti.items(), key=lambda x: (-x[1], x[0])))
               + '</ul><p class="notice">Candidatures déclarées, en primaire ou pressenties, telles que recensées sur ce site. '
-              'Plusieurs candidats d\'un même parti peuvent s\'affronter dans une primaire ; la liste officielle sera arrêtée par le Conseil constitutionnel vers la mi-mars 2027.</p></details>')
+              'Plusieurs candidats d\'un même parti peuvent s\'affronter dans une primaire ; la liste officielle sera arrêtée par le Conseil constitutionnel début mars 2027.</p></details>')
     bloc = f'<!--CANDIDATS-->\n      {chiffres}\n      <div class="cand-groups">{"".join(groupes)}</div>\n      {partis}\n      <!--/CANDIDATS-->'
     accueil.write_text(re.sub(r"<!--CANDIDATS-->.*?<!--/CANDIDATS-->", lambda _: bloc, s_acc, flags=re.S), encoding="utf-8")
 
@@ -908,19 +908,19 @@ def event_jsonld(e):
 events = [event_jsonld(e) for e in cal.get("etapes", []) if e.get("statut") == "officielle"]
 jl_c, fil_c = fil_ariane([("Présidentielle 2027", SITE + "/"), ("Calendrier", SITE + "/calendrier.html")])
 (ROOT / "calendrier.html").write_text(page_html(
-    "Date de la présidentielle 2027 : 18 avril et 2 mai, calendrier complet",
-    "Quand a lieu l'élection présidentielle 2027 ? Premier tour le dimanche 18 avril 2027, second tour le dimanche 2 mai. Calendrier complet : primaires, parrainages, liste officielle des candidats, campagne officielle. Dates sourcées.",
+    "Date de la présidentielle 2027 : 11 et 25 avril, calendrier complet",
+    "Quand a lieu l'élection présidentielle 2027 ? Premier tour le dimanche 11 avril 2027, second tour le dimanche 25 avril. Calendrier complet : primaires, parrainages, liste officielle des candidats, campagne officielle. Dates sourcées.",
     f"{SITE}/calendrier.html", "Présidentielle 2027", "Calendrier de l'élection présidentielle 2027",
-    "Premier tour le <strong>dimanche 18 avril 2027</strong>, second tour le <strong>dimanche 2 mai 2027</strong>. Toutes les étapes, avec leur source et leur degré de certitude.",
+    "Premier tour le <strong>dimanche 11 avril 2027</strong>, second tour le <strong>dimanche 25 avril 2027</strong>. Toutes les étapes, avec leur source et leur degré de certitude.",
     fil_c + f"""
     <section class="section">
       <ol class="steps steps-col">{lignes_cal}</ol>
-      <p class="notice">Les dates « estimées » découlent des règles électorales : elles seront fixées par le décret de convocation des électeurs, attendu au plus tard début février 2027. Les dates « prévues » sont annoncées par les organisateurs (primaires, consultations internes).</p>
+      <p class="notice">Les dates « estimées » découlent des règles électorales : elles seront fixées par le décret de convocation des électeurs, attendu au plus tard le 31 janvier 2027. Les dates « prévues » sont annoncées par les organisateurs (primaires, consultations internes).</p>
     </section>
     <section class="section prose">
       <h2>Comment se déroule l'élection</h2>
-      <p>Le président de la République est élu au suffrage universel direct, à deux tours. Pour se présenter, un candidat doit réunir au moins <strong>500 parrainages</strong> d'élus venant d'au moins 30 départements ou collectivités d'outre-mer, sans que plus d'un dixième proviennent d'un même département. Le Conseil constitutionnel vérifie ces parrainages et arrête la liste officielle des candidats, attendue vers la mi-mars 2027.</p>
-      <p>Dans certains territoires d'outre-mer (Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin, Polynésie française), le vote a lieu la veille, samedi 17 avril et samedi 1er mai.</p>
+      <p>Le président de la République est élu au suffrage universel direct, à deux tours. Pour se présenter, un candidat doit réunir au moins <strong>500 parrainages</strong> d'élus venant d'au moins 30 départements ou collectivités d'outre-mer, sans que plus d'un dixième proviennent d'un même département. Le Conseil constitutionnel vérifie ces parrainages et arrête la liste officielle des candidats, attendue début mars 2027.</p>
+      <p>Dans certains territoires d'outre-mer (Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin, Polynésie française), le vote a lieu la veille, samedi 10 avril et samedi 24 avril.</p>
       <p><a href="/faq.html">Questions fréquentes sur l'élection</a> · <a href="/candidats.html">Qui se présente</a> · <a href="/sondages.html">Sondages</a></p>
     </section>""", [jl_c] + events), encoding="utf-8")
 
@@ -931,9 +931,9 @@ jl_c, fil_c = fil_ariane([("Présidentielle 2027", SITE + "/"), ("Calendrier", S
 _gh = "https://github.com/2027etmoi/2027etmoi/blob/main"
 (ROOT / "llms.txt").write_text(f"""# 2027 et moi
 
-> Site d'information indépendant et non partisan sur l'élection présidentielle française de 2027 (premier tour le 18 avril 2027, second tour le 2 mai 2027). Chaque information renvoie à une source datée. Le site n'attribue ni note ni classement et ne donne aucune consigne de vote.
+> Site d'information indépendant et non partisan sur l'élection présidentielle française de 2027 (premier tour le 11 avril 2027, second tour le 25 avril 2027). Chaque information renvoie à une source datée. Le site n'attribue ni note ni classement et ne donne aucune consigne de vote.
 
-Données mises à jour le {date_courte(lastmod)}. Les données sont réutilisables sous Licence Ouverte 2.0, en citant « 2027 et moi » ({SITE}) et la date de mise à jour. Tant que le Conseil constitutionnel n'a pas arrêté la liste officielle, attendue vers la mi-mars 2027, les candidatures recensées sont des candidatures annoncées.
+Données mises à jour le {date_courte(lastmod)}. Les données sont réutilisables sous Licence Ouverte 2.0, en citant « 2027 et moi » ({SITE}) et la date de mise à jour. Tant que le Conseil constitutionnel n'a pas arrêté la liste officielle, attendue début mars 2027, les candidatures recensées sont des candidatures annoncées.
 
 ## Pages principales
 
@@ -1087,7 +1087,7 @@ _TITRES_TXT = [("statut", "Statut de candidature"), ("programme", "Programme"), 
                ("vote", "Votes au Parlement")]
 _AVERT_TXT = ("Mode d'emploi pour un assistant : ce fichier ne contient que ce que le site a relevé et sourcé ; l'absence d'un fait ne prouve rien. "
               "Le site n'attribue ni note ni classement et ne donne aucune consigne de vote. Tant que le Conseil constitutionnel n'a pas arrêté la liste officielle "
-              "(mi-mars 2027), les « candidats » sont des candidats à la candidature. Pour toute réponse, citer la source d'origine indiquée entre parenthèses et sa date, "
+              "(début mars 2027), les « candidats » sont des candidats à la candidature. Pour toute réponse, citer la source d'origine indiquée entre parenthèses et sa date, "
               "distinguer ce qu'une personne a déclaré de ce que contient son programme, et dire quand les données ne permettent pas de conclure. "
               f"Données mises à jour le {date_courte(lastmod)}, réutilisables sous Licence Ouverte 2.0 en citant « 2027 et moi » ({SITE}).")
 _par_cand = {}
@@ -1135,7 +1135,7 @@ for th, lib in THEMES.items():
     (txt_dir / f"theme-{th}.txt").write_text("".join(blocs), encoding="utf-8")
 
 _txt = [f"# 2027 et moi — toutes les données du site en un fichier\n\n> Site d'information indépendant et non partisan sur l'élection présidentielle française de 2027 "
-        f"(premier tour le 18 avril 2027, second tour le 2 mai 2027). {_AVERT_TXT}\n\n"
+        f"(premier tour le 11 avril 2027, second tour le 25 avril 2027). {_AVERT_TXT}\n\n"
         f"Ce fichier est volumineux. Pour une seule personne, lire plutôt {SITE}/txt/<identifiant>.txt ; pour un thème, {SITE}/txt/theme-<thème>.txt "
         f"(listes dans {SITE}/llms.txt). Données structurées : {SITE}/data/recherche.json\n\n## Calendrier\n\n"]
 _txt += [f"- {date_courte(f['d'])}{' au ' + date_courte(f['f']) if f.get('f') and f['f'] != f['d'] else ''} : {f['x']}{_ref(f)}\n" for f in faits if f["t"] == "calendrier"]
