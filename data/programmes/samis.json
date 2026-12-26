@@ -1,11 +1,11 @@
 {
   "id": "samis",
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-26",
   "programme": {
     "titre": "Une Autre Voix 2027 — « Les 19 thèmes » et « Les conventions citoyennes » (site de campagne)",
     "url": "https://uneautrevoix2027.fr/themes.html",
     "etat": "partiel",
-    "note": "Au 13 décembre 2026, pas de programme au sens habituel : le candidat publie par thème des « idées à débattre » et indique que des conventions de citoyens tirés au sort décideraient. Elles sont recensées ici comme ses propositions."
+    "note": "Au 26 décembre 2026, pas de programme au sens habituel : le candidat publie par thème des « idées à débattre » et indique que des conventions de citoyens tirés au sort décideraient. Elles sont recensées ici comme ses propositions."
   },
   "reperes": [
     {
@@ -21,15 +21,23 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
-      "texte": "Dit n'avoir « pas d'ambition personnelle à être élu » et rechercher les 500 parrainages d'élus.",
+      "texte": "Dit ne chercher « ni un poste ni une carrière politique » et rechercher les 500 parrainages d'élus : « Je n'envisage pas l'échec ».",
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
         "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
-        "date": "2026-12-12"
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "texte": "A publié le 26 décembre 2026 un communiqué de presse et un espace presse sur son site de campagne ; indique garder son emploi pendant la campagne.",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Espace presse, communiqué du 26 décembre 2026",
+        "url": "https://uneautrevoix2027.fr/presse.html",
+        "date": "2026-12-26"
       }
     }
   ],
@@ -71,27 +79,27 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
       "theme": "retraites",
-      "texte": "Retour à un âge légal de départ de 62 ans avec 42 années de cotisation, financé jusqu'en 2035 surtout par le capital et les très hauts patrimoines ; une convention citoyenne déciderait de la suite.",
+      "texte": "Départ à la retraite à 62 ans avec 42 annuités : proposition « à débattre », dont décideraient les partenaires sociaux et les conventions citoyennes.",
       "nature": "programme",
       "source": {
-        "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
-        "url": "https://uneautrevoix2027.fr/retraites.html",
-        "date": "2026-12-06"
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-12-26"
       }
     },
     {
       "theme": "retraites",
-      "texte": "Pour financer les retraites : aucun prélèvement nouveau sur les salaires jusqu'à 4 000 euros nets par mois, ni baisse ou sous-indexation des pensions, ni hausse de la TVA.",
+      "texte": "Financement jusqu'en 2035 par une contribution accrue du capital, sans toucher aux salaires jusqu'à 4 000 euros nets par mois, aux pensions ni à la TVA ; une convention citoyenne travaillerait sur l'après-2035.",
       "nature": "programme",
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
         "url": "https://uneautrevoix2027.fr/retraites.html",
-        "date": "2026-12-06"
+        "date": "2026-12-20"
       }
     },
     {
@@ -101,7 +109,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -111,7 +119,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -121,7 +129,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -131,7 +139,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -141,7 +149,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -151,7 +159,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -161,7 +169,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -171,7 +179,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -181,7 +189,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -191,7 +199,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -201,7 +209,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -211,7 +219,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -221,7 +229,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -231,7 +239,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -241,7 +249,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -251,7 +259,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -261,7 +269,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -271,7 +279,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -281,7 +289,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -291,7 +299,7 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
       }
     },
     {
@@ -301,17 +309,78 @@
       "source": {
         "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
         "url": "https://uneautrevoix2027.fr/themes.html",
-        "date": "2026-11-21"
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Un président qui arbitre, sans « président-roi » : le Premier ministre et ses ministres gouvernent, le Parlement vote la loi et contrôle le gouvernement.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
+        "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "S'engage à porter les choix des conventions citoyennes jusqu'à la loi, et jusqu'au référendum si nécessaire.",
+      "nature": "declaration",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Espace presse, communiqué du 26 décembre 2026",
+        "url": "https://uneautrevoix2027.fr/presse.html",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Fin de l'article 49.3 de la Constitution, présentée comme une proposition à débattre.",
+      "nature": "declaration",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Espace presse, communiqué du 26 décembre 2026",
+        "url": "https://uneautrevoix2027.fr/presse.html",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "theme": "travail",
+      "texte": "Première demande au gouvernement : augmenter le salaire net des salaires modestes et moyens, sans surcoût pour l'employeur.",
+      "nature": "declaration",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Espace presse, communiqué du 26 décembre 2026",
+        "url": "https://uneautrevoix2027.fr/presse.html",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "theme": "securite",
+      "texte": "Mieux protéger les femmes et les enfants, en s'inspirant de ce qu'a fait l'Espagne.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "theme": "economie",
+      "texte": "Étudier ce que changerait une autre répartition des taux de TVA ; un simulateur est publié sur son site.",
+      "nature": "programme",
+      "source": {
+        "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+        "url": "https://uneautrevoix2027.fr/themes.html",
+        "date": "2026-12-26"
       }
     }
   ],
   "ressources": [],
   "a_verifier": [
-    "Retraites : la page « Les 19 thèmes » (21 novembre 2026) indique « pas de position personnelle » sur l'âge de départ et la durée de cotisation, alors que la page « Retraites » (6 décembre 2026) formule « ma proposition » de 62 ans et 42 annuités. La page la plus récente et la plus précise est retenue ; à revérifier si le site est harmonisé.",
+    "Retraites : la page « Les 19 thèmes », mise à jour le 26 décembre 2026, reprend désormais la proposition de 62 ans et 42 annuités ; l'écart relevé le 13 décembre avec la page « Retraites » a disparu.",
     "Financement des retraites : le simulateur du site présente plusieurs scénarios (CSG sur les revenus du capital, impôt plancher sur les très hauts patrimoines, taxe sur les transactions financières, rachats d'actions) sans en retenir un : aucun taux n'est repris.",
     "Formules générales non reprises comme mesures : « La santé est un droit, qui ne doit pas être dicté par les coûts », « L'éducation ne doit pas être guidée par l'argent », « Arrêter de présenter l'Europe comme le bouc émissaire de nos malheurs », « S'appuyer beaucoup sur ceux qui savent déjà faire, comme les Restos du cœur », idées sur la jeunesse et les programmes scolaires.",
     "Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.",
     "Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.",
-    "Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat."
+    "Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat.",
+    "Communiqué du 26 décembre 2026 : la « fin du 49.3 » et la hausse du salaire net « sans surcoût pour l'employeur » y sont citées sans détail ; modalités et financement non publiés à cette date."
   ]
 }

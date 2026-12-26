@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-23",
+  "mise_a_jour": "2026-12-26",
   "echelle": [
     "pour",
     "plutot_pour",
@@ -2917,11 +2917,11 @@
     "samis": {
       "q05": {
         "position": "pour",
-        "resume": "Propose de « revenir à un départ à 62 ans avec 42 années de cotisation », financé jusqu'en 2035 par le capital ; une convention citoyenne déciderait de la suite. Sa page « Les 19 thèmes » indique par ailleurs « pas de position personnelle » sur l'âge de départ.",
+        "resume": "Propose un départ à 62 ans avec 42 annuités ; proposition qu'il dit « à débattre », dont décideraient les partenaires sociaux et les conventions citoyennes.",
         "source": {
-          "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
-          "url": "https://uneautrevoix2027.fr/retraites.html",
-          "date": "2026-12-06"
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-26"
         }
       },
       "q19": {
