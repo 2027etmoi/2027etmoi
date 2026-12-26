@@ -1,8 +1,8 @@
 {
-  "mise_a_jour": "2026-12-19",
+  "mise_a_jour": "2026-12-23",
   "fenetre": {
     "debut": "2026-08-17",
-    "fin": "2026-12-16"
+    "fin": "2026-12-17"
   },
   "noms_hors_liste": {
     "bonnal": "Sébastien Bonnal"
@@ -3812,6 +3812,73 @@
           }
         }
       ]
+    },
+    {
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL et L'Express (vague 12)",
+      "terrain_debut": "2026-12-15",
+      "terrain_fin": "2026-12-17",
+      "echantillon": 2059,
+      "source": {
+        "titre": "Commission des sondages – notice n° 10442, Toluna Harris Interactive pour M6, RTL et L'Express (vague 12) (intentions de vote au 1er tour)",
+        "url": "https://www.commission-des-sondages.fr/notices/add/2470",
+        "date": "2026-12-20"
+      },
+      "source_primaire_verifiee": true,
+      "hypotheses": [
+        {
+          "label": "Hypothèse Attal et Philippe",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 19,
+            "roussel": 1,
+            "glucksmann": 10,
+            "attal": 5,
+            "philippe": 6,
+            "villepin": 2,
+            "lisnard": 17,
+            "retailleau": 3,
+            "dupont-aignan": 1,
+            "le-pen": 31,
+            "zemmour": 3,
+            "riner": 1
+          }
+        },
+        {
+          "label": "Hypothèse Philippe candidat unique du centre",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 19,
+            "roussel": 2,
+            "glucksmann": 10,
+            "philippe": 8,
+            "villepin": 2,
+            "lisnard": 18,
+            "retailleau": 3,
+            "dupont-aignan": 1,
+            "le-pen": 31,
+            "zemmour": 4,
+            "riner": 1
+          }
+        },
+        {
+          "label": "Hypothèse Attal candidat unique du centre",
+          "scores": {
+            "arthaud": 1,
+            "melenchon": 18,
+            "roussel": 2,
+            "glucksmann": 11,
+            "attal": 6,
+            "villepin": 2,
+            "lisnard": 18,
+            "retailleau": 4,
+            "dupont-aignan": 1,
+            "le-pen": 32,
+            "zemmour": 4,
+            "riner": 1
+          }
+        }
+      ]
     }
   ],
   "a_verifier": [
@@ -3827,6 +3894,7 @@
     "Veille du 2 décembre 2026 : les notices OpinionWay n° 10400 (CNews) et n° 10406 (RCF et La Vie) portent sur le même échantillon (912 inscrits, 25-26 novembre) avec deux listes de candidats différentes ; elles sont saisies comme deux enquêtes et comptent donc deux fois dans la moyenne. Notices non intégrées : duel Philippe – Lisnard (OpinionWay, 10401), calendrier de la primaire de la droite et du centre (Elabe, 10398), baromètres de popularité et de confiance (10394, 10395, 10397, 10402, 10403, 10407). Seconds tours testés par Ifop-Fiducial non saisis.",
     "Veille du 11 décembre 2026 — notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.",
     "Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis.",
-    "Veille du 19 décembre 2026 : YouGov (notice 10436) teste encore Marine Tondelier dans quatre de ses six hypothèses, après son retrait du 13 décembre ; les chiffres sont repris tels que publiés. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : Odoxa 10439 (discussions pendant les fêtes) et Vardaxoglou Advisory 10429, vérifiées dans le texte ; Elabe 10438, CSA 10435, YouGov 10427, Odoxa 10431 et Ifop 10432, écartées d'après leur intitulé."
+    "Veille du 19 décembre 2026 : YouGov (notice 10436) teste encore Marine Tondelier dans quatre de ses six hypothèses, après son retrait du 13 décembre ; les chiffres sont repris tels que publiés. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : Odoxa 10439 (discussions pendant les fêtes) et Vardaxoglou Advisory 10429, vérifiées dans le texte ; Elabe 10438, CSA 10435, YouGov 10427, Odoxa 10431 et Ifop 10432, écartées d'après leur intitulé.",
+    "Veille du 23 décembre 2026 : Toluna Harris Interactive (notice 10442) ne teste plus Marine Tondelier ; chiffres relus sur la page récapitulative de la notice. Karim Bouamrane, qui a retiré sa candidature le 3 décembre, figure dans des enquêtes antérieures. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : baromètre Ipsos bva pour La Tribune Dimanche (10441), vérifié dans le texte ; Verian pour Le Monde (10443) et Ifop pour L'Opinion (10440), écartées d'après leur intitulé."
   ]
 }

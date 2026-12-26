@@ -1,6 +1,6 @@
 {
   "id": "le-pen",
-  "mise_a_jour": "2026-11-18",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "Pas de programme complet publié (propositions thématiques en cours de présentation)",
     "url": "https://marinelepen.com/",
@@ -193,6 +193,18 @@
       "texte": "Fin des subventions publiques aux associations jugées « politisées » (consigne de vote, insultes envers un candidat ou un parti).",
       "nature": "declaration",
       "source": { "titre": "France 24 — Impôts, logement, Smic : ce qu'il faut retenir du débat entre candidats à la présidentielle", "url": "https://www.france24.com/fr/info-en-continu/20261116-imp%C3%B4ts-logement-smic-ce-qu-il-faut-retenir-du-d%C3%A9bat-entre-candidats-%C3%A0-la-pr%C3%A9sidentielle", "date": "2026-11-16" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Exclure la résidence principale de l'assiette des droits de donation et de succession, à hauteur de 850 000 euros (300 000 euros dans son programme de 2022).",
+      "nature": "presse",
+      "source": { "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les", "date": "2026-12-21" }
+    },
+    {
+      "theme": "international",
+      "texte": "Mettre fin à l'aide à l'Ukraine, en conservant une aide matérielle ou humanitaire ponctuelle ; conférence pour la paix à Paris ; opposition à l'adhésion de l'Ukraine à l'Otan.",
+      "nature": "presse",
+      "source": { "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la", "date": "2026-12-23" }
     }
   ],
   "ressources": [

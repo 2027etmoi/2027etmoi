@@ -1,6 +1,6 @@
 {
   "id": "glucksmann",
-  "mise_a_jour": "2026-12-11",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "« Refonder la gauche, réveiller la France » ; livre « Nous avons encore envie » (mai 2026)",
     "url": "https://glucks2027.fr/",
@@ -157,6 +157,18 @@
       "texte": "Scrutin proportionnel pour les élections législatives, instauré dès l'élection et avant toute dissolution de l'Assemblée nationale.",
       "nature": "declaration",
       "source": { "titre": "LCP — Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?", "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann", "date": "2026-12-11" }
+    },
+    {
+      "theme": "economie",
+      "texte": "Taxation accrue des héritages dépassant deux millions d'euros et révision du pacte Dutreil sur la transmission des entreprises familiales, selon ses propos au débat de la primaire du 23 septembre 2026.",
+      "nature": "presse",
+      "source": { "titre": "LCP — Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les", "date": "2026-12-21" }
+    },
+    {
+      "theme": "international",
+      "texte": "Saisie des avoirs russes gelés en Europe au bénéfice de l'Ukraine.",
+      "nature": "presse",
+      "source": { "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la", "date": "2026-12-23" }
     }
   ],
   "ressources": [

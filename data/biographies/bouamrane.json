@@ -1,6 +1,6 @@
 {
   "id": "bouamrane",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-23",
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Karim_Bouamrane_en_2026_%28cropped%29.jpg/500px-Karim_Bouamrane_en_2026_%28cropped%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_(cropped).jpg",
@@ -11,7 +11,7 @@
     "legende": "Karim Bouamrane en 2026 (capture d'une vidéo YouTube publiée sous licence CC BY 4.0)"
   },
   "presentation": {
-    "texte": "Karim Bouamrane est maire socialiste de Saint-Ouen-sur-Seine depuis 2020, réélu en mars 2026, et vice-président du conseil départemental de la Seine-Saint-Denis depuis 2021. Membre du Parti socialiste depuis 2014, il a lancé en octobre 2024 le mouvement La France humaine et forte et s'est déclaré candidat à l'élection présidentielle de 2027 en juin 2026, en refusant de participer à la primaire socialiste.",
+    "texte": "Karim Bouamrane est maire socialiste de Saint-Ouen-sur-Seine depuis 2020, réélu en mars 2026, et vice-président du conseil départemental de la Seine-Saint-Denis depuis 2021. Membre du Parti socialiste depuis 2014, il a lancé en octobre 2024 le mouvement La France humaine et forte et s'est déclaré candidat à l'élection présidentielle de 2027 en juin 2026, en refusant de participer à la primaire socialiste. Il a retiré sa candidature le 3 décembre 2026 au profit de Raphaël Glucksmann.",
     "sources": [
       {
         "titre": "Karim Bouamrane — Wikipédia",
@@ -22,6 +22,11 @@
         "titre": "Présidentielle 2027 : Karim Bouamrane ne participera pas à la primaire socialiste — CNews",
         "url": "https://www.cnews.fr/france/2026-08-26/presidentielle-2027-karim-bouamrane-ne-participera-pas-la-primaire-socialiste",
         "date": "2026-08-26"
+      },
+      {
+        "titre": "LCP — Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "date": "2026-12-03"
       }
     ]
   },
@@ -35,6 +40,15 @@
     }
   },
   "parcours_politique": [
+    {
+      "periode": "2026",
+      "texte": "Retire sa candidature à l'élection présidentielle le 3 décembre 2026 et apporte son soutien à Raphaël Glucksmann.",
+      "source": {
+        "titre": "LCP — Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "date": "2026-12-03"
+      }
+    },
     {
       "periode": "2026",
       "texte": "Se déclare candidat à l'élection présidentielle de 2027 en juin 2026.",

@@ -1,6 +1,6 @@
 {
   "id": "lisnard",
-  "mise_a_jour": "2026-12-16",
+  "mise_a_jour": "2026-12-23",
   "programme": {
     "titre": "Notre programme — Nouvelle Énergie",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -391,6 +391,12 @@
       "texte": "« Lutte contre l'incivisme » déclarée « grande cause nationale ».",
       "nature": "declaration",
       "source": { "titre": "LCP — Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?", "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793", "date": "2026-12-14" }
+    },
+    {
+      "theme": "retraites",
+      "texte": "Socle de pension minimale par répartition, attribué sans condition dès 65 ans et complété par un minimum vieillesse de 1 000 euros par mois ; autres régimes évoluant vers la capitalisation.",
+      "nature": "presse",
+      "source": { "titre": "LCP — Faut-il faire payer davantage les retraités les plus aisés? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les", "date": "2026-12-20" }
     }
   ],
   "ressources": [

@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 685 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-23 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 690 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -287,6 +287,10 @@ Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Nombre de promesses de parrainage (une vingtaine au 3 juillet 2026) à actualiser.
 - [ ] La source du site Trajectoire est datée du jour de consultation (page non datée).
 
+### Philippe Petit (`data/biographies/petit.json`)
+
+- [ ] Fiche créée d'après le seul portrait de franceinfo (18 décembre 2026) : date et lieu de naissance, date de la déclaration de candidature, parcours détaillé, site de campagne et photo libre à rechercher ; âge indiqué par franceinfo.
+
 ### Édouard Philippe (`data/biographies/philippe.json`)
 
 - [ ] Photo : la vignette 400px est refusée par Wikimedia (HTTP 400, tailles non standard) ; vignette 500px utilisée, vérifiée HTTP 200.
@@ -371,6 +375,10 @@ Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Aucune photo sur Wikimedia Commons au 13 décembre 2026 : champ photo omis. Le candidat propose d'y déposer un portrait sous licence libre : à revérifier.
 - [ ] Date de déclaration de candidature non établie : la plus ancienne page datée du site est du 21 novembre 2026.
 - [ ] Aucune association de financement ni mandataire identifié sous le nom « Une Autre Voix 2027 » dans l'Annuaire des entreprises (recherche du 13 décembre 2026).
+
+### Serge Tinland (`data/biographies/tinland.json`)
+
+- [ ] Fiche créée d'après le seul portrait de franceinfo (18 décembre 2026) : date et lieu de naissance, date de la déclaration de candidature, parcours détaillé, site de campagne et photo libre à rechercher ; âge indiqué par franceinfo.
 
 ### Marine Tondelier (`data/biographies/tondelier.json`)
 
@@ -629,6 +637,10 @@ Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Compte Instagram : le site officiel renvoie à @manolo.mlekuz, CNews et RMC citent @trajectoire.2027.
 - [ ] La Dépêche (02/02/2026) : article payant ; il cite le programme (« soit on garde la Ve République, soit on choisit une VIe »). Non utilisé comme source de mesure.
 
+### Philippe Petit (`data/programmes/petit.json`)
+
+- [ ] Mesures reprises d'un portrait de presse, sans document de campagne consulté.
+
 ### Édouard Philippe (`data/programmes/philippe.json`)
 
 - [ ] Retraites : selon LCP (16/09/2026), il est hostile à l'abandon de l'âge légal et reste associé à « la retraite à 67 ans » (entretien Challenges 2021), mais n'a pas dévoilé les paramètres de sa réforme — pas de mesure publiable.
@@ -707,6 +719,10 @@ Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.
 - [ ] Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.
 - [ ] Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat.
+
+### Serge Tinland (`data/programmes/tinland.json`)
+
+- [ ] Mesures reprises d'un portrait de presse, sans document de campagne consulté.
 
 ### Marine Tondelier (`data/programmes/tondelier.json`)
 
@@ -976,6 +992,7 @@ Généré le 2026-12-19 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Veille du 11 décembre 2026 — notices non intégrées : rapports de force de second tour (Odoxa, 10422), potentiel électoral (Toluna Harris, 10420), baromètres (10411, 10412, 10425). Plusieurs instituts ne testent plus Marine Tondelier dans une partie de leurs hypothèses depuis l'accord du 30 novembre.
 - [ ] Veille du 16 décembre 2026 : le site de la Commission des sondages a changé d'adresses (les anciennes renvoient une page générique sans erreur) ; les liens des notices ont été réécrits vers /notices/add/<n> et /files/notices/…, et la liste par thème est désormais https://www.commission-des-sondages.fr/notices/tag/14/2027-Presidentielle. Odoxa (notice n° 10419) : résultats saisis depuis le rapport publié par Odoxa, la notice ne les reproduisant pas. Marine Tondelier, qui a retiré sa candidature le 13 décembre, figure encore dans les enquêtes Odoxa (2-3 décembre) et Elabe (10-11 décembre). Notices non intégrées : baromètre politique Odoxa (10431), regard sur David Lisnard (Ifop, 10432), 10426, 10428. Seconds tours testés par OpinionWay (10433) non saisis.
 - [ ] Veille du 19 décembre 2026 : YouGov (notice 10436) teste encore Marine Tondelier dans quatre de ses six hypothèses, après son retrait du 13 décembre ; les chiffres sont repris tels que publiés. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : Odoxa 10439 (discussions pendant les fêtes) et Vardaxoglou Advisory 10429, vérifiées dans le texte ; Elabe 10438, CSA 10435, YouGov 10427, Odoxa 10431 et Ifop 10432, écartées d'après leur intitulé.
+- [ ] Veille du 23 décembre 2026 : Toluna Harris Interactive (notice 10442) ne teste plus Marine Tondelier ; chiffres relus sur la page récapitulative de la notice. Karim Bouamrane, qui a retiré sa candidature le 3 décembre, figure dans des enquêtes antérieures. Notices non intégrées, car elles ne portent pas sur des intentions de vote au 1er tour : baromètre Ipsos bva pour La Tribune Dimanche (10441), vérifié dans le texte ; Verian pour Le Monde (10443) et Ifop pour L'Opinion (10440), écartées d'après leur intitulé.
 
 ## Votes au Parlement (`data/votes.json`)
 
