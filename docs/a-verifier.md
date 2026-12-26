@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-23 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 690 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-26 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 692 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -369,10 +369,11 @@ Généré le 2026-12-23 par `python3 scripts/a_verifier.py` à partir des champs
 ### Tristan Samis (`data/biographies/samis.json`)
 
 - [ ] Fiche créée le 13 décembre 2026 après un signalement reçu par courriel du candidat le 12 décembre 2026. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées le 13 décembre 2026.
+- [ ] Fiche relue le 26 décembre 2026 après un second courriel du candidat signalant des pages mises à jour (thèmes, « Qui suis-je ? », espace presse). Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées ce jour.
 - [ ] Parcours fondé sur les seules déclarations du candidat (site de campagne) : aucun article de presse ni source tierce trouvés sur son parcours (recherches du 13 décembre 2026).
-- [ ] Absent au 13 décembre 2026 des recensements de candidats de franceinfo (37 candidats) et de LCP, et de la page Wikipédia des candidatures ; pas d'article Wikipédia.
-- [ ] Date et lieu de naissance non publiés (« 60 ans », « Deux-Sèvres » selon le site au 12 décembre 2026) : champ naissance omis. Situation familiale mentionnée sur le site, non reprise.
-- [ ] Aucune photo sur Wikimedia Commons au 13 décembre 2026 : champ photo omis. Le candidat propose d'y déposer un portrait sous licence libre : à revérifier.
+- [ ] Absent au 26 décembre 2026 des recensements de candidats de franceinfo (37 candidats au 18 décembre) et de LCP, et de la page Wikipédia des candidatures ; pas d'article Wikipédia.
+- [ ] Date et lieu de naissance non publiés (« 60 ans », « Nouvelle-Aquitaine » selon le site au 26 décembre 2026) : champ naissance omis. Situation familiale mentionnée sur le site, non reprise.
+- [ ] Champ photo omis : aucune photo trouvée sur Wikimedia Commons le 13 décembre 2026. L'espace presse du candidat propose depuis le 26 décembre 2026 une « photo officielle » « à reprendre librement », sans licence précisée : non reprise à ce stade.
 - [ ] Date de déclaration de candidature non établie : la plus ancienne page datée du site est du 21 novembre 2026.
 - [ ] Aucune association de financement ni mandataire identifié sous le nom « Une Autre Voix 2027 » dans l'Annuaire des entreprises (recherche du 13 décembre 2026).
 
@@ -713,12 +714,13 @@ Généré le 2026-12-23 par `python3 scripts/a_verifier.py` à partir des champs
 
 ### Tristan Samis (`data/programmes/samis.json`)
 
-- [ ] Retraites : la page « Les 19 thèmes » (21 novembre 2026) indique « pas de position personnelle » sur l'âge de départ et la durée de cotisation, alors que la page « Retraites » (6 décembre 2026) formule « ma proposition » de 62 ans et 42 annuités. La page la plus récente et la plus précise est retenue ; à revérifier si le site est harmonisé.
+- [ ] Retraites : la page « Les 19 thèmes », mise à jour le 26 décembre 2026, reprend désormais la proposition de 62 ans et 42 annuités ; l'écart relevé le 13 décembre avec la page « Retraites » a disparu.
 - [ ] Financement des retraites : le simulateur du site présente plusieurs scénarios (CSG sur les revenus du capital, impôt plancher sur les très hauts patrimoines, taxe sur les transactions financières, rachats d'actions) sans en retenir un : aucun taux n'est repris.
 - [ ] Formules générales non reprises comme mesures : « La santé est un droit, qui ne doit pas être dicté par les coûts », « L'éducation ne doit pas être guidée par l'argent », « Arrêter de présenter l'Europe comme le bouc émissaire de nos malheurs », « S'appuyer beaucoup sur ceux qui savent déjà faire, comme les Restos du cœur », idées sur la jeunesse et les programmes scolaires.
 - [ ] Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.
 - [ ] Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.
 - [ ] Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat.
+- [ ] Communiqué du 26 décembre 2026 : la « fin du 49.3 » et la hausse du salaire net « sans surcoût pour l'employeur » y sont citées sans détail ; modalités et financement non publiés à cette date.
 
 ### Serge Tinland (`data/programmes/tinland.json`)
 

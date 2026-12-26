@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-23",
+  "mise_a_jour": "2026-12-26",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2763,6 +2763,41 @@
         "ecologie"
       ],
       "verifie_le": "2026-12-23"
+    },
+    {
+      "id": "hollande",
+      "date": "2026-12-25",
+      "type": "communique",
+      "media": "X et Instagram (message public, cité par franceinfo)",
+      "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+      "declare": [
+        "Relaie une vidéo de vœux d'une minute trente, réalisée à l'aide de l'intelligence artificielle et publiée par le compte « Un meilleur futur », qui le met en scène.",
+        "« Merci pour ce voyage. En 2027, travaillons ensemble pour un meilleur futur ! »"
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2026-12-26"
+    },
+    {
+      "id": "samis",
+      "date": "2026-12-26",
+      "type": "communique",
+      "media": "Site de campagne (communiqué de presse)",
+      "titre": "Présidentielle 2027 : un responsable qualité sans parti se présente pour que les citoyens décident",
+      "url": "https://uneautrevoix2027.fr/presse.html#communique",
+      "declare": [
+        "« Quand je regarde notre société aujourd'hui, je vois clairement un problème de système. »",
+        "Première demande au gouvernement : augmenter le salaire net des salaires modestes et moyens, sans surcoût pour l'employeur.",
+        "Sur les 500 parrainages : « Je n'envisage pas l'échec : j'y mets toute mon énergie. »"
+      ],
+      "themes": [
+        "campagne",
+        "institutions",
+        "travail"
+      ],
+      "verifie_le": "2026-12-26"
     }
   ],
   "a_verifier": [

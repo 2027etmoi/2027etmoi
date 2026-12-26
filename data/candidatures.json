@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-23",
+  "mise_a_jour": "2026-12-26",
   "candidatures": {
     "philippe": {
       "declaration": {
@@ -1535,7 +1535,7 @@
         "source": {
           "titre": "Une Autre Voix 2027 (site de campagne) — Qui suis-je ?",
           "url": "https://uneautrevoix2027.fr/qui-suis-je.html",
-          "date": "2026-12-12"
+          "date": "2026-12-26"
         }
       },
       "designation": {
@@ -1550,12 +1550,12 @@
       "precedentes": [],
       "chiffrage": {
         "publie": false,
-        "detail": "Pas de chiffrage d'ensemble au 13 décembre 2026. Seule la proposition sur les retraites est chiffrée : besoin d'environ 27 milliards d'euros par an en 2035, présenté par le candidat comme un « ordre de grandeur de travail ».",
+        "detail": "Pas de chiffrage d'ensemble au 26 décembre 2026. Seule la proposition sur les retraites est chiffrée : besoin d'environ 27 milliards d'euros par an en 2035, présenté par le candidat comme un « ordre de grandeur de travail ».",
         "url": null,
         "source": {
           "titre": "Une Autre Voix 2027 (site de campagne) — Retraites : et si le vrai sujet, c'était le financement ?",
           "url": "https://uneautrevoix2027.fr/retraites.html",
-          "date": "2026-12-06"
+          "date": "2026-12-20"
         }
       }
     },
