@@ -1,6 +1,6 @@
 {
   "id": "legendre",
-  "mise_a_jour": "2026-10-28",
+  "mise_a_jour": "2026-12-28",
   "presentation": {
     "texte": "Jean-François Legendre, 70 ans. Ancien chef d'entreprise, habitant des Alpes-de-Haute-Provence ; candidat pour porter « une alternative citoyenne ».",
     "sources": [
@@ -12,6 +12,15 @@
     ]
   },
   "parcours_politique": [
+    {
+      "periode": "22 décembre 2026",
+      "texte": "Annonce à Paris une alliance avec Benoit Mathieu, Manolo Mlekuz, Thibaut Damien et La Démocratie Nouvelle pour réunir les 500 parrainages ; la candidature portée par l'alliance doit être désignée d'ici la mi-janvier 2027.",
+      "source": {
+        "titre": "Benoit Mathieu 2027 (site de campagne) — Communiqué du 22 décembre 2026 : cinq candidatures citoyennes s'allient pour atteindre les 500 parrainages",
+        "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf",
+        "date": "2026-12-22"
+      }
+    },
     {
       "periode": "2026",
       "texte": "Candidature à l'élection présidentielle de 2027 recensée par franceinfo parmi les candidats déclarés (22 octobre 2026).",
