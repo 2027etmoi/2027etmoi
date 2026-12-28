@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-28",
   "candidatures": {
     "philippe": {
       "declaration": {
@@ -457,11 +457,11 @@
       },
       "designation": {
         "mode": "auto",
-        "detail": "Candidature personnelle sous l'étiquette Trajectoire, présentée début 2026 ; aucune procédure de désignation mentionnée.",
+        "detail": "Candidature personnelle sous l'étiquette Trajectoire, présentée début 2026 ; aucune procédure de désignation mentionnée. Depuis le 22 décembre 2026, membre d'une alliance de candidatures citoyennes qui doit désigner d'ici la mi-janvier 2027 la candidature qu'elle portera.",
         "source": {
-          "titre": "RMC — « Si j'arrive à l'Élysée... » : ce candidat pour 2027, âgé de 20 ans, veut être un président « sans pouvoir »",
-          "url": "https://rmc.bfmtv.com/actualites/politique/si-j-arrive-a-l-elysee-ce-candidat-pour-2027-age-de-20-ans-veut-etre-un-president-sans-pouvoir_AV-202607030571.html",
-          "date": "2026-07-03"
+          "titre": "Benoit Mathieu 2027 (site de campagne) — Communiqué du 22 décembre 2026 : cinq candidatures citoyennes s'allient pour atteindre les 500 parrainages",
+          "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf",
+          "date": "2026-12-22"
         }
       },
       "precedentes": [],
@@ -527,19 +527,23 @@
       },
       "designation": {
         "mode": "auto",
-        "detail": "Candidat sans étiquette, sans parti ; tour de France à vélo depuis avril 2026 pour obtenir les 500 parrainages.",
+        "detail": "Candidat sans étiquette, sans parti ; tour de France à vélo depuis avril 2026 pour obtenir les 500 parrainages. Depuis le 22 décembre 2026, membre d'une alliance de candidatures citoyennes qui doit désigner d'ici la mi-janvier 2027 la candidature qu'elle portera.",
         "source": {
-          "titre": "RMC — Présidentielle 2027 : à 27 ans, il sillonne la France à vélo en quête des 500 parrainages",
-          "url": "https://rmc.bfmtv.com/actualites/politique/presidentielle-2027-a-27-ans-il-sillonne-la-france-a-velo-en-quete-des-500-parrainages_AV-202605030128.html",
-          "date": "2026-05-03"
+          "titre": "Benoit Mathieu 2027 (site de campagne) — Communiqué du 22 décembre 2026 : cinq candidatures citoyennes s'allient pour atteindre les 500 parrainages",
+          "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf",
+          "date": "2026-12-22"
         }
       },
       "precedentes": [],
       "chiffrage": {
-        "publie": null,
-        "detail": null,
+        "publie": false,
+        "detail": "Pas de chiffrage détaillé publié au 28 décembre 2026. Le programme donne un ordre de grandeur du coût du processus constituant : 17 à 33 millions d'euros pour la convention et 150 à 220 millions pour un référendum national, soit 167 à 253 millions au total, d'après des « documents de chiffrage préparatoires » qui ne sont pas publiés.",
         "url": null,
-        "source": null
+        "source": {
+          "titre": "Benoit Mathieu 2027 (site de campagne) — Le programme",
+          "url": "https://benoitmathieu2027.fr/programme",
+          "date": "2026-12-28"
+        }
       }
     },
     "lalanne": {
@@ -1401,11 +1405,11 @@
       },
       "designation": {
         "mode": "auto",
-        "detail": "Candidature personnelle recensée par franceinfo ; modalités de désignation non connues.",
+        "detail": "Candidature personnelle recensée par franceinfo ; modalités de désignation non connues. Depuis le 22 décembre 2026, membre d'une alliance de candidatures citoyennes qui doit désigner d'ici la mi-janvier 2027 la candidature qu'elle portera.",
         "source": {
-          "titre": "franceinfo — Portraits : qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ? (34 candidats au 22 octobre 2026)",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-          "date": "2026-10-22"
+          "titre": "Benoit Mathieu 2027 (site de campagne) — Communiqué du 22 décembre 2026 : cinq candidatures citoyennes s'allient pour atteindre les 500 parrainages",
+          "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf",
+          "date": "2026-12-22"
         }
       },
       "precedentes": [],
@@ -1645,6 +1649,7 @@
     "kazib, labib, massard, hollande : mode de désignation inconnu (null).",
     "melenchon : le chiffrage de 2022 existe ; vérifier si un chiffrage de l'édition 2025/2027 de L'Avenir en commun est publié.",
     "tondelier : le programme des Écologistes (juillet 2026) et le dossier « Budget 2027 » comportent des montants ; chiffrage global non vérifié.",
-    "chiffrage null pour la plupart des candidats : livres-programmes (Faure, Guedj, Glucksmann) et Lettre de Cazeneuve non consultés."
+    "chiffrage null pour la plupart des candidats : livres-programmes (Faure, Guedj, Glucksmann) et Lettre de Cazeneuve non consultés.",
+    "Veille du 28 décembre 2026 : Thibaut Damien, Jamin Crestinu et Gilles de Fromont sont présentés comme candidats à l'élection présidentielle dans le communiqué de l'alliance du 22 décembre et la tribune publiée dans le Club de Mediapart le 25 décembre ; absents des recensements de franceinfo et de LCP, sans fiche à ce stade. La Démocratie Nouvelle présente une « candidature collégiale ». À rechercher."
   ]
 }

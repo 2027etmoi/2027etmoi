@@ -1,13 +1,22 @@
 {
   "id": "legendre",
-  "mise_a_jour": "2026-10-28",
+  "mise_a_jour": "2026-12-28",
   "programme": {
     "titre": "Mesures rapportées par franceinfo",
     "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
     "etat": "partiel",
     "note": "Au 28 octobre 2026, seules les mesures rapportées dans le portrait de franceinfo sont recensées ; site ou document de campagne à identifier."
   },
-  "reperes": [],
+  "reperes": [
+    {
+      "texte": "Membre de l'alliance de candidatures citoyennes annoncée à Paris le 22 décembre 2026 avec Benoit Mathieu, Manolo Mlekuz, Thibaut Damien et La Démocratie Nouvelle, autour d'une Assemblée constituante tirée au sort ; la candidature portée par l'alliance doit être désignée d'ici la mi-janvier 2027.",
+      "source": {
+        "titre": "Benoit Mathieu 2027 (site de campagne) — Communiqué du 22 décembre 2026 : cinq candidatures citoyennes s'allient pour atteindre les 500 parrainages",
+        "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf",
+        "date": "2026-12-22"
+      }
+    }
+  ],
   "mesures": [
     {
       "theme": "institutions",

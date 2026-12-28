@@ -237,7 +237,7 @@ def main():
             "Les chaînes et radios non relevées par l'Arcom (chaînes locales, parlementaires, web, réseaux "
             "sociaux) ne sont pas comptées.",
             "Candidats sans entrée : absents des 6 fichiers ou sans aucune durée affichée (Anasse Kazib, "
-            "Selma Labib, François Asselineau, Jean Lassalle, Manolo Mlekuz, Clara Egger, Benoît Mathieu, "
+            "Selma Labib, François Asselineau, Jean Lassalle, Manolo Mlekuz, Clara Egger, Benoit Mathieu, "
             "Francis Lalanne, Juan Branco, Sylvain Durif, Antoine Mikolajczak, Lydie Massard). Un mois "
             "manquant pour un candidat présent ailleurs signifie de même « rien d'affiché », pas 0.",
             "tv ou radio = null : aucune durée affichée pour ce type de média ce mois-là (pas un zéro).",

@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-26 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 692 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-28 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 698 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -244,13 +244,16 @@ Généré le 2026-12-26 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Maintien de la candidature hors primaire après l'abandon de la primaire unitaire : non confirmé par une source ouverte.
 - [ ] Photo retirée : portrait du Parlement européen (https://commons.wikimedia.org/wiki/File:Member_of_the_European_Parliament_for_France_Lydie_Massard.jpg), licence « European Union Government » non retenue, par cohérence avec les autres fiches (modèle proposé à la suppression sur Commons le 19/09/2026).
 
-### Benoît Mathieu (`data/biographies/mathieu.json`)
+### Benoit Mathieu (`data/biographies/mathieu.json`)
 
+- [ ] Fiche relue le 28 décembre 2026 après un courriel du directeur de campagne. Rien n'est repris du courriel : toutes les informations viennent des pages et documents publics consultés ce jour.
 - [ ] Date et lieu de naissance non publiés : champ naissance omis.
-- [ ] Aucune photo sous licence libre trouvée sur Wikimedia Commons (septembre 2026) : champ photo omis.
+- [ ] Champ photo omis. L'espace presse du candidat propose depuis décembre 2026 des portraits d'Oscar Chuberre sous licence CC BY 4.0 (fichiers de plus de 10 Mo) : reprise possible avec attribution, à décider.
 - [ ] Date de déclaration : Wikipédia indique le 30 mars 2026 ; ICI Bourgogne situe le départ à vélo « début avril ».
 - [ ] Distance annoncée : 12 000 km (RMC) contre 10 000 km (ICI Bourgogne). RMC parle d'enseignement « des sciences et des mathématiques », ICI des mathématiques.
-- [ ] Nombre de promesses de parrainage (30 au 4 août 2026) à actualiser.
+- [ ] Parrainages : les 233 maires « qui soutiennent » la démarche (1er décembre 2026) sont un décompte de l'équipe de campagne, non vérifiable avant la publication des parrainages par le Conseil constitutionnel.
+- [ ] Nom : son site de campagne écrit « Benoit Mathieu », sans accent circonflexe, graphie retenue ici ; la presse (RMC, France 3, ICI) écrit « Benoît ».
+- [ ] Lieu : la fiche indiquait « originaire de Chauffailles » d'après la presse ; son site précise qu'il a grandi à Villeurbanne et vivait ces dernières années à Chauffailles.
 
 ### Emmanuel Maurel (`data/biographies/maurel.json`)
 
@@ -605,11 +608,13 @@ Généré le 2026-12-26 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Maintien de la candidature hors primaire : aucune source ouverte trouvée. Un titre de presse repris par un agrégateur (« Le PS et Place publique l'ont enterrée » : la cantinière pontivyenne…) laisse entendre un retrait après le recentrage de la primaire ; l'article d'origine n'a pas été identifié ni ouvert.
 - [ ] Article du Télégramme du 2/04/2026 : seul le titre est accessible (article réservé aux abonnés) ; il confirme la candidature à la primaire.
 
-### Benoît Mathieu (`data/programmes/mathieu.json`)
+### Benoit Mathieu (`data/programmes/mathieu.json`)
 
-- [ ] L'Obs (mis à jour le 17/09/2026) : vision fondée sur la démocratie participative et le RIC ; objectif principal « serait » un référendum constituant pour réécrire la Constitution. Formulation au conditionnel, non publiée comme mesure.
+- [ ] Fiche relue le 28 décembre 2026 après un courriel du directeur de campagne signalant le site, le programme, le dossier de presse et un communiqué. Rien n'est repris du courriel : toutes les informations viennent des pages et documents publics consultés ce jour.
+- [ ] Alliance du 22 décembre 2026 : annoncée par un communiqué commun publié sur le site de Benoit Mathieu et par le site de La Démocratie Nouvelle ; aucun article de presse trouvé à ce stade. La désignation de la candidature portée par l'alliance, annoncée pour la mi-janvier 2027, est à suivre : elle peut modifier le statut de plusieurs fiches.
+- [ ] Coût du processus (167 à 253 millions d'euros) : le programme renvoie à des « documents de chiffrage préparatoires » non publiés.
+- [ ] La page « Le candidat » cite le RIC, les budgets participatifs ou le vote par classement comme des « innovations démocratiques » existantes : non reprises comme mesures, le programme laissant le contenu de la Constitution aux 500 citoyens.
 - [ ] Wikipédia (page Candidatures 2027) date la déclaration au 30 mars 2026 et cite Le Monde (14/06/2026, payant, non ouvert).
-- [ ] Aucun site officiel de campagne identifié.
 
 ### Emmanuel Maurel (`data/programmes/maurel.json`)
 
@@ -776,6 +781,7 @@ Généré le 2026-12-26 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] melenchon : le chiffrage de 2022 existe ; vérifier si un chiffrage de l'édition 2025/2027 de L'Avenir en commun est publié.
 - [ ] tondelier : le programme des Écologistes (juillet 2026) et le dossier « Budget 2027 » comportent des montants ; chiffrage global non vérifié.
 - [ ] chiffrage null pour la plupart des candidats : livres-programmes (Faure, Guedj, Glucksmann) et Lettre de Cazeneuve non consultés.
+- [ ] Veille du 28 décembre 2026 : Thibaut Damien, Jamin Crestinu et Gilles de Fromont sont présentés comme candidats à l'élection présidentielle dans le communiqué de l'alliance du 22 décembre et la tribune publiée dans le Club de Mediapart le 25 décembre ; absents des recensements de franceinfo et de LCP, sans fiche à ce stade. La Démocratie Nouvelle présente une « candidature collégiale ». À rechercher.
 
 ## Évaluations externes (`data/evaluations.json`)
 

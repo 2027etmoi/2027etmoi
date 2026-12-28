@@ -1,6 +1,6 @@
 {
   "id": "mlekuz",
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-28",
   "presentation": {
     "texte": "Manolo Mlekuz, 20 ans, est le candidat de Trajectoire, mouvement qu'il a créé en vue de l'élection présidentielle de 2027. Originaire de Montreuil (Seine-Saint-Denis), il a mis en pause ses études d'histoire pour parcourir la France en camion aménagé et recueillir les 500 parrainages d'élus. Son projet est uniquement institutionnel : convoquer une Assemblée constituante chargée de rédiger une nouvelle Constitution, soumise ensuite à référendum.",
     "sources": [
@@ -10,6 +10,11 @@
     ]
   },
   "parcours_politique": [
+    {
+      "periode": "22 décembre 2026",
+      "texte": "Annonce à Paris une alliance avec Benoit Mathieu, Jean-François Legendre, Thibaut Damien et La Démocratie Nouvelle pour réunir les 500 parrainages ; la candidature portée par l'alliance doit être désignée d'ici la mi-janvier 2027.",
+      "source": { "titre": "Benoit Mathieu 2027 (site de campagne) — Communiqué du 22 décembre 2026 : cinq candidatures citoyennes s'allient pour atteindre les 500 parrainages", "url": "https://benoitmathieu2027.fr/presse/communiques/2026-12-22-presidentielle-2027-cinq-candidatures-citoyennes-s-alli-403c5db0.pdf", "date": "2026-12-22" }
+    },
     {
       "periode": "2026",
       "texte": "Candidat déclaré à l'élection présidentielle de 2027 sous l'étiquette Trajectoire. Revendique en juillet 2026 une vingtaine de promesses de parrainage sur les 500 nécessaires.",
