@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-09-22",
+  "mise_a_jour": "2026-12-29",
   "institutions": [
     {
       "id": "ifrap",
@@ -51,6 +51,7 @@
     "iFRAP : date de mise en ligne du comparateur non indiquée sur la page (outil mis à jour en continu) ; liste des candidats relevée le 2026-09-22. Le comparateur contient aussi une colonne « Parti socialiste », non reprise car ce n'est pas un candidat.",
     "Institut Montaigne : réalise traditionnellement un chiffrage des programmes présidentiels (2012, 2017, 2022, avec Les Echos). Aucune page de chiffrage 2027 n'a pu être vérifiée au 2026-09-22 (site inaccessible en lecture automatique, erreur 403). À vérifier : https://www.institutmontaigne.org/",
     "I4CE : a annoncé le 11/09/2026 une série « Climat & présidentielles 2027 » (https://www.i4ce.org/climat-presidentielle-questions-debat/). Au 2026-09-22, il s'agit d'analyses thématiques qui ne portent pas sur des candidats nommés ; une éventuelle analyse des programmes est à surveiller.",
-    "Réseau Action Climat : avait publié en 2022 une analyse commune des programmes des candidats sur le climat (https://reseauactionclimat.org/presidentielle-candidats-climat/). Aucune édition 2027 trouvée au 2026-09-22."
+    "Réseau Action Climat : avait publié en 2022 une analyse commune des programmes des candidats sur le climat (https://reseauactionclimat.org/presidentielle-candidats-climat/). Aucune édition 2027 trouvée au 2026-09-22.",
+    "Étude Facteur sur les titres de presse (17 décembre 2026, signalée par courriel de son auteur le 29 décembre) : citée dans la méthode de la page Données, à côté du temps de parole, et non parmi les évaluations de programmes, car elle ne porte pas sur les candidats. Méthode, limites et rapport lus sur facteur.app ; données brutes annoncées dans un dossier en ligne, non recalculées. Facteur est une entreprise éditrice d'une application, qui dit recommander 2027 et moi dans son guide : aucun partenariat ni contrepartie."
   ]
 }
