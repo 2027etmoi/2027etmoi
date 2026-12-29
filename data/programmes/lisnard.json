@@ -1,6 +1,6 @@
 {
   "id": "lisnard",
-  "mise_a_jour": "2026-12-23",
+  "mise_a_jour": "2026-12-29",
   "programme": {
     "titre": "Notre programme — Nouvelle Énergie",
     "url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -397,6 +397,24 @@
       "texte": "Socle de pension minimale par répartition, attribué sans condition dès 65 ans et complété par un minimum vieillesse de 1 000 euros par mois ; autres régimes évoluant vers la capitalisation.",
       "nature": "presse",
       "source": { "titre": "LCP — Faut-il faire payer davantage les retraités les plus aisés? Ce qu'en pensent les candidats à la présidentielle", "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les", "date": "2026-12-20" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Rétablir le septennat, « renouvelable une fois ».",
+      "nature": "presse",
+      "source": { "titre": "LCP — \"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir", "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l", "date": "2026-12-28" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Gouverner « largement par ordonnances » dès l'été 2027, notamment pour le redressement des comptes publics ; dit ne s'interdire aucun outil de la Constitution, dont l'article 49.3.",
+      "nature": "presse",
+      "source": { "titre": "LCP — \"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir", "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l", "date": "2026-12-28" }
+    },
+    {
+      "theme": "institutions",
+      "texte": "Réviser l'article 11 de la Constitution pour que toute loi puisse être soumise au référendum ; y recourir si le Parlement bloquait ou dénaturait « les grandes réformes ».",
+      "nature": "presse",
+      "source": { "titre": "LCP — \"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir", "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l", "date": "2026-12-28" }
     }
   ],
   "ressources": [

@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-26",
+  "mise_a_jour": "2026-12-29",
   "echelle": [
     "pour",
     "plutot_pour",
@@ -2025,6 +2025,15 @@
           "date": "2026-09-22"
         }
       },
+      "q17": {
+        "position": "plutot_pour",
+        "resume": "Se dit « intransigeant dans le soutien à l'Ukraine », en excluant l'envoi de troupes combattantes françaises.",
+        "source": {
+          "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "date": "2026-12-23"
+        }
+      },
       "q18": {
         "position": "plutot_pour",
         "resume": "Propose d'inscrire dans la Constitution la primauté du droit national en matière migratoire face à la CJUE et à la CEDH.",
@@ -2032,6 +2041,15 @@
           "titre": "Nouvelle Énergie — Programme : Immigration",
           "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
           "date": "2026-09-22"
+        }
+      },
+      "q19": {
+        "position": "plutot_pour",
+        "resume": "Envisage de « favoriser » le référendum d'initiative populaire et promet des référendums plus fréquents, selon son entretien au Grand Continent rapporté par LCP.",
+        "source": {
+          "titre": "LCP — \"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+          "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+          "date": "2026-12-28"
         }
       },
       "q22": {
@@ -2077,15 +2095,6 @@
           "titre": "Nouvelle Énergie — « Une expérience formatrice, qu'il ne faut pas idéaliser » : David Lisnard raconte son service militaire",
           "url": "https://www.unenouvelleenergie.fr/une-experience-formatrice-quil-ne-faut-pas-idealiser-david-lisnard-raconte-son-service-militaire/",
           "date": "2025-12-12"
-        }
-      },
-      "q17": {
-        "position": "plutot_pour",
-        "resume": "Se dit « intransigeant dans le soutien à l'Ukraine », en excluant l'envoi de troupes combattantes françaises.",
-        "source": {
-          "titre": "LCP — La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
-          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
-          "date": "2026-12-23"
         }
       }
     },
@@ -2915,13 +2924,112 @@
       }
     },
     "samis": {
+      "q02": {
+        "position": "plutot_contre",
+        "resume": "« Pas de baisse générale des impôts et cotisations des entreprises » : préfère des aides ciblées sur les artisans et les PME, conditionnées à des engagements.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q03": {
+        "position": "nuance",
+        "resume": "Veut augmenter le salaire net d'environ 181 euros par mois au SMIC en supprimant la CSG et la CRDS ; le SMIC brut continuerait d'être revalorisé « comme aujourd'hui, sans hausse supplémentaire ».",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
       "q05": {
         "position": "pour",
-        "resume": "Propose un départ à 62 ans avec 42 annuités ; proposition qu'il dit « à débattre », dont décideraient les partenaires sociaux et les conventions citoyennes.",
+        "resume": "Départ à 62 ans avec 42 annuités, qu'il présente comme sa décision, à appliquer dès le début du mandat avec les partenaires sociaux ; après 2035, une convention citoyenne et les partenaires sociaux décideraient.",
         "source": {
-          "titre": "Une Autre Voix 2027 (site de campagne) — Les 19 thèmes",
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
           "url": "https://uneautrevoix2027.fr/themes.html",
-          "date": "2026-12-26"
+          "date": "2026-12-28"
+        }
+      },
+      "q07": {
+        "position": "plutot_pour",
+        "resume": "Propose d'inclure dans les études de médecine une période d'exercice obligatoire dans les territoires qui manquent de médecins.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q08": {
+        "position": "pour",
+        "resume": "Se dit favorable à l'aide à mourir « dans un cadre très strict » et veut veiller à la bonne application de la loi du 18 août 2026.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q11": {
+        "position": "pour",
+        "resume": "Veut construire de nouveaux réacteurs nucléaires, « en complément » des énergies renouvelables « et non de façon exclusive ».",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q12": {
+        "position": "pour",
+        "resume": "Veut maintenir la fin de la vente des voitures neuves essence et diesel en 2035, « qui donne un cap aux entreprises ».",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q14": {
+        "position": "pour",
+        "resume": "Veut régulariser les travailleurs sans papiers « qui travaillent, cotisent et paient leurs impôts en France ».",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q15": {
+        "position": "contre",
+        "resume": "« Pas de peines minimales automatiques » : la priorité est selon lui de donner à la justice les moyens de juger rapidement.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q16": {
+        "position": "plutot_pour",
+        "resume": "Veut légaliser et encadrer le cannabis (vente aux adultes, sans publicité, produits contrôlés) ; la décision reviendrait à une convention de citoyens tirés au sort, dont le choix serait respecté.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q17": {
+        "position": "pour",
+        "resume": "Veut continuer à soutenir militairement l'Ukraine, « en livrant des armes et du matériel » ; il présente ce choix comme sa décision.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q35": {
+        "position": "contre",
+        "resume": "Veut rester dans l'OTAN et dans son commandement intégré, tout en bâtissant une défense européenne autonome ; il présente ce choix comme sa décision.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
         }
       },
       "q19": {
@@ -2931,6 +3039,51 @@
           "titre": "Une Autre Voix 2027 (site de campagne) — Les conventions citoyennes",
           "url": "https://uneautrevoix2027.fr/conventions.html",
           "date": "2026-12-12"
+        }
+      },
+      "q20": {
+        "position": "plutot_pour",
+        "resume": "Veut introduire « une dose de proportionnelle », avec un mécanisme facilitant l'émergence d'une majorité, par exemple un bonus au parti arrivé en tête.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q21": {
+        "position": "nuance",
+        "resume": "Juge que l'encadrement des loyers « peut être utile », mais qu'il doit être décidé localement ; la solution est selon lui d'élargir l'offre.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q28": {
+        "position": "contre",
+        "resume": "Juge la loi sur la laïcité « suffisante aujourd'hui » : « pas besoin d'interdire le voile dans davantage de lieux ».",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q29": {
+        "position": "plutot_contre",
+        "resume": "« Je ne pense pas qu'il faille le supprimer ou le restreindre » ; ajoute que le sujet est complexe et qu'une convention citoyenne déciderait.",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
+        }
+      },
+      "q32": {
+        "position": "contre",
+        "resume": "« Pas de retour au service militaire obligatoire. »",
+        "source": {
+          "titre": "Une Autre Voix 2027 (site de campagne) — Les 21 thèmes",
+          "url": "https://uneautrevoix2027.fr/themes.html",
+          "date": "2026-12-28"
         }
       }
     },

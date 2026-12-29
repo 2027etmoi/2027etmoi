@@ -1,11 +1,11 @@
 {
   "id": "riner",
-  "mise_a_jour": "2026-11-09",
+  "mise_a_jour": "2026-12-29",
   "programme": {
     "titre": "Aucun document de programme publié",
     "url": null,
     "etat": "aucun",
-    "note": "Au 9 novembre 2026, jour de l'annonce, aucun programme n'est publié ; seules des orientations exprimées dans l'entretien au Parisien et reprises par la presse sont recensées (nature « presse »). Teddy Riner indique que des mesures détaillées suivront."
+    "note": "Au 29 décembre 2026, aucun programme n'est publié ; seules des orientations exprimées dans la presse et de premières mesures annoncées lors de son meeting du 26 décembre en Guadeloupe sont recensées (nature « presse »)."
   },
   "reperes": [
     {
@@ -22,6 +22,14 @@
         "titre": "Public Sénat — Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée",
         "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
         "date": "2026-11-09"
+      }
+    },
+    {
+      "texte": "Premier meeting de campagne le 26 décembre 2026 aux Abymes (Guadeloupe), devant près de 400 personnes selon l'AFP.",
+      "source": {
+        "titre": "LCP — Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "date": "2026-12-28"
       }
     }
   ],
@@ -54,6 +62,36 @@
         "titre": "20 minutes (Suisse) — Présidentielle 2027 : Teddy Riner annonce sa candidature pour fédérer la France (d'après l'entretien au Parisien)",
         "url": "https://www.20min.ch/fr/story/france-le-champion-de-judo-teddy-riner-candidat-a-la-presidence-103664629",
         "date": "2026-11-09"
+      }
+    },
+    {
+      "theme": "territoires",
+      "texte": "Outre-mer : « grand plan de l'eau sur cinq ans, avec un partenariat public-privé », dès le début du quinquennat ; il en estime le montant à environ 2 à 2,5 milliards d'euros.",
+      "nature": "presse",
+      "source": {
+        "titre": "LCP — Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "theme": "travail",
+      "texte": "Vie chère outre-mer : dix produits essentiels choisis par les associations de consommateurs, dont les préfets négocieraient les prix avec les enseignes de distribution.",
+      "nature": "presse",
+      "source": {
+        "titre": "LCP — Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "theme": "securite",
+      "texte": "Outre-mer : renforcer les contrôles « sur terre, dans les airs et mers » contre le narcotrafic.",
+      "nature": "presse",
+      "source": {
+        "titre": "LCP — Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+        "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+        "date": "2026-12-28"
       }
     }
   ],

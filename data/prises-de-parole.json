@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-28",
+  "mise_a_jour": "2026-12-29",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2888,8 +2888,8 @@
       "date": "2026-12-28",
       "type": "communique",
       "media": "X (message public, cité par LCP)",
-      "titre": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-      "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "titre": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
       "declare": [
         "« La dictature castriste est détestable, mais cette attaque américaine, fondée sur aucune menace imminente, ni aucune forme de légalité, est inacceptable ».",
         "« Voilà une nouvelle preuve que nous ne pouvons pas dépendre de Washington pour notre sécurité »."
@@ -2897,15 +2897,15 @@
       "themes": [
         "international"
       ],
-      "verifie_le": "2026-12-28"
+      "verifie_le": "2026-12-29"
     },
     {
       "id": "melenchon",
       "date": "2026-12-28",
       "type": "communique",
       "media": "X (message public, cité par LCP)",
-      "titre": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-      "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "titre": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
       "declare": [
         "« Le bombardement de La Havane commence une nouvelle agression militaire des USA ».",
         "Estime que la France doit « s'avancer à l'ONU pour faire stopper l'agression et isoler Trump »."
@@ -2913,30 +2913,30 @@
       "themes": [
         "international"
       ],
-      "verifie_le": "2026-12-28"
+      "verifie_le": "2026-12-29"
     },
     {
       "id": "roussel",
       "date": "2026-12-28",
       "type": "communique",
       "media": "X (message public, cité par LCP)",
-      "titre": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-      "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "titre": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
       "declare": [
         "« La France doit agir immédiatement », écrit-il en dénonçant une « folie meurtrière »."
       ],
       "themes": [
         "international"
       ],
-      "verifie_le": "2026-12-28"
+      "verifie_le": "2026-12-29"
     },
     {
       "id": "philippe",
       "date": "2026-12-28",
       "type": "communique",
       "media": "X (message public, cité par LCP)",
-      "titre": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-      "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "titre": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
       "declare": [
         "Dénonce une « violation flagrante du droit international ».",
         "« La France, membre permanent du Conseil de Sécurité, doit condamner fermement cette frappe et saisir le Conseil »."
@@ -2944,15 +2944,15 @@
       "themes": [
         "international"
       ],
-      "verifie_le": "2026-12-28"
+      "verifie_le": "2026-12-29"
     },
     {
       "id": "villepin",
       "date": "2026-12-28",
       "type": "communique",
       "media": "X (message public, cité par LCP)",
-      "titre": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-      "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "titre": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
       "declare": [
         "« L'attaque américaine unilatérale sur La Havane n'a pas la moindre légalité, ni la moindre légitimité, ni la moindre utilité ».",
         "« Il est urgent que la France et ses alliés européens se désolidarisent sans ambiguïté »."
@@ -2960,7 +2960,44 @@
       "themes": [
         "international"
       ],
-      "verifie_le": "2026-12-28"
+      "verifie_le": "2026-12-29"
+    },
+    {
+      "id": "lisnard",
+      "date": "2026-12-28",
+      "type": "interview",
+      "media": "Le Grand Continent (entretien rapporté par LCP)",
+      "titre": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+      "url": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+      "declare": [
+        "Propose de rétablir le septennat, « renouvelable une fois », estimant que le quinquennat « a dénaturé la présidence ».",
+        "« Je gouvernerai largement par ordonnances, comme l'a fait le Général, dès l'été 2027, et les lois d'habilitation sont en préparation ».",
+        "« Le législateur aura pour mission de produire moins de lois, et de meilleures lois »."
+      ],
+      "themes": [
+        "institutions"
+      ],
+      "verifie_le": "2026-12-29"
+    },
+    {
+      "id": "riner",
+      "date": "2026-12-26",
+      "type": "discours",
+      "media": "LCP (avec AFP)",
+      "emission": "Premier meeting de campagne, aux Abymes (Guadeloupe)",
+      "titre": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+      "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+      "declare": [
+        "« Dès le début de mon quinquennat, je lancerai un grand plan de l'eau sur cinq ans, avec un partenariat public-privé ».",
+        "Contre la vie chère outre-mer : dix produits essentiels choisis par les associations de consommateurs, dont les préfets négocieraient les prix avec les enseignes.",
+        "« Je veux une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins »."
+      ],
+      "themes": [
+        "territoires",
+        "travail",
+        "campagne"
+      ],
+      "verifie_le": "2026-12-29"
     }
   ],
   "a_verifier": [
