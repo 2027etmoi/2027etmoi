@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-28 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 698 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2026-12-29 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 704 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -373,6 +373,7 @@ Généré le 2026-12-28 par `python3 scripts/a_verifier.py` à partir des champs
 
 - [ ] Fiche créée le 13 décembre 2026 après un signalement reçu par courriel du candidat le 12 décembre 2026. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées le 13 décembre 2026.
 - [ ] Fiche relue le 26 décembre 2026 après un second courriel du candidat signalant des pages mises à jour (thèmes, « Qui suis-je ? », espace presse). Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées ce jour.
+- [ ] Fiche relue le 29 décembre 2026 après un troisième courriel du candidat (site complété le 28 décembre). Rien n'est repris du courriel ; le parcours publié sur la page « Qui suis-je ? » n'a pas changé.
 - [ ] Parcours fondé sur les seules déclarations du candidat (site de campagne) : aucun article de presse ni source tierce trouvés sur son parcours (recherches du 13 décembre 2026).
 - [ ] Absent au 26 décembre 2026 des recensements de candidats de franceinfo (37 candidats au 18 décembre) et de LCP, et de la page Wikipédia des candidatures ; pas d'article Wikipédia.
 - [ ] Date et lieu de naissance non publiés (« 60 ans », « Nouvelle-Aquitaine » selon le site au 26 décembre 2026) : champ naissance omis. Situation familiale mentionnée sur le site, non reprise.
@@ -719,13 +720,17 @@ Généré le 2026-12-28 par `python3 scripts/a_verifier.py` à partir des champs
 
 ### Tristan Samis (`data/programmes/samis.json`)
 
-- [ ] Retraites : la page « Les 19 thèmes », mise à jour le 26 décembre 2026, reprend désormais la proposition de 62 ans et 42 annuités ; l'écart relevé le 13 décembre avec la page « Retraites » a disparu.
+- [ ] Fiche relue le 29 décembre 2026 après un troisième courriel du candidat signalant les pages complétées le 28 décembre. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées ce jour.
+- [ ] Retraites : jusqu'au 26 décembre 2026, le départ à 62 ans avec 42 annuités était présenté comme une proposition « à débattre » ; depuis le 28 décembre, les pages « Les 21 thèmes », « Retraites » et l'espace presse le présentent comme sa décision, la suite après 2035 revenant à une convention citoyenne et aux partenaires sociaux.
 - [ ] Financement des retraites : le simulateur du site présente plusieurs scénarios (CSG sur les revenus du capital, impôt plancher sur les très hauts patrimoines, taxe sur les transactions financières, rachats d'actions) sans en retenir un : aucun taux n'est repris.
 - [ ] Formules générales non reprises comme mesures : « La santé est un droit, qui ne doit pas être dicté par les coûts », « L'éducation ne doit pas être guidée par l'argent », « Arrêter de présenter l'Europe comme le bouc émissaire de nos malheurs », « S'appuyer beaucoup sur ceux qui savent déjà faire, comme les Restos du cœur », idées sur la jeunesse et les programmes scolaires.
 - [ ] Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.
 - [ ] Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.
 - [ ] Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat.
-- [ ] Communiqué du 26 décembre 2026 : la « fin du 49.3 » et la hausse du salaire net « sans surcoût pour l'employeur » y sont citées sans détail ; modalités et financement non publiés à cette date.
+- [ ] Hausse du salaire net : le coût de la suppression de la CSG et de la CRDS et le détail de son financement « surtout par les revenus du capital » ne sont pas publiés au 29 décembre 2026. La « fin du 49.3 » reste citée sans détail dans le communiqué.
+- [ ] L'espace presse du candidat renvoie depuis le 29 décembre 2026 vers plusieurs sites tiers, dont 2027 et moi, en précisant qu'ils sont indépendants de sa campagne ; aucun lien ni échange avec le candidat en dehors de ses courriels de signalement, restés sans réponse.
+- [ ] Exemple de Constitution révisée « article par article » annoncé sur la page des conventions (29 décembre 2026), présenté comme « une idée de base » : non repris.
+- [ ] Formules générales ajoutées le 28 décembre et non reprises comme mesures : « tout être humain a le droit d'avoir un toit », « ses valeurs humanistes ne sont pas à géométrie variable ».
 
 ### Serge Tinland (`data/programmes/tinland.json`)
 
@@ -789,6 +794,7 @@ Généré le 2026-12-28 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Institut Montaigne : réalise traditionnellement un chiffrage des programmes présidentiels (2012, 2017, 2022, avec Les Echos). Aucune page de chiffrage 2027 n'a pu être vérifiée au 2026-09-22 (site inaccessible en lecture automatique, erreur 403). À vérifier : https://www.institutmontaigne.org/
 - [ ] I4CE : a annoncé le 11/09/2026 une série « Climat & présidentielles 2027 » (https://www.i4ce.org/climat-presidentielle-questions-debat/). Au 2026-09-22, il s'agit d'analyses thématiques qui ne portent pas sur des candidats nommés ; une éventuelle analyse des programmes est à surveiller.
 - [ ] Réseau Action Climat : avait publié en 2022 une analyse commune des programmes des candidats sur le climat (https://reseauactionclimat.org/presidentielle-candidats-climat/). Aucune édition 2027 trouvée au 2026-09-22.
+- [ ] Étude Facteur sur les titres de presse (17 décembre 2026, signalée par courriel de son auteur le 29 décembre) : citée dans la méthode de la page Données, à côté du temps de parole, et non parmi les évaluations de programmes, car elle ne porte pas sur les candidats. Méthode, limites et rapport lus sur facteur.app ; données brutes annoncées dans un dossier en ligne, non recalculées. Facteur est une entreprise éditrice d'une application, qui dit recommander 2027 et moi dans son guide : aucun partenariat ni contrepartie.
 
 ## Temps de parole (Arcom) (`data/temps-parole.json`)
 
