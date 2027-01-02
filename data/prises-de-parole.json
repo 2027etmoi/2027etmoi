@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2027-01-02",
   "fenetre": {
     "debut": "2026-08-24"
   },
@@ -2998,6 +2998,22 @@
         "campagne"
       ],
       "verifie_le": "2026-12-29"
+    },
+    {
+      "id": "le-pen",
+      "date": "2026-12-31",
+      "type": "communique",
+      "media": "X (vidéo publique, citée par franceinfo avec AFP)",
+      "titre": "\"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
+      "url": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html",
+      "declare": [
+        "« Le moment des choix arrive, et doit nous permettre de sortir du déni coupable et de l'inertie exaspérante dans lesquels le pays est plongé ».",
+        "« Rien ne se fera sans vous, sans votre assentiment, c'est-à-dire concrètement sans vos votes des 11 et 25 avril prochains »."
+      ],
+      "themes": [
+        "campagne"
+      ],
+      "verifie_le": "2027-01-02"
     }
   ],
   "a_verifier": [

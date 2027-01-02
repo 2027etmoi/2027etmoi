@@ -1,6 +1,6 @@
 {
   "id": "retailleau",
-  "mise_a_jour": "2026-12-23",
+  "mise_a_jour": "2027-01-02",
   "programme": {
     "titre": "Le projet — site de campagne Retailleau 2027",
     "url": "https://www.avecretailleau.fr/projet",
@@ -23,6 +23,10 @@
     {
       "texte": "Désigné candidat LR à la présidentielle par une consultation des adhérents : 73,8 % des votants, participation de 60,01 %.",
       "source": { "titre": "Les Républicains — Bruno Retailleau largement désigné comme candidat", "url": "https://republicains.fr/actualites/2026/04/20/bruno-retailleau-largement-designe-comme-candidat-des-republicains-pour-lelection-presidentielle/", "date": "2026-04-20" }
+    },
+    {
+      "texte": "Son entourage indique le 29 décembre 2026 à France Inter avoir recueilli plus de 1 000 promesses de parrainage ; chiffre déclaré, non vérifiable avant la publication des parrainages par le Conseil constitutionnel.",
+      "source": { "titre": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle", "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html", "date": "2026-12-29" }
     }
   ],
   "mesures": [

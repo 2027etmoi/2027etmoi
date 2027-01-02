@@ -1,6 +1,6 @@
 # Points à vérifier (généré)
 
-Généré le 2026-12-29 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 704 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
+Généré le 2027-01-02 par `python3 scripts/a_verifier.py` à partir des champs `a_verifier` des fiches : 706 points. Ne pas éditer à la main. Une fois un point tranché, mettre à jour la fiche (publier la donnée sourcée ou supprimer la note) puis relancer le script.
 
 ## Biographies et affaires judiciaires
 
@@ -374,6 +374,7 @@ Généré le 2026-12-29 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Fiche créée le 13 décembre 2026 après un signalement reçu par courriel du candidat le 12 décembre 2026. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées le 13 décembre 2026.
 - [ ] Fiche relue le 26 décembre 2026 après un second courriel du candidat signalant des pages mises à jour (thèmes, « Qui suis-je ? », espace presse). Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées ce jour.
 - [ ] Fiche relue le 29 décembre 2026 après un troisième courriel du candidat (site complété le 28 décembre). Rien n'est repris du courriel ; le parcours publié sur la page « Qui suis-je ? » n'a pas changé.
+- [ ] Fiche relue le 2 janvier 2027 après un quatrième courriel du candidat (formule sur la Constitution modifiée). Rien n'est repris du courriel ; le parcours publié sur la page « Qui suis-je ? » n'a pas changé.
 - [ ] Parcours fondé sur les seules déclarations du candidat (site de campagne) : aucun article de presse ni source tierce trouvés sur son parcours (recherches du 13 décembre 2026).
 - [ ] Absent au 26 décembre 2026 des recensements de candidats de franceinfo (37 candidats au 18 décembre) et de LCP, et de la page Wikipédia des candidatures ; pas d'article Wikipédia.
 - [ ] Date et lieu de naissance non publiés (« 60 ans », « Nouvelle-Aquitaine » selon le site au 26 décembre 2026) : champ naissance omis. Situation familiale mentionnée sur le site, non reprise.
@@ -720,6 +721,7 @@ Généré le 2026-12-29 par `python3 scripts/a_verifier.py` à partir des champs
 
 ### Tristan Samis (`data/programmes/samis.json`)
 
+- [ ] Fiche relue le 2 janvier 2027 après un quatrième courriel du candidat signalant une formule modifiée. Rien n'est repris du courriel : la page « Les 21 thèmes » indiquait le 28 décembre que la révision « conduira probablement à une VIe République » ; depuis le 2 janvier, elle indique « en restant dans une Ve République révisée ».
 - [ ] Fiche relue le 29 décembre 2026 après un troisième courriel du candidat signalant les pages complétées le 28 décembre. Rien n'est repris du courriel : toutes les informations viennent des pages publiques consultées ce jour.
 - [ ] Retraites : jusqu'au 26 décembre 2026, le départ à 62 ans avec 42 annuités était présenté comme une proposition « à débattre » ; depuis le 28 décembre, les pages « Les 21 thèmes », « Retraites » et l'espace presse le présentent comme sa décision, la suite après 2035 revenant à une convention citoyenne et aux partenaires sociaux.
 - [ ] Financement des retraites : le simulateur du site présente plusieurs scénarios (CSG sur les revenus du capital, impôt plancher sur les très hauts patrimoines, taxe sur les transactions financières, rachats d'actions) sans en retenir un : aucun taux n'est repris.
@@ -727,9 +729,9 @@ Généré le 2026-12-29 par `python3 scripts/a_verifier.py` à partir des champs
 - [ ] Trois vidéos « Changer de système » (majorité, vote des lois, stabilité des gouvernements) annoncées comme « pistes à débattre » : contenu non publié en texte, non repris.
 - [ ] Vidéos de campagne (YouTube, TikTok ; voix générées par IA à partir de celle du candidat, selon le site) : non recensées comme prises de parole, faute de média tiers.
 - [ ] Réponses au pacte Veto citoyen (28 novembre 2026 : « oui avec réserves » aux engagements 1 à 3, « oui » au 4) non reprises comme positions : le suivi de ce collectif n'est utilisé pour aucun autre candidat.
-- [ ] Hausse du salaire net : le coût de la suppression de la CSG et de la CRDS et le détail de son financement « surtout par les revenus du capital » ne sont pas publiés au 29 décembre 2026. La « fin du 49.3 » reste citée sans détail dans le communiqué.
+- [ ] Hausse du salaire net : le coût de la suppression de la CSG et de la CRDS et le détail de son financement « surtout par les revenus du capital » ne sont pas publiés au 2 janvier 2027.
 - [ ] L'espace presse du candidat renvoie depuis le 29 décembre 2026 vers plusieurs sites tiers, dont 2027 et moi, en précisant qu'ils sont indépendants de sa campagne ; aucun lien ni échange avec le candidat en dehors de ses courriels de signalement, restés sans réponse.
-- [ ] Exemple de Constitution révisée « article par article » annoncé sur la page des conventions (29 décembre 2026), présenté comme « une idée de base » : non repris.
+- [ ] Exemple de Constitution révisée (page publiée le 1er janvier 2027) : seuls les points de son résumé « ce qui changerait » sont repris comme mesures ; les seuils chiffrés (six mois, 1 %) y sont donnés comme des exemples que fixerait la convention « mère ». Le détail article par article n'est pas repris.
 - [ ] Formules générales ajoutées le 28 décembre et non reprises comme mesures : « tout être humain a le droit d'avoir un toit », « ses valeurs humanistes ne sont pas à géométrie variable ».
 
 ### Serge Tinland (`data/programmes/tinland.json`)
