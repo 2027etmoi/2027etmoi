@@ -1,6 +1,6 @@
 {
   "id": "polony",
-  "mise_a_jour": "2026-12-19",
+  "mise_a_jour": "2027-01-02",
   "programme": {
     "titre": "« 15 mesures pour changer la France » et propositions thématiques du projet « Nous sommes la France »",
     "url": "https://www.npolony.fr/projet",
@@ -46,6 +46,14 @@
         "titre": "franceinfo — Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
         "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
         "date": "2026-12-17"
+      }
+    },
+    {
+      "texte": "Affirme le 29 décembre 2026, auprès de France Inter, avoir dépassé les 320 promesses de parrainage ; chiffre déclaré par la candidate, non vérifiable avant la publication des parrainages par le Conseil constitutionnel.",
+      "source": {
+        "titre": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+        "date": "2026-12-29"
       }
     }
   ],

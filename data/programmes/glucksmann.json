@@ -1,6 +1,6 @@
 {
   "id": "glucksmann",
-  "mise_a_jour": "2026-12-23",
+  "mise_a_jour": "2027-01-02",
   "programme": {
     "titre": "« Refonder la gauche, réveiller la France » ; livre « Nous avons encore envie » (mai 2026)",
     "url": "https://glucks2027.fr/",
@@ -23,6 +23,10 @@
     {
       "texte": "Candidature à la présidentielle annoncée au 20 h de TF1 le 23 août 2026.",
       "source": { "titre": "franceinfo", "url": "https://www.franceinfo.fr/elections/presidentielle/le-cofondateur-de-place-publique-raphael-glucksmann-officialise-sa-candidature-a-l-election-presidentielle-pour-relever-la-france_8158841.html", "date": "2026-08-23" }
+    },
+    {
+      "texte": "Son équipe de campagne annonce le 29 décembre 2026 avoir « enregistré 1 000 intentions de parrainage » ; chiffre déclaré, non vérifiable avant la publication des parrainages par le Conseil constitutionnel.",
+      "source": { "titre": "franceinfo — L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle", "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html", "date": "2026-12-29" }
     }
   ],
   "mesures": [
